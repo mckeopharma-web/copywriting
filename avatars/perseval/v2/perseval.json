@@ -1,0 +1,4806 @@
+{
+  "schema_version": "2.0.0",
+  "id": "egia:perseval:verification-team:v2",
+  "product": "Perseval",
+  "scope_url": "https://docs.mickael-umt.com/docs/plateforme/perseval",
+  "as_of": "2026-12-24",
+  "status": "REVIEW_ONLY",
+  "selected_candidate": "verification-team",
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — overview",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval",
+      "scope": "Documented capabilities and limits; not outcomes or buyer behavior.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S2",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — use cases",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval/cas-usage",
+      "scope": "Illustrative workflows for consumers and verification teams; not measured adoption.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S3",
+      "kind": "ARCHETYPE",
+      "title": "Published audience catalogue",
+      "locator": "https://mickael-umt.com/engagement/audiences/",
+      "scope": "Existing role models; not real buyer interviews or reusable proof.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S4",
+      "kind": "CRM_AGGREGATE",
+      "title": "CRM item-code exact best-match queries",
+      "locator": "ERPNext / Lead Offer Match Projection; six Perseval item codes",
+      "scope": "Zero returned best-match records for each exact code; not all ranked offers, purchases, demand, or usage.",
+      "source_date": null,
+      "access": "HISTORICAL_ONLY"
+    },
+    {
+      "id": "S5",
+      "kind": "GOVERNANCE",
+      "title": "Current NeoFort avatar contracts and evidence policies",
+      "locator": "NeoFort current=true; customer avatar contracts and evidence gates",
+      "scope": "Rules for evidence and page-scoped reuse; not buyer facts.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S6",
+      "kind": "ARCHETYPE",
+      "title": "Read-only Drive avatar and AI security specification",
+      "locator": "Private source reviewed; identifiers omitted in public repository",
+      "scope": "Existing training archetype and governance content design; neither constitutes a Perseval customer observation.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S7",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — analysis",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval/analyser",
+      "scope": "Input bounds, five candidate sources, human verification; not accuracy or scale.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S8",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — data and confidentiality",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval/donnees",
+      "scope": "External model/search processing and server retention of response with 200 characters; avoid sensitive data; do not infer enterprise security.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S9",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — dossiers and backups",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval/dossiers",
+      "scope": "Optional local history up to 100; account state described but overview says not released; images not retained; backups may contain sensitive text.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S10",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — disinformation",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval/desinformation",
+      "scope": "French/English only, no labeled dataset evaluation, patterns not truth; draft response, not publication.",
+      "source_date": null,
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S11",
+      "kind": "ROADMAP",
+      "title": "Perseval institutional assurance product definition (private; read only)",
+      "locator": "Private Drive document; no private identifier exported",
+      "scope": "Dated design proposal; targets editorial, memory, human rights and research teams. Institutional identity, secure evidence custody, review and audit capabilities are planned, not demonstrated.",
+      "source_date": "2026-12-23",
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S12",
+      "kind": "PUBLIC_PRIMARY",
+      "title": "EEAS — EU FIMI blueprint announcement",
+      "locator": "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en?s=232",
+      "scope": "Policy signal: institutional detection, response and coordination; not an RFQ or supplier allocation.",
+      "source_date": "2026-12-15",
+      "access": "OPENED"
+    },
+    {
+      "id": "S13",
+      "kind": "PUBLIC_PRIMARY",
+      "title": "JRC — democratic resilience stakeholder platform call",
+      "locator": "https://knowledge-for-policy.ec.europa.eu/news/call-expressions-interest-stakeholder-platform-centre-democratic-resilience_en",
+      "scope": "Civil society, media and research eligible for knowledge exchange; 17 Jan 2027 deadline; no procurement or Perseval buyer demand.",
+      "source_date": "2026-11-25",
+      "access": "OPENED"
+    },
+    {
+      "id": "S14",
+      "kind": "PUBLIC_PRIMARY_INDEXED",
+      "title": "EUDA — AI and OSINT workshop",
+      "locator": "https://www.euda.europa.eu/news/2026/ai-meets-open-source-intelligence-opportunities-and-challenges-eu-justice-and-home-affairs-agencies_et",
+      "scope": "Indexed official text describes agency discussions on verification, bias, privacy and security; direct open failed; no procurement.",
+      "source_date": "2026-12-10",
+      "access": "INDEX_ONLY"
+    },
+    {
+      "id": "S15",
+      "kind": "PUBLIC_PRIMARY_INDEXED",
+      "title": "OHCHR — digital investigation vacancy",
+      "locator": "https://inspira.un.org/psc/UNCAREERS/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=289195&Page=UN_JOB_DETAIL&languageCd=ENG",
+      "scope": "Indexed employer notice identifies digital investigation duties; direct open redirects to sign-in; no software budget; vacancy closed.",
+      "source_date": "2026-11-26",
+      "access": "INDEX_ONLY"
+    },
+    {
+      "id": "S16",
+      "kind": "PUBLIC_PRIMARY",
+      "title": "UKHSA — responsible AI in evidence synthesis",
+      "locator": "https://www.gov.uk/government/publications/responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis-ukhsa-principles/ukhsa-principles-for-the-responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis",
+      "scope": "Agency describes resource-intensive reviews and human accountability; requirement signal, not Perseval validation or price.",
+      "source_date": "2026-12-21",
+      "access": "OPENED"
+    },
+    {
+      "id": "S17",
+      "kind": "PUBLIC_PRIMARY",
+      "title": "EEAS — emergency media support call",
+      "locator": "https://www.eeas.europa.eu/delegations/ukraine/russias-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum-0_en?s=232",
+      "scope": "EUR 150,000 aggregate grants, EUR 5,000–15,000 per recipient for up to six months in specific Ukrainian emergency programme; closed 16 Dec. General newsroom support, NOT software budget or price.",
+      "source_date": "2026-12-03",
+      "access": "OPENED"
+    },
+    {
+      "id": "S18",
+      "kind": "GOVERNANCE",
+      "title": "Current NeoFort policy refresh",
+      "locator": "NeoFort current=true; CustomerAvatarContract, EvidenceDeterministicGatePolicy, EpistemicClassificationPolicy, LLMJudgeDeterminismPolicy, EvidenceAgentExploitabilityPolicy and EvidencePlacementPolicy",
+      "scope": "Unsupported buyer attributes stay hypotheses; no current Perseval-specific avatar found in scoped search. Prior policies not automatically transferable.",
+      "source_date": "2026-12-24",
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S19",
+      "kind": "CRM_AGGREGATE",
+      "title": "CRM v2 query attempts",
+      "locator": "ERPNext / Lead Offer Match Projection; item codes and unfiltered ranked projection",
+      "scope": "Discovery succeeded; subsequent exact filters, ranked sample and catalogue reads timed out; old v1 zero result is historical, not refreshed.",
+      "source_date": "2026-12-24",
+      "access": "UNAVAILABLE"
+    }
+  ],
+  "policy_ids": [
+    "contract:customer-avatar:audiences:2026-09-03",
+    "contract:customer-avatar:it:2026-09-03-v3",
+    "policy:neofort:identifier-uri-v1",
+    "policy:evidence:canonical-epistemic-classification-v2",
+    "policy:evidence-agent-exploitability:deterministic-preflight-v2",
+    "policy:evidence-agent-exploitability:proof-carrying-v3",
+    "policy:llm-judge:deterministic-execution-v2",
+    "policy:evidence-judge-applicability:v2",
+    "policy:evidence-judge-verdict-normalization:v2",
+    "evidence-placement-policy:site-v5",
+    "policy:evidence-placement:claim-span-entailment-v2",
+    "policy:copy-claim:sources-per-section-v1"
+  ],
+  "capabilities": [
+    {
+      "value": "Text, image or link analysis for scam, disinformation and legal claims.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Findings expose exact passage, rule/model origin, severity, confidence and explanation.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Candidate source search; conclusions require human verification.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Public no-account access, visitor usage limit; French and English; public MCP.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "History, dossiers, backup and response preparation; no automated publication or sending.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Account-based version is in preparation, not publicly released.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Text ≤100,000 characters; image ≤5 MiB; Instagram/TikTok retrieval reads captions only; candidate search returns no more than five pages.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S7"
+      ],
+      "boundary": "First-party documentation, not a runtime test or performance claim."
+    },
+    {
+      "value": "Anonymized or public inputs only for discovery; processing may use external providers and the server may retain 200 characters and response.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S8"
+      ],
+      "boundary": "First-party documentation, not a runtime test or performance claim."
+    },
+    {
+      "value": "Optional anonymous browser history holds at most 100 records; images not retained; exports contain analyzed text.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S9"
+      ],
+      "boundary": "First-party documentation, not a runtime test or performance claim."
+    },
+    {
+      "value": "Disinformation lens is not evaluated against a labeled dataset according to documentation; satire/opinion may trigger signals.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S10"
+      ],
+      "boundary": "First-party documentation, not a runtime test or performance claim."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "verification-team",
+      "role": "Verification team lead / analyst",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Documentation explicitly describes team investigation and backups.",
+      "capability": "Team records, evidence search, passage inspection",
+      "gap": "No direct buyer observation; candidates are not verified; local history is not shared audit",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S7",
+        "S9",
+        "S13",
+        "S11"
+      ],
+      "organization": {
+        "value": "Verification desks, fact-checking units",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S9",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Verification analyst",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Lead reviewer",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Lead reviewer",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Editorial or programme director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Editorial/research operations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Repeated incoming public claim checks or verification backlog",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S9",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Time per case × monthly case volume; correction and re-review hours",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 60,
+          "baseline_minutes": 35,
+          "target_minutes": 20,
+          "loaded_eur_per_hour": 45,
+          "baseline_monthly_labor_eur": 1575,
+          "gross_capacity_value_eur": 675,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Confirm recurring queue, authority, actual spend and agreed benchmark.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Manual primary-source lookup; shared spreadsheets and notes",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S9",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "BOUNDED_PUBLIC_WORKFLOW",
+      "contradictory_evidence": [
+        {
+          "finding": "No direct buyer observation; candidates are not verified; local history is not shared audit",
+          "source_refs": [
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public/synthetic claim pilot only",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Confirm recurring queue, authority, actual spend and agreed benchmark.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S9",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "grc",
+      "role": "AI governance / risk / security leader",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Existing public AI-security role model; Perseval overlaps with assessment, not AI release control.",
+      "capability": "Explainable findings and human review",
+      "gap": "No control registry, independent assurance, or enterprise identity proven; adjacent rather than core GRC",
+      "source_refs": [
+        "S1",
+        "S3",
+        "S8",
+        "S10",
+        "S16",
+        "S11"
+      ],
+      "organization": {
+        "value": "Regulated firms and internal AI governance",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S8",
+          "S10",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Risk or compliance analyst",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S8",
+            "S10",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "AI governance lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S8",
+            "S10",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "AI governance lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S8",
+            "S10",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Chief risk officer / CIO",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S8",
+            "S10",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Risk or technology budget",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S8",
+            "S10",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Governance review where generated claims are used",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S8",
+          "S10",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Review hours + remediation of unsupported claims; not regulatory fine avoidance",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S8",
+            "S10",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 40,
+          "baseline_minutes": 45,
+          "target_minutes": 30,
+          "loaded_eur_per_hour": 75,
+          "baseline_monthly_labor_eur": 2250,
+          "gross_capacity_value_eur": 750,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Confirm content-risk remit rather than release-control remit.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S8",
+            "S10",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "GRC register and model evaluation workflow",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S8",
+          "S10",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "No control registry, independent assurance, or enterprise identity proven; adjacent rather than core GRC",
+          "source_refs": [
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public/synthetic output review only",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Confirm content-risk remit rather than release-control remit.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S8",
+          "S10",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "osint",
+      "role": "OSINT analyst",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Source-candidate research and bounded content review fit workflow.",
+      "capability": "Evidence search, analysis",
+      "gap": "Not bulk ingestion, preservation, geo-verification or forensic chain; direct EUDA open failed",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S7",
+        "S14",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Research and public-source investigation teams",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S14"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "OSINT analyst",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S14"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Investigation supervisor",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S14"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Investigation supervisor",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S14"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Head of research/investigations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S14"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Research or investigation operations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S14"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Public claim investigation with dispersed candidate sources",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S14"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Analyst hours per lead and rework",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S14"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 80,
+          "baseline_minutes": 40,
+          "target_minutes": 25,
+          "loaded_eur_per_hour": 60,
+          "baseline_monthly_labor_eur": 3200,
+          "gross_capacity_value_eur": 1200,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Confirm restricted workload, privacy, reproducible source checking.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S14"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Manual OSINT research, specialized source collections",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S14"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "INDEXED_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "Not bulk ingestion, preservation, geo-verification or forensic chain; direct EUDA open failed",
+          "source_refs": [
+            "S8",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public text only; no targeting persons",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Confirm restricted workload, privacy, reproducible source checking.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S14"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "journalist",
+      "role": "Investigative journalist / fact-checker",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Documented viral-claim workflow matches editorial verification tasks.",
+      "capability": "Disinformation diagnosis, candidate sources",
+      "gap": "Candidate sources limited; funder support not software spend; confidentiality and media verification not proven",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S7",
+        "S10",
+        "S13",
+        "S17",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Newsrooms and fact-checking desks",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Journalist",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Fact-check editor",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Fact-check editor",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Editorial director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Editorial operations or grant",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Pre-publication claim review or correction request",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Research hours and editorial review time; actual correction costs unknown",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 50,
+          "baseline_minutes": 40,
+          "target_minutes": 25,
+          "loaded_eur_per_hour": 45,
+          "baseline_monthly_labor_eur": 1500,
+          "gross_capacity_value_eur": 562.5,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Observe editorial workflow and source confidentiality requirement.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Manual research, editorial checklist, source archives",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "BOUNDED_PUBLIC_WORKFLOW",
+      "contradictory_evidence": [
+        {
+          "finding": "Candidate sources limited; funder support not software spend; confidentiality and media verification not proven",
+          "source_refs": [
+            "S8",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public claim verification; no confidential sources",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Observe editorial workflow and source confidentiality requirement.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "consumer",
+      "role": "Individual scam-check user",
+      "priority": "PUBLIC_USE_CASE",
+      "status": "HYPOTHESIS",
+      "rationale": "Documentation explicitly lists suspicious bank message and investment promise.",
+      "capability": "Checker, Scam lens",
+      "gap": "Free alternative and episodic need; no consumer payment evidence",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S8",
+        "S19"
+      ],
+      "organization": {
+        "value": "Individuals checking suspicious public or redacted messages",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Individual",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Self / trusted adviser",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Self / trusted adviser",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Individual",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Household discretionary spend",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Suspicious message or offer",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Time and potential loss; no avoided-loss attribution",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": null,
+        "wtp_test": {
+          "value": "Test repeat use separately from subscription intent.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Bank/provider official contact and free checks",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "BOUNDED_PUBLIC_WORKFLOW",
+      "contradictory_evidence": [
+        {
+          "finding": "Free alternative and episodic need; no consumer payment evidence",
+          "source_refs": [
+            "S19"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Redact personal data; refer to official organization",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Test repeat use separately from subscription intent.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "fraud",
+      "role": "Fraud analyst",
+      "priority": "DEFER",
+      "status": "HYPOTHESIS",
+      "rationale": "Scam signals may assist manual triage.",
+      "capability": "Scam lens, exact passages",
+      "gap": "No transaction integration, precision/recall, secure tenancy or case audit; high error costs",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S7",
+        "S10",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Financial and platform fraud operations",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Fraud reviewer",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Fraud operations manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Fraud operations manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Head of fraud / COO",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Fraud tooling",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Suspicious message queue",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Manual triage and escalation time; losses require adjudicated causality",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 100,
+          "baseline_minutes": 20,
+          "target_minutes": 15,
+          "loaded_eur_per_hour": 55,
+          "baseline_monthly_labor_eur": 1833.33,
+          "gross_capacity_value_eur": 458.33,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Require labeled corpus, approved data path and integration proof.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Existing fraud case management and rules",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "No transaction integration, precision/recall, secure tenancy or case audit; high error costs",
+          "source_refs": [
+            "S8",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Synthetic message evaluation only",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Require labeled corpus, approved data path and integration proof.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "trust-safety",
+      "role": "Trust & Safety manager",
+      "priority": "DEFER",
+      "status": "HYPOTHESIS",
+      "rationale": "Disinformation analysis overlaps with content assessment.",
+      "capability": "Red/Blue Team, findings",
+      "gap": "No throughput benchmark, moderation enforcement, appeals, calibrated quality or integration",
+      "source_refs": [
+        "S1",
+        "S10",
+        "S12",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Online platforms and moderation operations",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Policy reviewer",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Trust & Safety operations lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Trust & Safety operations lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "VP Trust & Safety / COO",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Platform integrity operations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "High volume content review or policy update",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Case review, appeal and adjudication time",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 250,
+          "baseline_minutes": 12,
+          "target_minutes": 8,
+          "loaded_eur_per_hour": 50,
+          "baseline_monthly_labor_eur": 2500,
+          "gross_capacity_value_eur": 833.33,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Validate reviewer quality and platform scale requirements.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Moderation queues, policy rules and internal tooling",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "No throughput benchmark, moderation enforcement, appeals, calibrated quality or integration",
+          "source_refs": [
+            "S8",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public text sample only; no automated sanctions",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Validate reviewer quality and platform scale requirements.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "ngo",
+      "role": "NGO information integrity programme lead",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Potential fit for evidence-reviewed public information.",
+      "capability": "Sources, countermeasures",
+      "gap": "Grant eligibility does not imply purchase; exposed persons and private testimony cannot be uploaded to demo",
+      "source_refs": [
+        "S1",
+        "S10",
+        "S12",
+        "S13",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Civil society, media literacy and research programmes",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Programme researcher",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Programme lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Programme lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Executive/programme director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Grant owner or finance director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Funded programme, research deliverable or partner review",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Research and supervision hours; fund eligibility and overhead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 50,
+          "baseline_minutes": 45,
+          "target_minutes": 30,
+          "loaded_eur_per_hour": 40,
+          "baseline_monthly_labor_eur": 1500,
+          "gross_capacity_value_eur": 500,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Find approved grant line and budget owner; do not transfer grant totals.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Manual monitoring and human-reviewed reports",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "BOUNDED_PUBLIC_WORKFLOW",
+      "contradictory_evidence": [
+        {
+          "finding": "Grant eligibility does not imply purchase; exposed persons and private testimony cannot be uploaded to demo",
+          "source_refs": [
+            "S8",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public material and authorized redacted fixtures",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Find approved grant line and budget owner; do not transfer grant totals.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "legal",
+      "role": "Legal analyst",
+      "priority": "DEFER",
+      "status": "HYPOTHESIS",
+      "rationale": "Legal reference lens documented as a lead, not legal advice.",
+      "capability": "Legal reference checking",
+      "gap": "Legal reference is a lead, not advice or jurisdiction-complete research; confidential data unsafe",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Counsel and legal research units",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Legal researcher",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Supervising lawyer",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Supervising lawyer",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "General counsel / partner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Legal operations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Need to assess a public legal assertion",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Research and senior review time; error costs unknown",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 30,
+          "baseline_minutes": 60,
+          "target_minutes": 45,
+          "loaded_eur_per_hour": 100,
+          "baseline_monthly_labor_eur": 3000,
+          "gross_capacity_value_eur": 750,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Expert jurisdiction review and data governance required.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Official legislation and legal databases",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "Legal reference is a lead, not advice or jurisdiction-complete research; confidential data unsafe",
+          "source_refs": [
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public reference-check exercises only",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Expert jurisdiction review and data governance required.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "communications",
+      "role": "Corporate communications lead",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Response preparation fits suspected misinformation triage.",
+      "capability": "Blue Team, evidence candidates",
+      "gap": "No broad monitoring, no automatic publication, no causal mitigation claim",
+      "source_refs": [
+        "S1",
+        "S10",
+        "S12",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Organizations with public information monitoring",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Communications analyst",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Communications manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Communications manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Director of communications",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Communications or reputation budget",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Public correction request or viral claim",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Triage and response drafting time; no reputational-loss estimate",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 40,
+          "baseline_minutes": 35,
+          "target_minutes": 25,
+          "loaded_eur_per_hour": 55,
+          "baseline_monthly_labor_eur": 1283.33,
+          "gross_capacity_value_eur": 366.67,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Establish recurring claim review independent of crisis frequency.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S10",
+            "S12"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Media monitoring and approved response workflows",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "No broad monitoring, no automatic publication, no causal mitigation claim",
+          "source_refs": [
+            "S8",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public publication and manual review",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Establish recurring claim review independent of crisis frequency.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S10",
+          "S12"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "cyber",
+      "role": "Cybersecurity analyst",
+      "priority": "DEFER",
+      "status": "HYPOTHESIS",
+      "rationale": "Suspicious messages overlap with social-engineering triage.",
+      "capability": "Scam checker",
+      "gap": "Not a security scanner, phishing endpoint control or automated integration",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S10",
+        "S8",
+        "S11"
+      ],
+      "organization": {
+        "value": "Security operations teams",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "SOC analyst",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "SOC manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "SOC manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "CISO",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Security tooling",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Suspicious message triage",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Analyst time per message; prevention not measured",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 100,
+          "baseline_minutes": 15,
+          "target_minutes": 12,
+          "loaded_eur_per_hour": 75,
+          "baseline_monthly_labor_eur": 1875,
+          "gross_capacity_value_eur": 375,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Validate unique value over existing security stack.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S10"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Email security, threat intelligence and SIEM",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "Not a security scanner, phishing endpoint control or automated integration",
+          "source_refs": [
+            "S8",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Synthetic scam-text tests only",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Validate unique value over existing security stack.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S10"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "head-information-integrity",
+      "role": "Head of Information Integrity",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Role aligns with a bounded public-content review workflow; commercial demand not established.",
+      "capability": "Passage-level findings, candidate sources, human-reviewed response",
+      "gap": "Public priority is not purchase; no broad monitoring, multi-tenant audited system or model calibration",
+      "source_refs": [
+        "S1",
+        "S7",
+        "S10",
+        "S12",
+        "S13",
+        "S8",
+        "S11",
+        "S19"
+      ],
+      "organization": {
+        "value": "Institutional communication, civic resilience and research teams",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Information integrity analyst",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Programme manager / verification lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Programme manager / verification lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Department or programme director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Information integrity / programme operations owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "New funded resilience workstream, recurring public claim review, correction cycle",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Analyst and editorial review hours; no estimate of misinformation harm avoided",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 120,
+          "baseline_minutes": 35,
+          "target_minutes": 20,
+          "loaded_eur_per_hour": 55,
+          "baseline_monthly_labor_eur": 3850,
+          "gross_capacity_value_eur": 1650,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Interview team lead and budget owner; ask last purchase, decision deadline and procurement line.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S10",
+            "S12",
+            "S13"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Manual monitoring, source registers, existing research partners",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "BOUNDED_PUBLIC_WORKFLOW",
+      "contradictory_evidence": [
+        {
+          "finding": "Public priority is not purchase; no broad monitoring, multi-tenant audited system or model calibration",
+          "source_refs": [
+            "S8",
+            "S11",
+            "S19"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public claims, human-reviewed dossier prototype; institutional capability roadmap only",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Interview team lead and budget owner; ask last purchase, decision deadline and procurement line.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "head-investigations",
+      "role": "Head of Investigations",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Role aligns with a bounded public-content review workflow; commercial demand not established.",
+      "capability": "Passage-level findings, candidate sources, human-reviewed response",
+      "gap": "EUDA only index-confirmed; no forensic collection, secure retention, independent sign-off or legal admissibility",
+      "source_refs": [
+        "S1",
+        "S7",
+        "S14",
+        "S15",
+        "S8",
+        "S9",
+        "S11"
+      ],
+      "organization": {
+        "value": "Public-interest research and investigative units",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S14",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Investigator / researcher",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S14",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Investigation manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S14",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Investigation manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S14",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Director of investigations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S14",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Investigation operations / programme owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S14",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "New public-source case, report review or backlog",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S14",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Research and second-review minutes per case; source retrieval rework",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S14",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 70,
+          "baseline_minutes": 50,
+          "target_minutes": 35,
+          "loaded_eur_per_hour": 65,
+          "baseline_monthly_labor_eur": 3791.67,
+          "gross_capacity_value_eur": 1137.5,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Ask current workflow, legal constraints, case volumes and procurement owner.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S14",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Specialist investigation stack, manual source archives",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S14",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "INDEXED_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "EUDA only index-confirmed; no forensic collection, secure retention, independent sign-off or legal admissibility",
+          "source_refs": [
+            "S8",
+            "S9",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public or synthetic text only; no evidence custody or sensitive identifying inputs",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Ask current workflow, legal constraints, case volumes and procurement owner.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S14",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "ai-assurance-director",
+      "role": "AI Assurance Director",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Role aligns with a bounded public-content review workflow; commercial demand not established.",
+      "capability": "Passage-level findings, candidate sources, human-reviewed response",
+      "gap": "UKHSA guidance concerns evidence synthesis, not buyer adoption. No eval harness, model lifecycle integration or institutional assurance proven",
+      "source_refs": [
+        "S1",
+        "S7",
+        "S16",
+        "S8",
+        "S10",
+        "S11"
+      ],
+      "organization": {
+        "value": "Science, data and regulated AI teams using evidence synthesis",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Evaluator / evidence reviewer",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "AI assurance lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "AI assurance lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Chief scientific officer / CIO / risk director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "AI quality or research operations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Evaluation plan or evidence-based AI output review",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Expert review time, defect triage; unmeasured remediation costs",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 60,
+          "baseline_minutes": 50,
+          "target_minutes": 35,
+          "loaded_eur_per_hour": 80,
+          "baseline_monthly_labor_eur": 4000,
+          "gross_capacity_value_eur": 1200,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Identify actual evidence-review job vs generic AI assurance; seek paid pilot and benchmark.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S16"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Model assurance harness, source review, internal control system",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "UKHSA guidance concerns evidence synthesis, not buyer adoption. No eval harness, model lifecycle integration or institutional assurance proven",
+          "source_refs": [
+            "S8",
+            "S10",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Synthetic or public claim review; not certification or audit of AI systems",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Identify actual evidence-review job vs generic AI assurance; seek paid pilot and benchmark.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S16"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "due-diligence-manager",
+      "role": "Due Diligence Manager",
+      "priority": "DEFER",
+      "status": "HYPOTHESIS",
+      "rationale": "Role aligns with a bounded public-content review workflow; commercial demand not established.",
+      "capability": "Passage-level findings, candidate sources, human-reviewed response",
+      "gap": "No eligible recent direct procurement source established; no watchlists, identity disambiguation, adverse-media completeness or secure handling validated",
+      "source_refs": [
+        "S1",
+        "S7",
+        "S8",
+        "S11",
+        "S19"
+      ],
+      "organization": {
+        "value": "Commercial research, procurement and compliance teams",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Due diligence analyst",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Risk research manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Risk research manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Head of compliance / operations",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Risk intelligence / procurement budget",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Counterparty review deadline or adverse media query",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Analyst review time; loss/error rates and liability unknown",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 90,
+          "baseline_minutes": 30,
+          "target_minutes": 20,
+          "loaded_eur_per_hour": 70,
+          "baseline_monthly_labor_eur": 3150,
+          "gross_capacity_value_eur": 1050,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Test narrow public claim review against existing tools; obtain actual itemized spending and decision authority.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S7"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Existing registry, sanctions / screening and commercial data providers",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "No eligible recent direct procurement source established; no watchlists, identity disambiguation, adverse-media completeness or secure handling validated",
+          "source_refs": [
+            "S8",
+            "S11",
+            "S19"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public company claim triage only; no KYC/AML approval or scores on people",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Test narrow public claim review against existing tools; obtain actual itemized spending and decision authority.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S7"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "editorial-standards-director",
+      "role": "Editorial Standards Director",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Role aligns with a bounded public-content review workflow; commercial demand not established.",
+      "capability": "Passage-level findings, candidate sources, human-reviewed response",
+      "gap": "Media emergency grants cover core survival costs, not specific software WTP; confidentiality restrictions and no review sign-off or shared secure dossier",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S7",
+        "S10",
+        "S13",
+        "S17",
+        "S8",
+        "S9",
+        "S11",
+        "S19"
+      ],
+      "organization": {
+        "value": "Newsrooms, publishers, research communications",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Reporter / fact-checker / copy editor",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Standards editor",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Standards editor",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Editor-in-chief or managing director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Editorial technology / operations or approved grant holder",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Pre-publication standards review, correction request, evidence quality initiative",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Time per claim and editor rework; no assumed defamation loss reduction",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 100,
+          "baseline_minutes": 30,
+          "target_minutes": 18,
+          "loaded_eur_per_hour": 55,
+          "baseline_monthly_labor_eur": 2750,
+          "gross_capacity_value_eur": 1100,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Observe correction workflow, purchasing threshold, alternative price and actual editorial budget.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S7",
+            "S10",
+            "S13",
+            "S17"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Editorial review, primary-source research and existing standards checklist",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "BOUNDED_PUBLIC_WORKFLOW",
+      "contradictory_evidence": [
+        {
+          "finding": "Media emergency grants cover core survival costs, not specific software WTP; confidentiality restrictions and no review sign-off or shared secure dossier",
+          "source_refs": [
+            "S8",
+            "S9",
+            "S11",
+            "S19"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Public/redacted draft claim pilot with manual approval",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Observe correction workflow, purchasing threshold, alternative price and actual editorial budget.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S7",
+          "S10",
+          "S13",
+          "S17"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    },
+    {
+      "id": "human-rights-doc-lead",
+      "role": "Human Rights Documentation Lead",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Role aligns with a bounded public-content review workflow; commercial demand not established.",
+      "capability": "Passage-level findings, candidate sources, human-reviewed response",
+      "gap": "Employer vacancy only indexed; no software budget. No secure chain of custody, sensitive data policy validation, or forensic admissibility. Public demo cannot accept sensitive records",
+      "source_refs": [
+        "S1",
+        "S7",
+        "S13",
+        "S15",
+        "S8",
+        "S9",
+        "S11"
+      ],
+      "organization": {
+        "value": "Human rights documentation, memory institutions, research NGOs",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S13",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Researcher/documentalist",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S13",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "advocate": {
+          "value": "Documentation supervisor or methodological lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S13",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "champion": {
+          "value": "Documentation supervisor or methodological lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S13",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "economic_decider": {
+          "value": "Programme director / organization head",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S13",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "budget_holder": {
+          "value": "Grant or documentation programme owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S13",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "technical_veto": {
+          "value": "Security/data protection and procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S8",
+            "S11"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        }
+      },
+      "buying_trigger": {
+        "value": "Public archive verification, report review or new funded documentation project",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S13",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Research/review hours and correction workload; avoid monetizing survivor harm",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S13",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct observation."
+        },
+        "scenario": {
+          "cases_per_month": 40,
+          "baseline_minutes": 60,
+          "target_minutes": 45,
+          "loaded_eur_per_hour": 50,
+          "baseline_monthly_labor_eur": 2000,
+          "gross_capacity_value_eur": 500,
+          "status": "ILLUSTRATIVE_NOT_MEASURED",
+          "boundary": "Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes."
+        },
+        "wtp_test": {
+          "value": "Confirm safety officer approval, methodology fit, grant owner and approved data scope; institutional deployment blocked.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S1",
+            "S7",
+            "S13",
+            "S15"
+          ],
+          "boundary": "Proposed; validate directly with the buying unit."
+        }
+      },
+      "alternatives": {
+        "value": "Secure archive and established documentation methodology",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S13",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "evidence_context": "PUBLIC_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "Employer vacancy only indexed; no software budget. No secure chain of custody, sensitive data policy validation, or forensic admissibility. Public demo cannot accept sensitive records",
+          "source_refs": [
+            "S8",
+            "S9",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Only public archival text or synthetic fixtures; no witness data, identity inference or operational targeting",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S8",
+          "S11"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      },
+      "roadmap_gap": {
+        "value": "Institutional identity, secure evidence handling and review controls not established in public release.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S1",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Absence of documented proof is not absence of code; internal plan is not deployed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking."
+      },
+      "validation_test": {
+        "value": "Confirm safety officer approval, methodology fit, grant owner and approved data scope; institutional deployment blocked.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S7",
+          "S13",
+          "S15"
+        ],
+        "boundary": "Proposed; validate directly with the buying unit."
+      }
+    }
+  ],
+  "fields": {
+    "demographics_interests": {
+      "age": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "gender": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "marital_status": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "children": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "location": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "occupation_job_title": {
+        "value": "Verification lead / editor / information integrity analyst",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "annual_income": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "controlled_budget": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "education": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "representative_quote": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "brands_influencers": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "information_sources": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "events_conferences": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "frustrations_fears": {
+      "keeps_awake": {
+        "value": "An incorrect assessment being circulated or attributed to the team.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "annoyances": {
+        "value": "Switching between a suspect passage, source search and notes.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "daily_challenges": {
+        "value": "Triage incoming content, distinguish signals from proof and journal decisions.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "blockers": {
+        "value": "Missing primary sources, ambiguous claims or limited review time.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "failing_systems": {
+        "value": "Unstructured notes or inconsistent verification handoffs.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "forced_interactions": {
+        "value": "Manual checking across multiple sources and platforms.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "feature_complaints": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "wants_aspirations": {
+      "self": {
+        "value": "Make inspectable evaluations.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "others": {
+        "value": "Give colleagues a traceable basis to review findings.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "aspiration": {
+        "value": "Be accountable for evidence quality rather than mere speed.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "goals": {
+        "value": "Establish a repeatable, human-reviewed verification method.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "values": {
+        "value": "Accuracy, provenance, uncertainty and independence.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "secret_desires": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "purchase_drivers": {
+      "must_have_features": {
+        "value": "Exact text spans, explanation, candidate-source inspection and human control.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "service_expectations": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "quality_expectations": {
+        "value": "Distinguish model outputs from established facts.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "price_purchase_considerations": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "deal_killers": {
+        "value": "Unsupported verdicts, unverified citations or unsuitable handling of sensitive content.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "common_objections": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "additional_stakeholders": {
+        "value": "Analyst, team lead, editor or security/procurement reviewer where relevant.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "decision_maker": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "advocate": {
+        "value": "Analyst who conducts verification.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "champion": {
+        "value": "Verification lead proposing a pilot.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "final_budget_authority": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "before_after": {
+      "HAVE": {
+        "before": {
+          "value": "Suspicious content and dispersed notes.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Structured findings and candidate sources for review.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "FEEL": {
+        "before": {
+          "value": "Uncertainty about an assertion.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Better informed, not guaranteed correct.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "AVERAGE_DAY": {
+        "before": {
+          "value": "Manual triage and repeated source checks.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Passage-level triage, source checking and human decision.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "STATUS": {
+        "before": {
+          "value": "Reviewer working from fragmented material.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Reviewer able to explain an assessment and its limits.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "EVIL_GOOD": {
+        "before": {
+          "value": "Unverified claims treated as settled.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Claims explicitly distinguished from proof; informed correction or escalation.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      }
+    },
+    "commercial": {
+      "trigger": {
+        "value": "Recurring public claim verification, pre-publication review or funded information integrity work",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S2",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "boundary": "Context does not establish a buyer's urgency."
+      },
+      "job_to_be_done": {
+        "value": "Investigate and substantiate a content assessment before responding.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "firmographics": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "technographics": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "economic_exposure": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "alternatives": {
+        "value": "Manual research, fact-checking workflows and general-purpose assistants.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "switching_cost": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "deadline": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "procurement": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No direct observation."
+      },
+      "acceptance_criteria": {
+        "value": "Pilot uses non-sensitive sample content; findings include exact passages, source candidates and reviewer disposition.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "success_metric": {
+        "value": "Measure median review time, reviewer agreement, source validity and missed/incorrect findings on a labeled sample.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "contractual_requirements": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "guarantee": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No direct observation."
+      },
+      "willingness_to_pay": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No direct observation."
+      }
+    }
+  },
+  "decision": {
+    "product_fit": "DOCUMENTED",
+    "market_validation": "BLOCKED",
+    "publication": "BLOCKED",
+    "reason": "Documented fit for public-text verification; internal institutional product concept is not deployed. Market signals establish tasks, not buyers. CRM v2 unavailability; historical best matches zero in v1. No direct interviews, approved budget, paid pilot or measured effectiveness.",
+    "next_action": "Start with editorial standards, information integrity and verification teams using only public/redacted test fixtures; human rights documentation discovery must remain safe. Gate all institutional delivery on data governance, evaluation and product implementation."
+  },
+  "base_version": {
+    "commit": "b4338b80ec2e8eae9e1234d464c901aa59983fb8",
+    "artifact_path": "avatars/perseval/perseval.json",
+    "compatibility": "v1 retained in branch and prior commit"
+  },
+  "score_contract": {
+    "weights": {
+      "economic_cost": 20,
+      "willingness_to_pay": 20,
+      "functional_fit": 15,
+      "recurrence": 15,
+      "regulatory_or_mandate_pressure": 10,
+      "purchase_authority": 10,
+      "commercial_access": 5,
+      "differentiation": 5
+    },
+    "metric_scale": "0–100 per criterion; score=sum(weight * criterion/100), only when every required criterion has observed or defensibly derived evidence. Null is not zero.",
+    "missing_policy": "No score or rank when criteria lack evidence. Evidence coverage weight disclosed separately.",
+    "criteria_evidence_rule": "Financial cost, WTP, actual buyer authority and access need direct observation; functional fit requires tested workflow, recurrence observed case logs, mandate explicitly scoped, differentiation comparison. Context sources are not buyer evidence.",
+    "confidence_scale": [
+      "NONE_DIRECT",
+      "DIRECT_SINGLE",
+      "DIRECT_CORROBORATED",
+      "PAID_VALIDATED"
+    ]
+  },
+  "product_paths": {
+    "public_now": "Non-sensitive content triage, quoted passage, candidate sources and draft response.",
+    "institutional_target": "Proposed secure, multi-user evidence and assurance workflow; roadmap only; no production readiness claimed.",
+    "hard_gates": [
+      "Approved data handling / security evidence",
+      "Tenant separation and access control proven",
+      "Evidence custody and provenance independently checked if required",
+      "Human review and correction process validated",
+      "Workload-specific performance measured and acceptable error rates",
+      "Actual purchasing authority and paid willingness to pay"
+    ]
+  },
+  "discovery_plan": {
+    "primary_buyer_roles": [
+      "head-information-integrity",
+      "editorial-standards-director",
+      "ngo",
+      "human-rights-doc-lead"
+    ],
+    "operational_user": "verification-team",
+    "secondary": [
+      "head-investigations",
+      "ai-assurance-director",
+      "osint",
+      "journalist",
+      "grc",
+      "communications"
+    ],
+    "defer": [
+      "due-diligence-manager",
+      "fraud",
+      "trust-safety",
+      "legal",
+      "cyber"
+    ],
+    "public_only": [
+      "consumer"
+    ],
+    "why": "Existing product supports narrow public-content review; roadmap favors editorial, civil-society and research. Institutional sources demonstrate problem context, not purchase. Priorities are hypotheses, not quantified ranks."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": "2.0.0",
+  "product": "Perseval",
+  "as_of": "2026-12-24",
+  "status": "REVIEW_ONLY",
+  "base_commit": "b4338b80ec2e8eae9e1234d464c901aa59983fb8",
+  "source_review": [
+    {
+      "source": "GitHub",
+      "result": "PASS",
+      "detail": "All six v1 files fetched and branch verified at base SHA. v1 schema and product artifacts remain; skill updated in Git history, new v2 files versioned."
+    },
+    {
+      "source": "MySite",
+      "result": "PASS_WITH_LIMIT",
+      "detail": "Overview, cases, analysis, data, dossier, disinformation and audience catalogue read. Documented functionality only; no runtime validation."
+    },
+    {
+      "source": "Drive",
+      "result": "PASS_WITH_LIMIT",
+      "detail": "Read product definition / institutional roadmap dated 23 Dec plus canonical training avatar read-only. Distinguishes proposed vs released; no identifiers or private text exported; no buyer interview found; search coverage not exhaustive."
+    },
+    {
+      "source": "NeoFort",
+      "result": "PASS_WITH_SCOPE_LIMIT",
+      "detail": "Current policies retrieved; current scoped avatar query found only related AI-security roles, not Perseval; reuse is not validation."
+    },
+    {
+      "source": "CRM",
+      "result": "UNAVAILABLE",
+      "detail": "Read discovery succeeded, exact six product-code queries, unfiltered ranked projection sample, catalogue, doctype metadata and retry timed out. Historical zero best matches in v1 retained without refresh; actual child offers, intent, order and invoice evidence not established."
+    },
+    {
+      "source": "Public primary sources",
+      "result": "PASS_WITH_LIMIT",
+      "detail": "Recent window 25 Nov–24 Dec; four official opened sources (EEAS blueprint and media support, JRC call, UKHSA guidance) plus two indexed official signals (EUDA workshop and OHCHR vacancy; direct access failed). No direct recent due-diligence procurement located. Excluded older and non-entailing results and did not treat closing dates as recent publication; no adjudicated buyer data."
+    }
+  ],
+  "priorities": {
+    "primary_buyer_roles": [
+      "head-information-integrity",
+      "editorial-standards-director",
+      "ngo",
+      "human-rights-doc-lead"
+    ],
+    "operational_user": "verification-team",
+    "secondary": [
+      "head-investigations",
+      "ai-assurance-director",
+      "osint",
+      "journalist",
+      "grc",
+      "communications"
+    ],
+    "defer": [
+      "due-diligence-manager",
+      "fraud",
+      "trust-safety",
+      "legal",
+      "cyber"
+    ],
+    "public_only": [
+      "consumer"
+    ],
+    "why": "Existing product supports narrow public-content review; roadmap favors editorial, civil-society and research. Institutional sources demonstrate problem context, not purchase. Priorities are hypotheses, not quantified ranks."
+  },
+  "candidate_count": 17,
+  "score": {
+    "weights": {
+      "economic_cost": 20,
+      "willingness_to_pay": 20,
+      "functional_fit": 15,
+      "recurrence": 15,
+      "regulatory_or_mandate_pressure": 10,
+      "purchase_authority": 10,
+      "commercial_access": 5,
+      "differentiation": 5
+    },
+    "criteria_count": 8,
+    "all_scores_null": true,
+    "coverage_weight_each": 0,
+    "interpretation": "No scores assigned; weights proposed not externally validated."
+  },
+  "historical_crm": {
+    "as_of": "2026-12-24",
+    "filter": "custom_best_match_item exact per code; no ranked-child coverage",
+    "records": [
+      {
+        "item_code": "UMT-PERSEVAL-EXTRA-SEAT",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-PERSEVAL-BUSINESS",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-PERSEVAL-PRO",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-PERSEVAL-STARTER",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-PERSEVAL-FREE",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-APP-PERSEVAL",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      }
+    ],
+    "status": "HISTORICAL_ONLY"
+  },
+  "current_crm": {
+    "status": "UNAVAILABLE",
+    "best_match_count": null,
+    "ranked_offer_count": null,
+    "observed_purchase_count": null,
+    "observed_intent_count": null
+  },
+  "public_source_boundary": "Funding, vacancy and policy signals demonstrate organizational context only; not software purchasing intent. No recent relevant due diligence procurement confirmed. UKHSA methodology applies to UKHSA, not generic legal obligations.",
+  "gates": [
+    {
+      "id": "schema_and_crossformat",
+      "status": "PASS",
+      "detail": "JSON Schema Draft 2020-12 + format checker; three deliberately malformed instances rejected; XML recursively equal to JSON; HTML parsed with unique anchors and 17 profiles, 228 evidence disclosures. Browser visual test not run."
+    },
+    {
+      "id": "source_references_and_scenario_arithmetic",
+      "status": "PASS",
+      "detail": "Unique source/candidate IDs, all references resolve, selected candidate and discovery IDs valid; score weights total 100 and criterion coverage computed; 16 illustrative scenarios recomputed with EUR precision; no empirical score."
+    },
+    {
+      "id": "scope_and_epistemic_labels",
+      "status": "PASS",
+      "detail": "All 17 candidate buyer confidence NONE_DIRECT; no monetary or demographic facts asserted."
+    },
+    {
+      "id": "live_product_efficiency_and_security",
+      "status": "NOT_RUN",
+      "detail": "Public documentation and internal roadmap only; institutional gates blocked."
+    },
+    {
+      "id": "commercial_buyer_validation",
+      "status": "BLOCKED",
+      "detail": "No direct buyer interviews or observed WTP or approved budget or sales transaction."
+    },
+    {
+      "id": "formal_NeoFort_judges",
+      "status": "NOT_RUN",
+      "detail": "Policies refreshed; no immutable evidence admission or judge replicas executed."
+    },
+    {
+      "id": "publication",
+      "status": "BLOCKED",
+      "detail": "Review artifact only; no production landing page edit."
+    }
+  ],
+  "validation_experiments": [
+    {
+      "phase": "Discovery",
+      "target": "Information integrity, editorial standards, verification and nonprofit programmes",
+      "protocol": "5–10 consenting buying units; interview operative and budget holder separately; record case frequency, trigger, last actual purchase, alternative, procurement line, rejected price, confidentiality constraints. Exploratory sample; not market prevalence."
+    },
+    {
+      "phase": "Pilot",
+      "target": "Bounded public/synthetic claim workload",
+      "protocol": "Pre-register paired tasks, baseline vs tool, reviewer time and validity of sources, blind error adjudication, abstention, uncertainty. No sensitive personal information; no performance claim until measured."
+    },
+    {
+      "phase": "Commercial",
+      "target": "Candidate economic decider",
+      "protocol": "Offer a tightly scoped paid pilot only after approved data path and acceptance criteria. Observe accepted price, sign-off and transaction; rejected offer and procurement veto retained."
+    },
+    {
+      "phase": "Institutional readiness",
+      "target": "High-consequence workflows",
+      "protocol": "Implement and test identity, retention/isolation, evidence custody, independent review, appropriate domain evaluation; no production or forensic promise before all required gates pass."
+    }
+  ]
+}

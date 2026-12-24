@@ -1,0 +1,1262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mckeopharma-web/copywriting/blob/egia/perseval-20261224/contracts/egia-avatar-v2.schema.json",
+  "title": "Evidence-Grounded Inductive Avatar v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "product",
+    "scope_url",
+    "as_of",
+    "status",
+    "selected_candidate",
+    "sources",
+    "policy_ids",
+    "capabilities",
+    "candidates",
+    "fields",
+    "decision",
+    "base_version",
+    "score_contract",
+    "product_paths",
+    "discovery_plan"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "REVIEW_ONLY",
+        "VALIDATED"
+      ]
+    },
+    "selected_candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "title",
+          "locator",
+          "scope",
+          "source_date",
+          "access"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^S[0-9]+$"
+          },
+          "kind": {
+            "enum": [
+              "FIRST_PARTY",
+              "ARCHETYPE",
+              "CRM_AGGREGATE",
+              "GOVERNANCE",
+              "BUYER_OBSERVATION",
+              "INDEPENDENT_RESEARCH",
+              "ROADMAP",
+              "PUBLIC_PRIMARY",
+              "PUBLIC_PRIMARY_INDEXED"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "access": {
+            "enum": [
+              "HISTORICAL_ONLY",
+              "READ_ONLY_PRIOR_AND_REVIEWED",
+              "READ_ONLY_CURRENT",
+              "OPENED",
+              "INDEX_ONLY",
+              "UNAVAILABLE"
+            ]
+          }
+        }
+      }
+    },
+    "policy_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/field"
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "role",
+          "priority",
+          "status",
+          "rationale",
+          "capability",
+          "gap",
+          "source_refs",
+          "organization",
+          "buying_unit",
+          "buying_trigger",
+          "economics",
+          "alternatives",
+          "evidence_context",
+          "buyer_confidence",
+          "functional_fit",
+          "contradictory_evidence",
+          "pilot_scope",
+          "roadmap_gap",
+          "score",
+          "validation_test"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "priority": {
+            "enum": [
+              "PRIMARY_DISCOVERY",
+              "SECONDARY_DISCOVERY",
+              "PUBLIC_USE_CASE",
+              "DEFER"
+            ]
+          },
+          "status": {
+            "enum": [
+              "HYPOTHESIS",
+              "OBSERVED",
+              "VALIDATED"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "capability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "gap": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]+$"
+            },
+            "uniqueItems": true
+          },
+          "organization": {
+            "$ref": "#/$defs/field"
+          },
+          "buying_unit": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "user",
+              "advocate",
+              "champion",
+              "economic_decider",
+              "budget_holder",
+              "technical_veto",
+              "confirmed_authority"
+            ],
+            "properties": {
+              "user": {
+                "$ref": "#/$defs/field"
+              },
+              "advocate": {
+                "$ref": "#/$defs/field"
+              },
+              "champion": {
+                "$ref": "#/$defs/field"
+              },
+              "economic_decider": {
+                "$ref": "#/$defs/field"
+              },
+              "budget_holder": {
+                "$ref": "#/$defs/field"
+              },
+              "technical_veto": {
+                "$ref": "#/$defs/field"
+              },
+              "confirmed_authority": {
+                "$ref": "#/$defs/field"
+              }
+            }
+          },
+          "buying_trigger": {
+            "$ref": "#/$defs/field"
+          },
+          "economics": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "cost_driver",
+              "observed_baseline",
+              "observed_wtp",
+              "approved_budget",
+              "scenario",
+              "wtp_test"
+            ],
+            "properties": {
+              "cost_driver": {
+                "$ref": "#/$defs/field"
+              },
+              "observed_baseline": {
+                "$ref": "#/$defs/field"
+              },
+              "observed_wtp": {
+                "$ref": "#/$defs/field"
+              },
+              "approved_budget": {
+                "$ref": "#/$defs/field"
+              },
+              "scenario": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "cases_per_month",
+                      "baseline_minutes",
+                      "target_minutes",
+                      "loaded_eur_per_hour",
+                      "baseline_monthly_labor_eur",
+                      "gross_capacity_value_eur",
+                      "status",
+                      "boundary"
+                    ],
+                    "properties": {
+                      "cases_per_month": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "baseline_minutes": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "target_minutes": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "loaded_eur_per_hour": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "baseline_monthly_labor_eur": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "gross_capacity_value_eur": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "status": {
+                        "const": "ILLUSTRATIVE_NOT_MEASURED"
+                      },
+                      "boundary": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "wtp_test": {
+                "$ref": "#/$defs/field"
+              }
+            }
+          },
+          "alternatives": {
+            "$ref": "#/$defs/field"
+          },
+          "evidence_context": {
+            "enum": [
+              "PUBLIC_CONTEXT",
+              "INDEXED_CONTEXT",
+              "PRODUCT_CONTEXT",
+              "DIRECT_BUYER"
+            ]
+          },
+          "buyer_confidence": {
+            "enum": [
+              "NONE_DIRECT",
+              "DIRECT_SINGLE",
+              "DIRECT_CORROBORATED",
+              "PAID_VALIDATED"
+            ]
+          },
+          "functional_fit": {
+            "enum": [
+              "BOUNDED_PUBLIC_WORKFLOW",
+              "CONDITIONAL",
+              "VALIDATED"
+            ]
+          },
+          "contradictory_evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "finding",
+                "source_refs"
+              ],
+              "properties": {
+                "finding": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_refs": {
+                  "$ref": "#/$defs/refs"
+                }
+              }
+            }
+          },
+          "pilot_scope": {
+            "$ref": "#/$defs/field"
+          },
+          "roadmap_gap": {
+            "$ref": "#/$defs/field"
+          },
+          "score": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "criteria",
+              "weighted_score",
+              "coverage_weight",
+              "confidence",
+              "reason"
+            ],
+            "properties": {
+              "criteria": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "economic_cost",
+                  "willingness_to_pay",
+                  "functional_fit",
+                  "recurrence",
+                  "regulatory_or_mandate_pressure",
+                  "purchase_authority",
+                  "commercial_access",
+                  "differentiation"
+                ],
+                "properties": {
+                  "economic_cost": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "willingness_to_pay": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "functional_fit": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "recurrence": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "regulatory_or_mandate_pressure": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "purchase_authority": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "commercial_access": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "differentiation": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  }
+                }
+              },
+              "weighted_score": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "coverage_weight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "confidence": {
+                "enum": [
+                  "NO_DIRECT_BUYER_EVIDENCE",
+                  "PARTIAL",
+                  "VALIDATED"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "validation_test": {
+            "$ref": "#/$defs/field"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "buyer_confidence": {
+                  "const": "NONE_DIRECT"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "status": {
+                  "const": "HYPOTHESIS"
+                },
+                "score": {
+                  "properties": {
+                    "weighted_score": {
+                      "type": "null"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "demographics_interests",
+        "frustrations_fears",
+        "wants_aspirations",
+        "purchase_drivers",
+        "before_after",
+        "commercial"
+      ],
+      "properties": {
+        "demographics_interests": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "age",
+            "gender",
+            "marital_status",
+            "children",
+            "location",
+            "occupation_job_title",
+            "annual_income",
+            "controlled_budget",
+            "education",
+            "representative_quote",
+            "brands_influencers",
+            "information_sources",
+            "events_conferences"
+          ],
+          "properties": {
+            "age": {
+              "$ref": "#/$defs/field"
+            },
+            "gender": {
+              "$ref": "#/$defs/field"
+            },
+            "marital_status": {
+              "$ref": "#/$defs/field"
+            },
+            "children": {
+              "$ref": "#/$defs/field"
+            },
+            "location": {
+              "$ref": "#/$defs/field"
+            },
+            "occupation_job_title": {
+              "$ref": "#/$defs/field"
+            },
+            "annual_income": {
+              "$ref": "#/$defs/field"
+            },
+            "controlled_budget": {
+              "$ref": "#/$defs/field"
+            },
+            "education": {
+              "$ref": "#/$defs/field"
+            },
+            "representative_quote": {
+              "$ref": "#/$defs/field"
+            },
+            "brands_influencers": {
+              "$ref": "#/$defs/field"
+            },
+            "information_sources": {
+              "$ref": "#/$defs/field"
+            },
+            "events_conferences": {
+              "$ref": "#/$defs/field"
+            }
+          }
+        },
+        "frustrations_fears": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "keeps_awake",
+            "annoyances",
+            "daily_challenges",
+            "blockers",
+            "failing_systems",
+            "forced_interactions",
+            "feature_complaints"
+          ],
+          "properties": {
+            "keeps_awake": {
+              "$ref": "#/$defs/field"
+            },
+            "annoyances": {
+              "$ref": "#/$defs/field"
+            },
+            "daily_challenges": {
+              "$ref": "#/$defs/field"
+            },
+            "blockers": {
+              "$ref": "#/$defs/field"
+            },
+            "failing_systems": {
+              "$ref": "#/$defs/field"
+            },
+            "forced_interactions": {
+              "$ref": "#/$defs/field"
+            },
+            "feature_complaints": {
+              "$ref": "#/$defs/field"
+            }
+          }
+        },
+        "wants_aspirations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "self",
+            "others",
+            "aspiration",
+            "goals",
+            "values",
+            "secret_desires"
+          ],
+          "properties": {
+            "self": {
+              "$ref": "#/$defs/field"
+            },
+            "others": {
+              "$ref": "#/$defs/field"
+            },
+            "aspiration": {
+              "$ref": "#/$defs/field"
+            },
+            "goals": {
+              "$ref": "#/$defs/field"
+            },
+            "values": {
+              "$ref": "#/$defs/field"
+            },
+            "secret_desires": {
+              "$ref": "#/$defs/field"
+            }
+          }
+        },
+        "purchase_drivers": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "must_have_features",
+            "service_expectations",
+            "quality_expectations",
+            "price_purchase_considerations",
+            "deal_killers",
+            "common_objections",
+            "additional_stakeholders",
+            "decision_maker",
+            "advocate",
+            "champion",
+            "final_budget_authority"
+          ],
+          "properties": {
+            "must_have_features": {
+              "$ref": "#/$defs/field"
+            },
+            "service_expectations": {
+              "$ref": "#/$defs/field"
+            },
+            "quality_expectations": {
+              "$ref": "#/$defs/field"
+            },
+            "price_purchase_considerations": {
+              "$ref": "#/$defs/field"
+            },
+            "deal_killers": {
+              "$ref": "#/$defs/field"
+            },
+            "common_objections": {
+              "$ref": "#/$defs/field"
+            },
+            "additional_stakeholders": {
+              "$ref": "#/$defs/field"
+            },
+            "decision_maker": {
+              "$ref": "#/$defs/field"
+            },
+            "advocate": {
+              "$ref": "#/$defs/field"
+            },
+            "champion": {
+              "$ref": "#/$defs/field"
+            },
+            "final_budget_authority": {
+              "$ref": "#/$defs/field"
+            }
+          }
+        },
+        "before_after": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "HAVE",
+            "FEEL",
+            "AVERAGE_DAY",
+            "STATUS",
+            "EVIL_GOOD"
+          ],
+          "properties": {
+            "HAVE": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "before",
+                "after"
+              ],
+              "properties": {
+                "before": {
+                  "$ref": "#/$defs/field"
+                },
+                "after": {
+                  "$ref": "#/$defs/field"
+                }
+              }
+            },
+            "FEEL": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "before",
+                "after"
+              ],
+              "properties": {
+                "before": {
+                  "$ref": "#/$defs/field"
+                },
+                "after": {
+                  "$ref": "#/$defs/field"
+                }
+              }
+            },
+            "AVERAGE_DAY": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "before",
+                "after"
+              ],
+              "properties": {
+                "before": {
+                  "$ref": "#/$defs/field"
+                },
+                "after": {
+                  "$ref": "#/$defs/field"
+                }
+              }
+            },
+            "STATUS": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "before",
+                "after"
+              ],
+              "properties": {
+                "before": {
+                  "$ref": "#/$defs/field"
+                },
+                "after": {
+                  "$ref": "#/$defs/field"
+                }
+              }
+            },
+            "EVIL_GOOD": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "before",
+                "after"
+              ],
+              "properties": {
+                "before": {
+                  "$ref": "#/$defs/field"
+                },
+                "after": {
+                  "$ref": "#/$defs/field"
+                }
+              }
+            }
+          }
+        },
+        "commercial": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "trigger",
+            "job_to_be_done",
+            "firmographics",
+            "technographics",
+            "economic_exposure",
+            "alternatives",
+            "switching_cost",
+            "deadline",
+            "procurement",
+            "acceptance_criteria",
+            "success_metric",
+            "contractual_requirements",
+            "guarantee",
+            "willingness_to_pay"
+          ],
+          "properties": {
+            "trigger": {
+              "$ref": "#/$defs/field"
+            },
+            "job_to_be_done": {
+              "$ref": "#/$defs/field"
+            },
+            "firmographics": {
+              "$ref": "#/$defs/field"
+            },
+            "technographics": {
+              "$ref": "#/$defs/field"
+            },
+            "economic_exposure": {
+              "$ref": "#/$defs/field"
+            },
+            "alternatives": {
+              "$ref": "#/$defs/field"
+            },
+            "switching_cost": {
+              "$ref": "#/$defs/field"
+            },
+            "deadline": {
+              "$ref": "#/$defs/field"
+            },
+            "procurement": {
+              "$ref": "#/$defs/field"
+            },
+            "acceptance_criteria": {
+              "$ref": "#/$defs/field"
+            },
+            "success_metric": {
+              "$ref": "#/$defs/field"
+            },
+            "contractual_requirements": {
+              "$ref": "#/$defs/field"
+            },
+            "guarantee": {
+              "$ref": "#/$defs/field"
+            },
+            "willingness_to_pay": {
+              "$ref": "#/$defs/field"
+            }
+          }
+        }
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product_fit",
+        "market_validation",
+        "publication",
+        "reason",
+        "next_action"
+      ],
+      "properties": {
+        "product_fit": {
+          "enum": [
+            "DOCUMENTED",
+            "BLOCKED",
+            "VALIDATED"
+          ]
+        },
+        "market_validation": {
+          "enum": [
+            "BLOCKED",
+            "VALIDATED"
+          ]
+        },
+        "publication": {
+          "enum": [
+            "BLOCKED",
+            "ALLOWED"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "next_action": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "base_version": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commit",
+        "artifact_path",
+        "compatibility"
+      ],
+      "properties": {
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "artifact_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "compatibility": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "score_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "weights",
+        "metric_scale",
+        "missing_policy",
+        "criteria_evidence_rule",
+        "confidence_scale"
+      ],
+      "properties": {
+        "weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "economic_cost",
+            "willingness_to_pay",
+            "functional_fit",
+            "recurrence",
+            "regulatory_or_mandate_pressure",
+            "purchase_authority",
+            "commercial_access",
+            "differentiation"
+          ],
+          "properties": {
+            "economic_cost": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "willingness_to_pay": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "functional_fit": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "recurrence": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "regulatory_or_mandate_pressure": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "purchase_authority": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "commercial_access": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "differentiation": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        },
+        "metric_scale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "missing_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "criteria_evidence_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence_scale": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "product_paths": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "public_now",
+        "institutional_target",
+        "hard_gates"
+      ],
+      "properties": {
+        "public_now": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institutional_target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hard_gates": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "discovery_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "primary_buyer_roles",
+        "operational_user",
+        "secondary",
+        "defer",
+        "public_only",
+        "why"
+      ],
+      "properties": {
+        "primary_buyer_roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "operational_user": {
+          "type": "string",
+          "minLength": 1
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "defer": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "public_only": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "$defs": {
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "status",
+        "source_refs",
+        "boundary"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "DOCUMENTED",
+            "OBSERVED",
+            "DERIVED",
+            "HYPOTHESIS",
+            "NOT_EVIDENCED",
+            "TO_RESEARCH",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^S[0-9]+$"
+          },
+          "uniqueItems": true
+        },
+        "boundary": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "DOCUMENTED",
+                  "OBSERVED",
+                  "DERIVED"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_refs": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "NOT_EVIDENCED"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "refs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^S[0-9]+$"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "VALIDATED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "decision": {
+            "properties": {
+              "market_validation": {
+                "const": "VALIDATED"
+              },
+              "publication": {
+                "const": "ALLOWED"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "VALIDATED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "candidates": {
+            "contains": {
+              "properties": {
+                "status": {
+                  "const": "VALIDATED"
+                },
+                "buyer_confidence": {
+                  "const": "PAID_VALIDATED"
+                }
+              },
+              "required": [
+                "status",
+                "buyer_confidence"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

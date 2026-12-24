@@ -1,0 +1,4999 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<egia>
+  <schema_version>2.0.0</schema_version>
+  <id>egia:perseval:verification-team:v2</id>
+  <product>Perseval</product>
+  <scope_url>https://docs.mickael-umt.com/docs/plateforme/perseval</scope_url>
+  <as_of>2026-12-24</as_of>
+  <status>REVIEW_ONLY</status>
+  <selected_candidate>verification-team</selected_candidate>
+  <sources>
+    <item>
+      <id>S1</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — overview</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval</locator>
+      <scope>Documented capabilities and limits; not outcomes or buyer behavior.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S2</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — use cases</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval/cas-usage</locator>
+      <scope>Illustrative workflows for consumers and verification teams; not measured adoption.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S3</id>
+      <kind>ARCHETYPE</kind>
+      <title>Published audience catalogue</title>
+      <locator>https://mickael-umt.com/engagement/audiences/</locator>
+      <scope>Existing role models; not real buyer interviews or reusable proof.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S4</id>
+      <kind>CRM_AGGREGATE</kind>
+      <title>CRM item-code exact best-match queries</title>
+      <locator>ERPNext / Lead Offer Match Projection; six Perseval item codes</locator>
+      <scope>Zero returned best-match records for each exact code; not all ranked offers, purchases, demand, or usage.</scope>
+      <source_date nil="true"/>
+      <access>HISTORICAL_ONLY</access>
+    </item>
+    <item>
+      <id>S5</id>
+      <kind>GOVERNANCE</kind>
+      <title>Current NeoFort avatar contracts and evidence policies</title>
+      <locator>NeoFort current=true; customer avatar contracts and evidence gates</locator>
+      <scope>Rules for evidence and page-scoped reuse; not buyer facts.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S6</id>
+      <kind>ARCHETYPE</kind>
+      <title>Read-only Drive avatar and AI security specification</title>
+      <locator>Private source reviewed; identifiers omitted in public repository</locator>
+      <scope>Existing training archetype and governance content design; neither constitutes a Perseval customer observation.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S7</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — analysis</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval/analyser</locator>
+      <scope>Input bounds, five candidate sources, human verification; not accuracy or scale.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S8</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — data and confidentiality</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval/donnees</locator>
+      <scope>External model/search processing and server retention of response with 200 characters; avoid sensitive data; do not infer enterprise security.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S9</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — dossiers and backups</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval/dossiers</locator>
+      <scope>Optional local history up to 100; account state described but overview says not released; images not retained; backups may contain sensitive text.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S10</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — disinformation</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval/desinformation</locator>
+      <scope>French/English only, no labeled dataset evaluation, patterns not truth; draft response, not publication.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S11</id>
+      <kind>ROADMAP</kind>
+      <title>Perseval institutional assurance product definition (private; read only)</title>
+      <locator>Private Drive document; no private identifier exported</locator>
+      <scope>Dated design proposal; targets editorial, memory, human rights and research teams. Institutional identity, secure evidence custody, review and audit capabilities are planned, not demonstrated.</scope>
+      <source_date>2026-12-23</source_date>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S12</id>
+      <kind>PUBLIC_PRIMARY</kind>
+      <title>EEAS — EU FIMI blueprint announcement</title>
+      <locator>https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en?s=232</locator>
+      <scope>Policy signal: institutional detection, response and coordination; not an RFQ or supplier allocation.</scope>
+      <source_date>2026-12-15</source_date>
+      <access>OPENED</access>
+    </item>
+    <item>
+      <id>S13</id>
+      <kind>PUBLIC_PRIMARY</kind>
+      <title>JRC — democratic resilience stakeholder platform call</title>
+      <locator>https://knowledge-for-policy.ec.europa.eu/news/call-expressions-interest-stakeholder-platform-centre-democratic-resilience_en</locator>
+      <scope>Civil society, media and research eligible for knowledge exchange; 17 Jan 2027 deadline; no procurement or Perseval buyer demand.</scope>
+      <source_date>2026-11-25</source_date>
+      <access>OPENED</access>
+    </item>
+    <item>
+      <id>S14</id>
+      <kind>PUBLIC_PRIMARY_INDEXED</kind>
+      <title>EUDA — AI and OSINT workshop</title>
+      <locator>https://www.euda.europa.eu/news/2026/ai-meets-open-source-intelligence-opportunities-and-challenges-eu-justice-and-home-affairs-agencies_et</locator>
+      <scope>Indexed official text describes agency discussions on verification, bias, privacy and security; direct open failed; no procurement.</scope>
+      <source_date>2026-12-10</source_date>
+      <access>INDEX_ONLY</access>
+    </item>
+    <item>
+      <id>S15</id>
+      <kind>PUBLIC_PRIMARY_INDEXED</kind>
+      <title>OHCHR — digital investigation vacancy</title>
+      <locator>https://inspira.un.org/psc/UNCAREERS/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&amp;JobOpeningId=289195&amp;Page=UN_JOB_DETAIL&amp;languageCd=ENG</locator>
+      <scope>Indexed employer notice identifies digital investigation duties; direct open redirects to sign-in; no software budget; vacancy closed.</scope>
+      <source_date>2026-11-26</source_date>
+      <access>INDEX_ONLY</access>
+    </item>
+    <item>
+      <id>S16</id>
+      <kind>PUBLIC_PRIMARY</kind>
+      <title>UKHSA — responsible AI in evidence synthesis</title>
+      <locator>https://www.gov.uk/government/publications/responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis-ukhsa-principles/ukhsa-principles-for-the-responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis</locator>
+      <scope>Agency describes resource-intensive reviews and human accountability; requirement signal, not Perseval validation or price.</scope>
+      <source_date>2026-12-21</source_date>
+      <access>OPENED</access>
+    </item>
+    <item>
+      <id>S17</id>
+      <kind>PUBLIC_PRIMARY</kind>
+      <title>EEAS — emergency media support call</title>
+      <locator>https://www.eeas.europa.eu/delegations/ukraine/russias-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum-0_en?s=232</locator>
+      <scope>EUR 150,000 aggregate grants, EUR 5,000–15,000 per recipient for up to six months in specific Ukrainian emergency programme; closed 16 Dec. General newsroom support, NOT software budget or price.</scope>
+      <source_date>2026-12-03</source_date>
+      <access>OPENED</access>
+    </item>
+    <item>
+      <id>S18</id>
+      <kind>GOVERNANCE</kind>
+      <title>Current NeoFort policy refresh</title>
+      <locator>NeoFort current=true; CustomerAvatarContract, EvidenceDeterministicGatePolicy, EpistemicClassificationPolicy, LLMJudgeDeterminismPolicy, EvidenceAgentExploitabilityPolicy and EvidencePlacementPolicy</locator>
+      <scope>Unsupported buyer attributes stay hypotheses; no current Perseval-specific avatar found in scoped search. Prior policies not automatically transferable.</scope>
+      <source_date>2026-12-24</source_date>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S19</id>
+      <kind>CRM_AGGREGATE</kind>
+      <title>CRM v2 query attempts</title>
+      <locator>ERPNext / Lead Offer Match Projection; item codes and unfiltered ranked projection</locator>
+      <scope>Discovery succeeded; subsequent exact filters, ranked sample and catalogue reads timed out; old v1 zero result is historical, not refreshed.</scope>
+      <source_date>2026-12-24</source_date>
+      <access>UNAVAILABLE</access>
+    </item>
+  </sources>
+  <policy_ids>
+    <item>contract:customer-avatar:audiences:2026-09-03</item>
+    <item>contract:customer-avatar:it:2026-09-03-v3</item>
+    <item>policy:neofort:identifier-uri-v1</item>
+    <item>policy:evidence:canonical-epistemic-classification-v2</item>
+    <item>policy:evidence-agent-exploitability:deterministic-preflight-v2</item>
+    <item>policy:evidence-agent-exploitability:proof-carrying-v3</item>
+    <item>policy:llm-judge:deterministic-execution-v2</item>
+    <item>policy:evidence-judge-applicability:v2</item>
+    <item>policy:evidence-judge-verdict-normalization:v2</item>
+    <item>evidence-placement-policy:site-v5</item>
+    <item>policy:evidence-placement:claim-span-entailment-v2</item>
+    <item>policy:copy-claim:sources-per-section-v1</item>
+  </policy_ids>
+  <capabilities>
+    <item>
+      <value>Text, image or link analysis for scam, disinformation and legal claims.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Findings expose exact passage, rule/model origin, severity, confidence and explanation.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Candidate source search; conclusions require human verification.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Public no-account access, visitor usage limit; French and English; public MCP.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>History, dossiers, backup and response preparation; no automated publication or sending.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Account-based version is in preparation, not publicly released.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Text ≤100,000 characters; image ≤5 MiB; Instagram/TikTok retrieval reads captions only; candidate search returns no more than five pages.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S7</item>
+      </source_refs>
+      <boundary>First-party documentation, not a runtime test or performance claim.</boundary>
+    </item>
+    <item>
+      <value>Anonymized or public inputs only for discovery; processing may use external providers and the server may retain 200 characters and response.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S8</item>
+      </source_refs>
+      <boundary>First-party documentation, not a runtime test or performance claim.</boundary>
+    </item>
+    <item>
+      <value>Optional anonymous browser history holds at most 100 records; images not retained; exports contain analyzed text.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S9</item>
+      </source_refs>
+      <boundary>First-party documentation, not a runtime test or performance claim.</boundary>
+    </item>
+    <item>
+      <value>Disinformation lens is not evaluated against a labeled dataset according to documentation; satire/opinion may trigger signals.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S10</item>
+      </source_refs>
+      <boundary>First-party documentation, not a runtime test or performance claim.</boundary>
+    </item>
+  </capabilities>
+  <candidates>
+    <item>
+      <id>verification-team</id>
+      <role>Verification team lead / analyst</role>
+      <priority>PRIMARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Documentation explicitly describes team investigation and backups.</rationale>
+      <capability>Team records, evidence search, passage inspection</capability>
+      <gap>No direct buyer observation; candidates are not verified; local history is not shared audit</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S7</item>
+        <item>S9</item>
+        <item>S13</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Verification desks, fact-checking units</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S9</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Verification analyst</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S9</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Lead reviewer</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S9</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Lead reviewer</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S9</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Editorial or programme director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S9</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Editorial/research operations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S9</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Repeated incoming public claim checks or verification backlog</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S9</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Time per case × monthly case volume; correction and re-review hours</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S9</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>60</cases_per_month>
+          <baseline_minutes>35</baseline_minutes>
+          <target_minutes>20</target_minutes>
+          <loaded_eur_per_hour>45</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>1575</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>675</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Confirm recurring queue, authority, actual spend and agreed benchmark.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S9</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Manual primary-source lookup; shared spreadsheets and notes</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S9</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>BOUNDED_PUBLIC_WORKFLOW</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>No direct buyer observation; candidates are not verified; local history is not shared audit</finding>
+          <source_refs>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public/synthetic claim pilot only</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Confirm recurring queue, authority, actual spend and agreed benchmark.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S9</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>grc</id>
+      <role>AI governance / risk / security leader</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Existing public AI-security role model; Perseval overlaps with assessment, not AI release control.</rationale>
+      <capability>Explainable findings and human review</capability>
+      <gap>No control registry, independent assurance, or enterprise identity proven; adjacent rather than core GRC</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S3</item>
+        <item>S8</item>
+        <item>S10</item>
+        <item>S16</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Regulated firms and internal AI governance</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S8</item>
+          <item>S10</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Risk or compliance analyst</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>AI governance lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>AI governance lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Chief risk officer / CIO</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Risk or technology budget</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Governance review where generated claims are used</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S8</item>
+          <item>S10</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Review hours + remediation of unsupported claims; not regulatory fine avoidance</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>40</cases_per_month>
+          <baseline_minutes>45</baseline_minutes>
+          <target_minutes>30</target_minutes>
+          <loaded_eur_per_hour>75</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>2250</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>750</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Confirm content-risk remit rather than release-control remit.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>GRC register and model evaluation workflow</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S8</item>
+          <item>S10</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>No control registry, independent assurance, or enterprise identity proven; adjacent rather than core GRC</finding>
+          <source_refs>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public/synthetic output review only</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Confirm content-risk remit rather than release-control remit.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S8</item>
+          <item>S10</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>osint</id>
+      <role>OSINT analyst</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Source-candidate research and bounded content review fit workflow.</rationale>
+      <capability>Evidence search, analysis</capability>
+      <gap>Not bulk ingestion, preservation, geo-verification or forensic chain; direct EUDA open failed</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S7</item>
+        <item>S14</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Research and public-source investigation teams</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S14</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>OSINT analyst</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S14</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Investigation supervisor</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S14</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Investigation supervisor</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S14</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Head of research/investigations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S14</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Research or investigation operations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S14</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Public claim investigation with dispersed candidate sources</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S14</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Analyst hours per lead and rework</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S14</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>80</cases_per_month>
+          <baseline_minutes>40</baseline_minutes>
+          <target_minutes>25</target_minutes>
+          <loaded_eur_per_hour>60</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>3200</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>1200</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Confirm restricted workload, privacy, reproducible source checking.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S14</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Manual OSINT research, specialized source collections</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S14</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>INDEXED_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Not bulk ingestion, preservation, geo-verification or forensic chain; direct EUDA open failed</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public text only; no targeting persons</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Confirm restricted workload, privacy, reproducible source checking.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S14</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>journalist</id>
+      <role>Investigative journalist / fact-checker</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Documented viral-claim workflow matches editorial verification tasks.</rationale>
+      <capability>Disinformation diagnosis, candidate sources</capability>
+      <gap>Candidate sources limited; funder support not software spend; confidentiality and media verification not proven</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S7</item>
+        <item>S10</item>
+        <item>S13</item>
+        <item>S17</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Newsrooms and fact-checking desks</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Journalist</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Fact-check editor</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Fact-check editor</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Editorial director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Editorial operations or grant</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Pre-publication claim review or correction request</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Research hours and editorial review time; actual correction costs unknown</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>50</cases_per_month>
+          <baseline_minutes>40</baseline_minutes>
+          <target_minutes>25</target_minutes>
+          <loaded_eur_per_hour>45</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>1500</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>562.5</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Observe editorial workflow and source confidentiality requirement.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Manual research, editorial checklist, source archives</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>BOUNDED_PUBLIC_WORKFLOW</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Candidate sources limited; funder support not software spend; confidentiality and media verification not proven</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public claim verification; no confidential sources</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Observe editorial workflow and source confidentiality requirement.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>consumer</id>
+      <role>Individual scam-check user</role>
+      <priority>PUBLIC_USE_CASE</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Documentation explicitly lists suspicious bank message and investment promise.</rationale>
+      <capability>Checker, Scam lens</capability>
+      <gap>Free alternative and episodic need; no consumer payment evidence</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S8</item>
+        <item>S19</item>
+      </source_refs>
+      <organization>
+        <value>Individuals checking suspicious public or redacted messages</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Individual</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Self / trusted adviser</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Self / trusted adviser</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Individual</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Household discretionary spend</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Suspicious message or offer</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Time and potential loss; no avoided-loss attribution</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario nil="true"/>
+        <wtp_test>
+          <value>Test repeat use separately from subscription intent.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Bank/provider official contact and free checks</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>BOUNDED_PUBLIC_WORKFLOW</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Free alternative and episodic need; no consumer payment evidence</finding>
+          <source_refs>
+            <item>S19</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Redact personal data; refer to official organization</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Test repeat use separately from subscription intent.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>fraud</id>
+      <role>Fraud analyst</role>
+      <priority>DEFER</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Scam signals may assist manual triage.</rationale>
+      <capability>Scam lens, exact passages</capability>
+      <gap>No transaction integration, precision/recall, secure tenancy or case audit; high error costs</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S7</item>
+        <item>S10</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Financial and platform fraud operations</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Fraud reviewer</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Fraud operations manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Fraud operations manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Head of fraud / COO</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Fraud tooling</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Suspicious message queue</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Manual triage and escalation time; losses require adjudicated causality</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>100</cases_per_month>
+          <baseline_minutes>20</baseline_minutes>
+          <target_minutes>15</target_minutes>
+          <loaded_eur_per_hour>55</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>1833.33</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>458.33</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Require labeled corpus, approved data path and integration proof.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Existing fraud case management and rules</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>No transaction integration, precision/recall, secure tenancy or case audit; high error costs</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Synthetic message evaluation only</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Require labeled corpus, approved data path and integration proof.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>trust-safety</id>
+      <role>Trust &amp; Safety manager</role>
+      <priority>DEFER</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Disinformation analysis overlaps with content assessment.</rationale>
+      <capability>Red/Blue Team, findings</capability>
+      <gap>No throughput benchmark, moderation enforcement, appeals, calibrated quality or integration</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S10</item>
+        <item>S12</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Online platforms and moderation operations</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Policy reviewer</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Trust &amp; Safety operations lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Trust &amp; Safety operations lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>VP Trust &amp; Safety / COO</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Platform integrity operations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>High volume content review or policy update</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Case review, appeal and adjudication time</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>250</cases_per_month>
+          <baseline_minutes>12</baseline_minutes>
+          <target_minutes>8</target_minutes>
+          <loaded_eur_per_hour>50</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>2500</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>833.33</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Validate reviewer quality and platform scale requirements.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Moderation queues, policy rules and internal tooling</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>No throughput benchmark, moderation enforcement, appeals, calibrated quality or integration</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public text sample only; no automated sanctions</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Validate reviewer quality and platform scale requirements.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>ngo</id>
+      <role>NGO information integrity programme lead</role>
+      <priority>PRIMARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Potential fit for evidence-reviewed public information.</rationale>
+      <capability>Sources, countermeasures</capability>
+      <gap>Grant eligibility does not imply purchase; exposed persons and private testimony cannot be uploaded to demo</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S10</item>
+        <item>S12</item>
+        <item>S13</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Civil society, media literacy and research programmes</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Programme researcher</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Programme lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Programme lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Executive/programme director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Grant owner or finance director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Funded programme, research deliverable or partner review</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Research and supervision hours; fund eligibility and overhead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>50</cases_per_month>
+          <baseline_minutes>45</baseline_minutes>
+          <target_minutes>30</target_minutes>
+          <loaded_eur_per_hour>40</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>1500</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>500</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Find approved grant line and budget owner; do not transfer grant totals.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Manual monitoring and human-reviewed reports</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>BOUNDED_PUBLIC_WORKFLOW</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Grant eligibility does not imply purchase; exposed persons and private testimony cannot be uploaded to demo</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public material and authorized redacted fixtures</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Find approved grant line and budget owner; do not transfer grant totals.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>legal</id>
+      <role>Legal analyst</role>
+      <priority>DEFER</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Legal reference lens documented as a lead, not legal advice.</rationale>
+      <capability>Legal reference checking</capability>
+      <gap>Legal reference is a lead, not advice or jurisdiction-complete research; confidential data unsafe</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Counsel and legal research units</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Legal researcher</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Supervising lawyer</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Supervising lawyer</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>General counsel / partner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Legal operations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Need to assess a public legal assertion</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Research and senior review time; error costs unknown</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>30</cases_per_month>
+          <baseline_minutes>60</baseline_minutes>
+          <target_minutes>45</target_minutes>
+          <loaded_eur_per_hour>100</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>3000</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>750</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Expert jurisdiction review and data governance required.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S8</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Official legislation and legal databases</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Legal reference is a lead, not advice or jurisdiction-complete research; confidential data unsafe</finding>
+          <source_refs>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public reference-check exercises only</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Expert jurisdiction review and data governance required.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S8</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>communications</id>
+      <role>Corporate communications lead</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Response preparation fits suspected misinformation triage.</rationale>
+      <capability>Blue Team, evidence candidates</capability>
+      <gap>No broad monitoring, no automatic publication, no causal mitigation claim</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S10</item>
+        <item>S12</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Organizations with public information monitoring</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Communications analyst</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Communications manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Communications manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Director of communications</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Communications or reputation budget</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Public correction request or viral claim</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Triage and response drafting time; no reputational-loss estimate</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>40</cases_per_month>
+          <baseline_minutes>35</baseline_minutes>
+          <target_minutes>25</target_minutes>
+          <loaded_eur_per_hour>55</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>1283.33</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>366.67</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Establish recurring claim review independent of crisis frequency.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S10</item>
+            <item>S12</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Media monitoring and approved response workflows</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>No broad monitoring, no automatic publication, no causal mitigation claim</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public publication and manual review</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Establish recurring claim review independent of crisis frequency.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S10</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>cyber</id>
+      <role>Cybersecurity analyst</role>
+      <priority>DEFER</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Suspicious messages overlap with social-engineering triage.</rationale>
+      <capability>Scam checker</capability>
+      <gap>Not a security scanner, phishing endpoint control or automated integration</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S10</item>
+        <item>S8</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Security operations teams</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>SOC analyst</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>SOC manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>SOC manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>CISO</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Security tooling</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Suspicious message triage</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Analyst time per message; prevention not measured</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>100</cases_per_month>
+          <baseline_minutes>15</baseline_minutes>
+          <target_minutes>12</target_minutes>
+          <loaded_eur_per_hour>75</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>1875</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>375</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Validate unique value over existing security stack.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S10</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Email security, threat intelligence and SIEM</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Not a security scanner, phishing endpoint control or automated integration</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Synthetic scam-text tests only</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Validate unique value over existing security stack.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S10</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>head-information-integrity</id>
+      <role>Head of Information Integrity</role>
+      <priority>PRIMARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Role aligns with a bounded public-content review workflow; commercial demand not established.</rationale>
+      <capability>Passage-level findings, candidate sources, human-reviewed response</capability>
+      <gap>Public priority is not purchase; no broad monitoring, multi-tenant audited system or model calibration</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S7</item>
+        <item>S10</item>
+        <item>S12</item>
+        <item>S13</item>
+        <item>S8</item>
+        <item>S11</item>
+        <item>S19</item>
+      </source_refs>
+      <organization>
+        <value>Institutional communication, civic resilience and research teams</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Information integrity analyst</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Programme manager / verification lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Programme manager / verification lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Department or programme director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Information integrity / programme operations owner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>New funded resilience workstream, recurring public claim review, correction cycle</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Analyst and editorial review hours; no estimate of misinformation harm avoided</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>120</cases_per_month>
+          <baseline_minutes>35</baseline_minutes>
+          <target_minutes>20</target_minutes>
+          <loaded_eur_per_hour>55</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>3850</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>1650</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Interview team lead and budget owner; ask last purchase, decision deadline and procurement line.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S12</item>
+            <item>S13</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Manual monitoring, source registers, existing research partners</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>BOUNDED_PUBLIC_WORKFLOW</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Public priority is not purchase; no broad monitoring, multi-tenant audited system or model calibration</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+            <item>S19</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public claims, human-reviewed dossier prototype; institutional capability roadmap only</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Interview team lead and budget owner; ask last purchase, decision deadline and procurement line.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>head-investigations</id>
+      <role>Head of Investigations</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Role aligns with a bounded public-content review workflow; commercial demand not established.</rationale>
+      <capability>Passage-level findings, candidate sources, human-reviewed response</capability>
+      <gap>EUDA only index-confirmed; no forensic collection, secure retention, independent sign-off or legal admissibility</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S7</item>
+        <item>S14</item>
+        <item>S15</item>
+        <item>S8</item>
+        <item>S9</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Public-interest research and investigative units</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S14</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Investigator / researcher</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S14</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Investigation manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S14</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Investigation manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S14</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Director of investigations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S14</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Investigation operations / programme owner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S14</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>New public-source case, report review or backlog</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S14</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Research and second-review minutes per case; source retrieval rework</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S14</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>70</cases_per_month>
+          <baseline_minutes>50</baseline_minutes>
+          <target_minutes>35</target_minutes>
+          <loaded_eur_per_hour>65</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>3791.67</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>1137.5</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Ask current workflow, legal constraints, case volumes and procurement owner.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S14</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Specialist investigation stack, manual source archives</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S14</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>INDEXED_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>EUDA only index-confirmed; no forensic collection, secure retention, independent sign-off or legal admissibility</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public or synthetic text only; no evidence custody or sensitive identifying inputs</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Ask current workflow, legal constraints, case volumes and procurement owner.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S14</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>ai-assurance-director</id>
+      <role>AI Assurance Director</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Role aligns with a bounded public-content review workflow; commercial demand not established.</rationale>
+      <capability>Passage-level findings, candidate sources, human-reviewed response</capability>
+      <gap>UKHSA guidance concerns evidence synthesis, not buyer adoption. No eval harness, model lifecycle integration or institutional assurance proven</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S7</item>
+        <item>S16</item>
+        <item>S8</item>
+        <item>S10</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Science, data and regulated AI teams using evidence synthesis</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Evaluator / evidence reviewer</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>AI assurance lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>AI assurance lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Chief scientific officer / CIO / risk director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>AI quality or research operations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Evaluation plan or evidence-based AI output review</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Expert review time, defect triage; unmeasured remediation costs</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>60</cases_per_month>
+          <baseline_minutes>50</baseline_minutes>
+          <target_minutes>35</target_minutes>
+          <loaded_eur_per_hour>80</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>4000</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>1200</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Identify actual evidence-review job vs generic AI assurance; seek paid pilot and benchmark.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Model assurance harness, source review, internal control system</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>UKHSA guidance concerns evidence synthesis, not buyer adoption. No eval harness, model lifecycle integration or institutional assurance proven</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S10</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Synthetic or public claim review; not certification or audit of AI systems</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Identify actual evidence-review job vs generic AI assurance; seek paid pilot and benchmark.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>due-diligence-manager</id>
+      <role>Due Diligence Manager</role>
+      <priority>DEFER</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Role aligns with a bounded public-content review workflow; commercial demand not established.</rationale>
+      <capability>Passage-level findings, candidate sources, human-reviewed response</capability>
+      <gap>No eligible recent direct procurement source established; no watchlists, identity disambiguation, adverse-media completeness or secure handling validated</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S7</item>
+        <item>S8</item>
+        <item>S11</item>
+        <item>S19</item>
+      </source_refs>
+      <organization>
+        <value>Commercial research, procurement and compliance teams</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Due diligence analyst</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Risk research manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Risk research manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Head of compliance / operations</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Risk intelligence / procurement budget</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Counterparty review deadline or adverse media query</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Analyst review time; loss/error rates and liability unknown</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>90</cases_per_month>
+          <baseline_minutes>30</baseline_minutes>
+          <target_minutes>20</target_minutes>
+          <loaded_eur_per_hour>70</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>3150</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>1050</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Test narrow public claim review against existing tools; obtain actual itemized spending and decision authority.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Existing registry, sanctions / screening and commercial data providers</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>No eligible recent direct procurement source established; no watchlists, identity disambiguation, adverse-media completeness or secure handling validated</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+            <item>S19</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public company claim triage only; no KYC/AML approval or scores on people</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Test narrow public claim review against existing tools; obtain actual itemized spending and decision authority.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>editorial-standards-director</id>
+      <role>Editorial Standards Director</role>
+      <priority>PRIMARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Role aligns with a bounded public-content review workflow; commercial demand not established.</rationale>
+      <capability>Passage-level findings, candidate sources, human-reviewed response</capability>
+      <gap>Media emergency grants cover core survival costs, not specific software WTP; confidentiality restrictions and no review sign-off or shared secure dossier</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S7</item>
+        <item>S10</item>
+        <item>S13</item>
+        <item>S17</item>
+        <item>S8</item>
+        <item>S9</item>
+        <item>S11</item>
+        <item>S19</item>
+      </source_refs>
+      <organization>
+        <value>Newsrooms, publishers, research communications</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Reporter / fact-checker / copy editor</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Standards editor</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Standards editor</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Editor-in-chief or managing director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Editorial technology / operations or approved grant holder</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Pre-publication standards review, correction request, evidence quality initiative</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Time per claim and editor rework; no assumed defamation loss reduction</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>100</cases_per_month>
+          <baseline_minutes>30</baseline_minutes>
+          <target_minutes>18</target_minutes>
+          <loaded_eur_per_hour>55</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>2750</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>1100</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Observe correction workflow, purchasing threshold, alternative price and actual editorial budget.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S7</item>
+            <item>S10</item>
+            <item>S13</item>
+            <item>S17</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Editorial review, primary-source research and existing standards checklist</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>BOUNDED_PUBLIC_WORKFLOW</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Media emergency grants cover core survival costs, not specific software WTP; confidentiality restrictions and no review sign-off or shared secure dossier</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+            <item>S19</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Public/redacted draft claim pilot with manual approval</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Observe correction workflow, purchasing threshold, alternative price and actual editorial budget.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S7</item>
+          <item>S10</item>
+          <item>S13</item>
+          <item>S17</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>human-rights-doc-lead</id>
+      <role>Human Rights Documentation Lead</role>
+      <priority>PRIMARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Role aligns with a bounded public-content review workflow; commercial demand not established.</rationale>
+      <capability>Passage-level findings, candidate sources, human-reviewed response</capability>
+      <gap>Employer vacancy only indexed; no software budget. No secure chain of custody, sensitive data policy validation, or forensic admissibility. Public demo cannot accept sensitive records</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S7</item>
+        <item>S13</item>
+        <item>S15</item>
+        <item>S8</item>
+        <item>S9</item>
+        <item>S11</item>
+      </source_refs>
+      <organization>
+        <value>Human rights documentation, memory institutions, research NGOs</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S13</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Researcher/documentalist</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S13</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </user>
+        <advocate>
+          <value>Documentation supervisor or methodological lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S13</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </advocate>
+        <champion>
+          <value>Documentation supervisor or methodological lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S13</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Programme director / organization head</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S13</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Grant or documentation programme owner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S13</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security/data protection and procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S8</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Public archive verification, report review or new funded documentation project</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S13</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Research/review hours and correction workload; avoid monetizing survivor harm</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S13</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct observation.</boundary>
+        </approved_budget>
+        <scenario>
+          <cases_per_month>40</cases_per_month>
+          <baseline_minutes>60</baseline_minutes>
+          <target_minutes>45</target_minutes>
+          <loaded_eur_per_hour>50</loaded_eur_per_hour>
+          <baseline_monthly_labor_eur>2000</baseline_monthly_labor_eur>
+          <gross_capacity_value_eur>500</gross_capacity_value_eur>
+          <status>ILLUSTRATIVE_NOT_MEASURED</status>
+          <boundary>Not a quotation or actual cost. No measured improvement; gross released capacity excludes integration, verification, subscription and taxes.</boundary>
+        </scenario>
+        <wtp_test>
+          <value>Confirm safety officer approval, methodology fit, grant owner and approved data scope; institutional deployment blocked.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S7</item>
+            <item>S13</item>
+            <item>S15</item>
+          </source_refs>
+          <boundary>Proposed; validate directly with the buying unit.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Secure archive and established documentation methodology</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S13</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </alternatives>
+      <evidence_context>PUBLIC_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Employer vacancy only indexed; no software budget. No secure chain of custody, sensitive data policy validation, or forensic admissibility. Public demo cannot accept sensitive records</finding>
+          <source_refs>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Only public archival text or synthetic fixtures; no witness data, identity inference or operational targeting</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Institutional identity, secure evidence handling and review controls not established in public release.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Absence of documented proof is not absence of code; internal plan is not deployed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed buyer-specific measurements for any weighted criterion. Qualitative priority is not a scored market ranking.</reason>
+      </score>
+      <validation_test>
+        <value>Confirm safety officer approval, methodology fit, grant owner and approved data scope; institutional deployment blocked.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S7</item>
+          <item>S13</item>
+          <item>S15</item>
+        </source_refs>
+        <boundary>Proposed; validate directly with the buying unit.</boundary>
+      </validation_test>
+    </item>
+  </candidates>
+  <fields>
+    <demographics_interests>
+      <age>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </age>
+      <gender>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </gender>
+      <marital_status>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </marital_status>
+      <children>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </children>
+      <location>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </location>
+      <occupation_job_title>
+        <value>Verification lead / editor / information integrity analyst</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </occupation_job_title>
+      <annual_income>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </annual_income>
+      <controlled_budget>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </controlled_budget>
+      <education>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </education>
+      <representative_quote>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </representative_quote>
+      <brands_influencers>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </brands_influencers>
+      <information_sources>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </information_sources>
+      <events_conferences>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </events_conferences>
+    </demographics_interests>
+    <frustrations_fears>
+      <keeps_awake>
+        <value>An incorrect assessment being circulated or attributed to the team.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </keeps_awake>
+      <annoyances>
+        <value>Switching between a suspect passage, source search and notes.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </annoyances>
+      <daily_challenges>
+        <value>Triage incoming content, distinguish signals from proof and journal decisions.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </daily_challenges>
+      <blockers>
+        <value>Missing primary sources, ambiguous claims or limited review time.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </blockers>
+      <failing_systems>
+        <value>Unstructured notes or inconsistent verification handoffs.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </failing_systems>
+      <forced_interactions>
+        <value>Manual checking across multiple sources and platforms.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </forced_interactions>
+      <feature_complaints>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </feature_complaints>
+    </frustrations_fears>
+    <wants_aspirations>
+      <self>
+        <value>Make inspectable evaluations.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </self>
+      <others>
+        <value>Give colleagues a traceable basis to review findings.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </others>
+      <aspiration>
+        <value>Be accountable for evidence quality rather than mere speed.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </aspiration>
+      <goals>
+        <value>Establish a repeatable, human-reviewed verification method.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </goals>
+      <values>
+        <value>Accuracy, provenance, uncertainty and independence.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </values>
+      <secret_desires>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </secret_desires>
+    </wants_aspirations>
+    <purchase_drivers>
+      <must_have_features>
+        <value>Exact text spans, explanation, candidate-source inspection and human control.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </must_have_features>
+      <service_expectations>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </service_expectations>
+      <quality_expectations>
+        <value>Distinguish model outputs from established facts.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </quality_expectations>
+      <price_purchase_considerations>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </price_purchase_considerations>
+      <deal_killers>
+        <value>Unsupported verdicts, unverified citations or unsuitable handling of sensitive content.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </deal_killers>
+      <common_objections>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </common_objections>
+      <additional_stakeholders>
+        <value>Analyst, team lead, editor or security/procurement reviewer where relevant.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </additional_stakeholders>
+      <decision_maker>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </decision_maker>
+      <advocate>
+        <value>Analyst who conducts verification.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </advocate>
+      <champion>
+        <value>Verification lead proposing a pilot.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </champion>
+      <final_budget_authority>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </final_budget_authority>
+    </purchase_drivers>
+    <before_after>
+      <HAVE>
+        <before>
+          <value>Suspicious content and dispersed notes.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Structured findings and candidate sources for review.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </HAVE>
+      <FEEL>
+        <before>
+          <value>Uncertainty about an assertion.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Better informed, not guaranteed correct.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </FEEL>
+      <AVERAGE_DAY>
+        <before>
+          <value>Manual triage and repeated source checks.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Passage-level triage, source checking and human decision.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </AVERAGE_DAY>
+      <STATUS>
+        <before>
+          <value>Reviewer working from fragmented material.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Reviewer able to explain an assessment and its limits.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </STATUS>
+      <EVIL_GOOD>
+        <before>
+          <value>Unverified claims treated as settled.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Claims explicitly distinguished from proof; informed correction or escalation.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </EVIL_GOOD>
+    </before_after>
+    <commercial>
+      <trigger>
+        <value>Recurring public claim verification, pre-publication review or funded information integrity work</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S2</item>
+          <item>S10</item>
+          <item>S12</item>
+          <item>S13</item>
+        </source_refs>
+        <boundary>Context does not establish a buyer&apos;s urgency.</boundary>
+      </trigger>
+      <job_to_be_done>
+        <value>Investigate and substantiate a content assessment before responding.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </job_to_be_done>
+      <firmographics>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </firmographics>
+      <technographics>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </technographics>
+      <economic_exposure>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </economic_exposure>
+      <alternatives>
+        <value>Manual research, fact-checking workflows and general-purpose assistants.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </alternatives>
+      <switching_cost>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </switching_cost>
+      <deadline>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </deadline>
+      <procurement>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No direct observation.</boundary>
+      </procurement>
+      <acceptance_criteria>
+        <value>Pilot uses non-sensitive sample content; findings include exact passages, source candidates and reviewer disposition.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </acceptance_criteria>
+      <success_metric>
+        <value>Measure median review time, reviewer agreement, source validity and missed/incorrect findings on a labeled sample.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </success_metric>
+      <contractual_requirements>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </contractual_requirements>
+      <guarantee>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No direct observation.</boundary>
+      </guarantee>
+      <willingness_to_pay>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No direct observation.</boundary>
+      </willingness_to_pay>
+    </commercial>
+  </fields>
+  <decision>
+    <product_fit>DOCUMENTED</product_fit>
+    <market_validation>BLOCKED</market_validation>
+    <publication>BLOCKED</publication>
+    <reason>Documented fit for public-text verification; internal institutional product concept is not deployed. Market signals establish tasks, not buyers. CRM v2 unavailability; historical best matches zero in v1. No direct interviews, approved budget, paid pilot or measured effectiveness.</reason>
+    <next_action>Start with editorial standards, information integrity and verification teams using only public/redacted test fixtures; human rights documentation discovery must remain safe. Gate all institutional delivery on data governance, evaluation and product implementation.</next_action>
+  </decision>
+  <base_version>
+    <commit>b4338b80ec2e8eae9e1234d464c901aa59983fb8</commit>
+    <artifact_path>avatars/perseval/perseval.json</artifact_path>
+    <compatibility>v1 retained in branch and prior commit</compatibility>
+  </base_version>
+  <score_contract>
+    <weights>
+      <economic_cost>20</economic_cost>
+      <willingness_to_pay>20</willingness_to_pay>
+      <functional_fit>15</functional_fit>
+      <recurrence>15</recurrence>
+      <regulatory_or_mandate_pressure>10</regulatory_or_mandate_pressure>
+      <purchase_authority>10</purchase_authority>
+      <commercial_access>5</commercial_access>
+      <differentiation>5</differentiation>
+    </weights>
+    <metric_scale>0–100 per criterion; score=sum(weight * criterion/100), only when every required criterion has observed or defensibly derived evidence. Null is not zero.</metric_scale>
+    <missing_policy>No score or rank when criteria lack evidence. Evidence coverage weight disclosed separately.</missing_policy>
+    <criteria_evidence_rule>Financial cost, WTP, actual buyer authority and access need direct observation; functional fit requires tested workflow, recurrence observed case logs, mandate explicitly scoped, differentiation comparison. Context sources are not buyer evidence.</criteria_evidence_rule>
+    <confidence_scale>
+      <item>NONE_DIRECT</item>
+      <item>DIRECT_SINGLE</item>
+      <item>DIRECT_CORROBORATED</item>
+      <item>PAID_VALIDATED</item>
+    </confidence_scale>
+  </score_contract>
+  <product_paths>
+    <public_now>Non-sensitive content triage, quoted passage, candidate sources and draft response.</public_now>
+    <institutional_target>Proposed secure, multi-user evidence and assurance workflow; roadmap only; no production readiness claimed.</institutional_target>
+    <hard_gates>
+      <item>Approved data handling / security evidence</item>
+      <item>Tenant separation and access control proven</item>
+      <item>Evidence custody and provenance independently checked if required</item>
+      <item>Human review and correction process validated</item>
+      <item>Workload-specific performance measured and acceptable error rates</item>
+      <item>Actual purchasing authority and paid willingness to pay</item>
+    </hard_gates>
+  </product_paths>
+  <discovery_plan>
+    <primary_buyer_roles>
+      <item>head-information-integrity</item>
+      <item>editorial-standards-director</item>
+      <item>ngo</item>
+      <item>human-rights-doc-lead</item>
+    </primary_buyer_roles>
+    <operational_user>verification-team</operational_user>
+    <secondary>
+      <item>head-investigations</item>
+      <item>ai-assurance-director</item>
+      <item>osint</item>
+      <item>journalist</item>
+      <item>grc</item>
+      <item>communications</item>
+    </secondary>
+    <defer>
+      <item>due-diligence-manager</item>
+      <item>fraud</item>
+      <item>trust-safety</item>
+      <item>legal</item>
+      <item>cyber</item>
+    </defer>
+    <public_only>
+      <item>consumer</item>
+    </public_only>
+    <why>Existing product supports narrow public-content review; roadmap favors editorial, civil-society and research. Institutional sources demonstrate problem context, not purchase. Priorities are hypotheses, not quantified ranks.</why>
+  </discovery_plan>
+</egia>
