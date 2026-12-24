@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "product": "Perseval",
+  "as_of": "2026-12-24",
+  "status": "REVIEW_ONLY",
+  "base_commit": "adbb7010eb506da492ba3f13dcecfc951c14f9ec",
+  "repository_visibility": "public",
+  "source_review": [
+    {
+      "source": "GitHub",
+      "result": "PASS",
+      "detail": "Main tree inspected; landingpage.md, DEVICEV SKILL.md, AI-security JSON and HTML reviewed. No pre-existing Perseval avatar path identified."
+    },
+    {
+      "source": "NeoFort",
+      "result": "PASS_WITH_SCOPE_LIMIT",
+      "detail": "Current avatar contracts, current evidence policies and buyer role inventory queried. No Perseval-scoped match found in searched node labels and properties. Existing contracts apply to their own page; no reclassification or mutation."
+    },
+    {
+      "source": "Drive",
+      "result": "PASS_WITH_COVERAGE_LIMIT",
+      "detail": "Title search and folder inspection retrieved one canonical training avatar and one AI-security content specification read-only. Not exhaustive of all published audience roles; no evidence of actual Perseval buyers."
+    },
+    {
+      "source": "mysite",
+      "result": "PASS",
+      "detail": "Overview, use cases, public audiences retrieved; 12 public archetypes; verification team explicitly described; no runtime test or customer outcome."
+    },
+    {
+      "source": "CRM",
+      "result": "PASS_WITH_COVERAGE_LIMIT",
+      "detail": "Identified six Perseval item codes from first 200 catalogue records; exact best-match filter for each returned zero, untruncated. Unfiltered catalogue/projection sampled; no full child-offer match search or purchase verification. No lead-level data published."
+    }
+  ],
+  "gates": [
+    {
+      "id": "schema_model",
+      "status": "PASS",
+      "boundary": "PASS: Draft 2020-12 schema checked; instance validated with jsonschema 4.26.0 and format checks. Unique IDs, source references, null unknowns and non-overwrite checks passed."
+    },
+    {
+      "id": "source_references",
+      "status": "PASS",
+      "boundary": "All reference IDs resolve; source scope documented. Not immutable EU admission."
+    },
+    {
+      "id": "xml_html_integrity",
+      "status": "PASS",
+      "boundary": "Python ElementTree: exact XML semantic equivalence to JSON; Python HTMLParser: unique IDs and internal link targets; 97 native evidence disclosures. No browser visual/a11y test performed."
+    },
+    {
+      "id": "source_scope",
+      "status": "PASS",
+      "boundary": "No cross-page role transfer presented as observed."
+    },
+    {
+      "id": "buyer_market_validation",
+      "status": "BLOCKED",
+      "boundary": "No buyer evidence of repeated need, purchasing authority, budget, paid demand or validated profile."
+    },
+    {
+      "id": "product_runtime_and_effectiveness",
+      "status": "NOT_RUN",
+      "boundary": "Docs reviewed; no live capability/performance evaluation."
+    },
+    {
+      "id": "formal_neofort_judges",
+      "status": "NOT_RUN",
+      "boundary": "Current policies retrieved; no immutable evidence snapshot, formal judge replicas or placement certification."
+    },
+    {
+      "id": "publication",
+      "status": "BLOCKED",
+      "boundary": "Review-only artifact; no live page modifications."
+    }
+  ],
+  "crm_exact_best_match": [
+    {
+      "item_code": "UMT-PERSEVAL-EXTRA-SEAT",
+      "total": 0,
+      "returned": 0,
+      "truncated": false
+    },
+    {
+      "item_code": "UMT-PERSEVAL-BUSINESS",
+      "total": 0,
+      "returned": 0,
+      "truncated": false
+    },
+    {
+      "item_code": "UMT-PERSEVAL-PRO",
+      "total": 0,
+      "returned": 0,
+      "truncated": false
+    },
+    {
+      "item_code": "UMT-PERSEVAL-STARTER",
+      "total": 0,
+      "returned": 0,
+      "truncated": false
+    },
+    {
+      "item_code": "UMT-PERSEVAL-FREE",
+      "total": 0,
+      "returned": 0,
+      "truncated": false
+    },
+    {
+      "item_code": "UMT-APP-PERSEVAL",
+      "total": 0,
+      "returned": 0,
+      "truncated": false
+    }
+  ],
+  "discovery_priority": [
+    {
+      "id": "verification-team",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "grc",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "osint",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "journalist",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "consumer",
+      "priority": "PUBLIC_USE_CASE",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "fraud",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "trust-safety",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "ngo",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "legal",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "communications",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "cyber",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS"
+    }
+  ],
+  "next_experiments": [
+    {
+      "hypothesis": "Verification teams perform repetitive inspectable content reviews.",
+      "method": "Interview 5–10 consenting teams; log workflow trigger, frequency, current tool and evidence expectations.",
+      "success": "At least 3 independently observed recurring jobs; exploratory threshold, not market estimate."
+    },
+    {
+      "hypothesis": "Perseval can help without decreasing verification quality.",
+      "method": "Consenting reviewers compare baseline and tool-assisted checks on same labeled, non-sensitive corpus; blind adjudication and capture review time, source validity, errors and uncertainty.",
+      "success": "Pre-register tolerable error/quality thresholds and target time; report raw denominators and intervals."
+    },
+    {
+      "hypothesis": "An identifiable budget holder will buy a bounded solution.",
+      "method": "Ask about actual approval, security and procurement; test offered price with explicit acceptance or rejection.",
+      "success": "Record confirmed authority and paid pilot commitment separately from fit."
+    }
+  ],
+  "notes": "No raw CRM contacts, private Drive IDs, private documents, personal demographics or inferred purchase intent exported. No external market research or full paid product verification was represented as completed."
+}

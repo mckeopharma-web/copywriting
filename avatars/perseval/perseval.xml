@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<egia>
+  <schema_version>1.0.0</schema_version>
+  <id>egia:perseval:verification-team:v1</id>
+  <product>Perseval</product>
+  <scope_url>https://docs.mickael-umt.com/docs/plateforme/perseval</scope_url>
+  <as_of>2026-12-24</as_of>
+  <status>REVIEW_ONLY</status>
+  <selected_candidate>verification-team</selected_candidate>
+  <sources>
+    <item>
+      <id>S1</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — overview</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval</locator>
+      <scope>Documented capabilities and limits; not outcomes or buyer behavior.</scope>
+    </item>
+    <item>
+      <id>S2</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Perseval — use cases</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/perseval/cas-usage</locator>
+      <scope>Illustrative workflows for consumers and verification teams; not measured adoption.</scope>
+    </item>
+    <item>
+      <id>S3</id>
+      <kind>ARCHETYPE</kind>
+      <title>Published audience catalogue</title>
+      <locator>https://mickael-umt.com/engagement/audiences/</locator>
+      <scope>Existing role models; not real buyer interviews or reusable proof.</scope>
+    </item>
+    <item>
+      <id>S4</id>
+      <kind>CRM_AGGREGATE</kind>
+      <title>CRM item-code exact best-match queries</title>
+      <locator>ERPNext / Lead Offer Match Projection; six Perseval item codes</locator>
+      <scope>Zero returned best-match records for each exact code; not all ranked offers, purchases, demand, or usage.</scope>
+    </item>
+    <item>
+      <id>S5</id>
+      <kind>GOVERNANCE</kind>
+      <title>Current NeoFort avatar contracts and evidence policies</title>
+      <locator>NeoFort current=true; customer avatar contracts and evidence gates</locator>
+      <scope>Rules for evidence and page-scoped reuse; not buyer facts.</scope>
+    </item>
+    <item>
+      <id>S6</id>
+      <kind>ARCHETYPE</kind>
+      <title>Read-only Drive avatar and AI security specification</title>
+      <locator>Private source reviewed; identifiers omitted in public repository</locator>
+      <scope>Existing training archetype and governance content design; neither constitutes a Perseval customer observation.</scope>
+    </item>
+  </sources>
+  <policy_ids>
+    <item>contract:customer-avatar:audiences:2026-09-03</item>
+    <item>contract:customer-avatar:it:2026-09-03-v3</item>
+    <item>policy:neofort:identifier-uri-v1</item>
+    <item>policy:evidence:canonical-epistemic-classification-v2</item>
+    <item>policy:evidence-agent-exploitability:deterministic-preflight-v2</item>
+    <item>policy:evidence-agent-exploitability:proof-carrying-v3</item>
+    <item>policy:llm-judge:deterministic-execution-v2</item>
+    <item>policy:evidence-judge-applicability:v2</item>
+    <item>policy:evidence-judge-verdict-normalization:v2</item>
+    <item>evidence-placement-policy:site-v5</item>
+    <item>policy:evidence-placement:claim-span-entailment-v2</item>
+    <item>policy:copy-claim:sources-per-section-v1</item>
+  </policy_ids>
+  <capabilities>
+    <item>
+      <value>Text, image or link analysis for scam, disinformation and legal claims.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Findings expose exact passage, rule/model origin, severity, confidence and explanation.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Candidate source search; conclusions require human verification.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Public no-account access, visitor usage limit; French and English; public MCP.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>History, dossiers, backup and response preparation; no automated publication or sending.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+    <item>
+      <value>Account-based version is in preparation, not publicly released.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+      </source_refs>
+      <boundary>First-party documentation describes the capability; runtime and effectiveness not independently verified.</boundary>
+    </item>
+  </capabilities>
+  <candidates>
+    <item>
+      <id>verification-team</id>
+      <role>Verification team lead / analyst</role>
+      <priority>PRIMARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Documentation explicitly describes team investigation and backups.</rationale>
+      <capability>Team records, evidence search, passage inspection</capability>
+      <gap>Validate repeated workflow, authority, confidentiality and paid demand.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>grc</id>
+      <role>AI governance / risk / security leader</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Existing public AI-security role model; Perseval overlaps with assessment, not AI release control.</rationale>
+      <capability>Explainable findings and human review</capability>
+      <gap>Validate content-risk mandate; do not imply enterprise GRC, release gates or certification.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S3</item>
+        <item>S5</item>
+        <item>S6</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>osint</id>
+      <role>OSINT analyst</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Source-candidate research and bounded content review fit workflow.</rationale>
+      <capability>Evidence search, analysis</capability>
+      <gap>Validate source collection scope, export needs and investigations.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>journalist</id>
+      <role>Investigative journalist / fact-checker</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Documented viral-claim workflow matches editorial verification tasks.</rationale>
+      <capability>Disinformation diagnosis, candidate sources</capability>
+      <gap>Validate editorial policy, provenance, corroboration and budget.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>consumer</id>
+      <role>Individual scam-check user</role>
+      <priority>PUBLIC_USE_CASE</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Documentation explicitly lists suspicious bank message and investment promise.</rationale>
+      <capability>Checker, Scam lens</capability>
+      <gap>Test adoption separately; free access is not willingness to pay.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>fraud</id>
+      <role>Fraud analyst</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Scam signals may assist manual triage.</rationale>
+      <capability>Scam lens, exact passages</capability>
+      <gap>Validate integration, coverage, security, error costs.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>trust-safety</id>
+      <role>Trust &amp; Safety manager</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Disinformation analysis overlaps with content assessment.</rationale>
+      <capability>Red/Blue Team, findings</capability>
+      <gap>Validate volume and moderation workflows; no automated enforcement claim.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>ngo</id>
+      <role>NGO information integrity programme lead</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Potential fit for evidence-reviewed public information.</rationale>
+      <capability>Sources, countermeasures</capability>
+      <gap>Validate field constraints, funding and participant safety.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>legal</id>
+      <role>Legal analyst</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Legal reference lens documented as a lead, not legal advice.</rationale>
+      <capability>Legal reference checking</capability>
+      <gap>Validate jurisdiction, confidentiality and expert review.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>communications</id>
+      <role>Corporate communications lead</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Response preparation fits suspected misinformation triage.</rationale>
+      <capability>Blue Team, evidence candidates</capability>
+      <gap>Validate reputation workflow, approval authority; no crisis mitigation guarantee.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+    <item>
+      <id>cyber</id>
+      <role>Cybersecurity analyst</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Suspicious messages overlap with social-engineering triage.</rationale>
+      <capability>Scam checker</capability>
+      <gap>Validate security tools, privacy and incident handling; no endpoint detection claim.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+      </source_refs>
+    </item>
+  </candidates>
+  <fields>
+    <demographics_interests>
+      <age>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </age>
+      <gender>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </gender>
+      <marital_status>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </marital_status>
+      <children>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </children>
+      <location>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </location>
+      <occupation_job_title>
+        <value>Verification lead / editor / information integrity analyst</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </occupation_job_title>
+      <annual_income>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </annual_income>
+      <controlled_budget>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </controlled_budget>
+      <education>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </education>
+      <representative_quote>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </representative_quote>
+      <brands_influencers>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </brands_influencers>
+      <information_sources>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </information_sources>
+      <events_conferences>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </events_conferences>
+    </demographics_interests>
+    <frustrations_fears>
+      <keeps_awake>
+        <value>An incorrect assessment being circulated or attributed to the team.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </keeps_awake>
+      <annoyances>
+        <value>Switching between a suspect passage, source search and notes.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </annoyances>
+      <daily_challenges>
+        <value>Triage incoming content, distinguish signals from proof and journal decisions.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </daily_challenges>
+      <blockers>
+        <value>Missing primary sources, ambiguous claims or limited review time.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </blockers>
+      <failing_systems>
+        <value>Unstructured notes or inconsistent verification handoffs.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </failing_systems>
+      <forced_interactions>
+        <value>Manual checking across multiple sources and platforms.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </forced_interactions>
+      <feature_complaints>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </feature_complaints>
+    </frustrations_fears>
+    <wants_aspirations>
+      <self>
+        <value>Make inspectable evaluations.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </self>
+      <others>
+        <value>Give colleagues a traceable basis to review findings.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </others>
+      <aspiration>
+        <value>Be accountable for evidence quality rather than mere speed.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </aspiration>
+      <goals>
+        <value>Establish a repeatable, human-reviewed verification method.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </goals>
+      <values>
+        <value>Accuracy, provenance, uncertainty and independence.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </values>
+      <secret_desires>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </secret_desires>
+    </wants_aspirations>
+    <purchase_drivers>
+      <must_have_features>
+        <value>Exact text spans, explanation, candidate-source inspection and human control.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </must_have_features>
+      <service_expectations>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </service_expectations>
+      <quality_expectations>
+        <value>Distinguish model outputs from established facts.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </quality_expectations>
+      <price_purchase_considerations>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </price_purchase_considerations>
+      <deal_killers>
+        <value>Unsupported verdicts, unverified citations or unsuitable handling of sensitive content.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </deal_killers>
+      <common_objections>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </common_objections>
+      <additional_stakeholders>
+        <value>Analyst, team lead, editor or security/procurement reviewer where relevant.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </additional_stakeholders>
+      <decision_maker>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </decision_maker>
+      <advocate>
+        <value>Analyst who conducts verification.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </advocate>
+      <champion>
+        <value>Verification lead proposing a pilot.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </champion>
+      <final_budget_authority>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </final_budget_authority>
+    </purchase_drivers>
+    <before_after>
+      <HAVE>
+        <before>
+          <value>Suspicious content and dispersed notes.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Structured findings and candidate sources for review.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </HAVE>
+      <FEEL>
+        <before>
+          <value>Uncertainty about an assertion.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Better informed, not guaranteed correct.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </FEEL>
+      <AVERAGE_DAY>
+        <before>
+          <value>Manual triage and repeated source checks.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Passage-level triage, source checking and human decision.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </AVERAGE_DAY>
+      <STATUS>
+        <before>
+          <value>Reviewer working from fragmented material.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Reviewer able to explain an assessment and its limits.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </STATUS>
+      <EVIL_GOOD>
+        <before>
+          <value>Unverified claims treated as settled.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </before>
+        <after>
+          <value>Claims explicitly distinguished from proof; informed correction or escalation.</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+          </source_refs>
+          <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+        </after>
+      </EVIL_GOOD>
+    </before_after>
+    <commercial>
+      <trigger>
+        <value>Suspicious or viral claim requiring a defensible decision.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </trigger>
+      <job_to_be_done>
+        <value>Investigate and substantiate a content assessment before responding.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </job_to_be_done>
+      <firmographics>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </firmographics>
+      <technographics>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </technographics>
+      <economic_exposure>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </economic_exposure>
+      <alternatives>
+        <value>Manual research, fact-checking workflows and general-purpose assistants.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </alternatives>
+      <switching_cost>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </switching_cost>
+      <deadline>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </deadline>
+      <procurement>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </procurement>
+      <acceptance_criteria>
+        <value>Pilot uses non-sensitive sample content; findings include exact passages, source candidates and reviewer disposition.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </acceptance_criteria>
+      <success_metric>
+        <value>Measure median review time, reviewer agreement, source validity and missed/incorrect findings on a labeled sample.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+        </source_refs>
+        <boundary>Product/use-case alignment only; not observed buyer psychology or performance.</boundary>
+      </success_metric>
+      <contractual_requirements>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </contractual_requirements>
+      <guarantee>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </guarantee>
+      <willingness_to_pay>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No first-party buyer evidence.</boundary>
+      </willingness_to_pay>
+    </commercial>
+  </fields>
+  <decision>
+    <product_fit>DOCUMENTED</product_fit>
+    <market_validation>BLOCKED</market_validation>
+    <publication>BLOCKED</publication>
+    <reason>No confirmed Perseval buyer interview, observed intent, paid conversion, performance measurement or formal judge certificate. Exact CRM best-match query returns no matches for six catalogue codes. Page-scope transfer unvalidated.</reason>
+    <next_action>Recruit verification teams and relevant existing role models for a non-sensitive pilot; collect independent observations, buyer authority and actual prices accepted.</next_action>
+  </decision>
+</egia>

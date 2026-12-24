@@ -1,0 +1,759 @@
+{
+  "schema_version": "1.0.0",
+  "id": "egia:perseval:verification-team:v1",
+  "product": "Perseval",
+  "scope_url": "https://docs.mickael-umt.com/docs/plateforme/perseval",
+  "as_of": "2026-12-24",
+  "status": "REVIEW_ONLY",
+  "selected_candidate": "verification-team",
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — overview",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval",
+      "scope": "Documented capabilities and limits; not outcomes or buyer behavior."
+    },
+    {
+      "id": "S2",
+      "kind": "FIRST_PARTY",
+      "title": "Perseval — use cases",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/perseval/cas-usage",
+      "scope": "Illustrative workflows for consumers and verification teams; not measured adoption."
+    },
+    {
+      "id": "S3",
+      "kind": "ARCHETYPE",
+      "title": "Published audience catalogue",
+      "locator": "https://mickael-umt.com/engagement/audiences/",
+      "scope": "Existing role models; not real buyer interviews or reusable proof."
+    },
+    {
+      "id": "S4",
+      "kind": "CRM_AGGREGATE",
+      "title": "CRM item-code exact best-match queries",
+      "locator": "ERPNext / Lead Offer Match Projection; six Perseval item codes",
+      "scope": "Zero returned best-match records for each exact code; not all ranked offers, purchases, demand, or usage."
+    },
+    {
+      "id": "S5",
+      "kind": "GOVERNANCE",
+      "title": "Current NeoFort avatar contracts and evidence policies",
+      "locator": "NeoFort current=true; customer avatar contracts and evidence gates",
+      "scope": "Rules for evidence and page-scoped reuse; not buyer facts."
+    },
+    {
+      "id": "S6",
+      "kind": "ARCHETYPE",
+      "title": "Read-only Drive avatar and AI security specification",
+      "locator": "Private source reviewed; identifiers omitted in public repository",
+      "scope": "Existing training archetype and governance content design; neither constitutes a Perseval customer observation."
+    }
+  ],
+  "policy_ids": [
+    "contract:customer-avatar:audiences:2026-09-03",
+    "contract:customer-avatar:it:2026-09-03-v3",
+    "policy:neofort:identifier-uri-v1",
+    "policy:evidence:canonical-epistemic-classification-v2",
+    "policy:evidence-agent-exploitability:deterministic-preflight-v2",
+    "policy:evidence-agent-exploitability:proof-carrying-v3",
+    "policy:llm-judge:deterministic-execution-v2",
+    "policy:evidence-judge-applicability:v2",
+    "policy:evidence-judge-verdict-normalization:v2",
+    "evidence-placement-policy:site-v5",
+    "policy:evidence-placement:claim-span-entailment-v2",
+    "policy:copy-claim:sources-per-section-v1"
+  ],
+  "capabilities": [
+    {
+      "value": "Text, image or link analysis for scam, disinformation and legal claims.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Findings expose exact passage, rule/model origin, severity, confidence and explanation.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Candidate source search; conclusions require human verification.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Public no-account access, visitor usage limit; French and English; public MCP.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "History, dossiers, backup and response preparation; no automated publication or sending.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    },
+    {
+      "value": "Account-based version is in preparation, not publicly released.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1"
+      ],
+      "boundary": "First-party documentation describes the capability; runtime and effectiveness not independently verified."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "verification-team",
+      "role": "Verification team lead / analyst",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Documentation explicitly describes team investigation and backups.",
+      "capability": "Team records, evidence search, passage inspection",
+      "gap": "Validate repeated workflow, authority, confidentiality and paid demand.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "grc",
+      "role": "AI governance / risk / security leader",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Existing public AI-security role model; Perseval overlaps with assessment, not AI release control.",
+      "capability": "Explainable findings and human review",
+      "gap": "Validate content-risk mandate; do not imply enterprise GRC, release gates or certification.",
+      "source_refs": [
+        "S1",
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "id": "osint",
+      "role": "OSINT analyst",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Source-candidate research and bounded content review fit workflow.",
+      "capability": "Evidence search, analysis",
+      "gap": "Validate source collection scope, export needs and investigations.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "journalist",
+      "role": "Investigative journalist / fact-checker",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Documented viral-claim workflow matches editorial verification tasks.",
+      "capability": "Disinformation diagnosis, candidate sources",
+      "gap": "Validate editorial policy, provenance, corroboration and budget.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "consumer",
+      "role": "Individual scam-check user",
+      "priority": "PUBLIC_USE_CASE",
+      "status": "HYPOTHESIS",
+      "rationale": "Documentation explicitly lists suspicious bank message and investment promise.",
+      "capability": "Checker, Scam lens",
+      "gap": "Test adoption separately; free access is not willingness to pay.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "fraud",
+      "role": "Fraud analyst",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Scam signals may assist manual triage.",
+      "capability": "Scam lens, exact passages",
+      "gap": "Validate integration, coverage, security, error costs.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "trust-safety",
+      "role": "Trust & Safety manager",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Disinformation analysis overlaps with content assessment.",
+      "capability": "Red/Blue Team, findings",
+      "gap": "Validate volume and moderation workflows; no automated enforcement claim.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "ngo",
+      "role": "NGO information integrity programme lead",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Potential fit for evidence-reviewed public information.",
+      "capability": "Sources, countermeasures",
+      "gap": "Validate field constraints, funding and participant safety.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "legal",
+      "role": "Legal analyst",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Legal reference lens documented as a lead, not legal advice.",
+      "capability": "Legal reference checking",
+      "gap": "Validate jurisdiction, confidentiality and expert review.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "communications",
+      "role": "Corporate communications lead",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Response preparation fits suspected misinformation triage.",
+      "capability": "Blue Team, evidence candidates",
+      "gap": "Validate reputation workflow, approval authority; no crisis mitigation guarantee.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "cyber",
+      "role": "Cybersecurity analyst",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Suspicious messages overlap with social-engineering triage.",
+      "capability": "Scam checker",
+      "gap": "Validate security tools, privacy and incident handling; no endpoint detection claim.",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "fields": {
+    "demographics_interests": {
+      "age": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "gender": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "marital_status": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "children": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "location": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "occupation_job_title": {
+        "value": "Verification lead / editor / information integrity analyst",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "annual_income": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "controlled_budget": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "education": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "representative_quote": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "brands_influencers": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "information_sources": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "events_conferences": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "frustrations_fears": {
+      "keeps_awake": {
+        "value": "An incorrect assessment being circulated or attributed to the team.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "annoyances": {
+        "value": "Switching between a suspect passage, source search and notes.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "daily_challenges": {
+        "value": "Triage incoming content, distinguish signals from proof and journal decisions.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "blockers": {
+        "value": "Missing primary sources, ambiguous claims or limited review time.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "failing_systems": {
+        "value": "Unstructured notes or inconsistent verification handoffs.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "forced_interactions": {
+        "value": "Manual checking across multiple sources and platforms.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "feature_complaints": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "wants_aspirations": {
+      "self": {
+        "value": "Make inspectable evaluations.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "others": {
+        "value": "Give colleagues a traceable basis to review findings.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "aspiration": {
+        "value": "Be accountable for evidence quality rather than mere speed.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "goals": {
+        "value": "Establish a repeatable, human-reviewed verification method.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "values": {
+        "value": "Accuracy, provenance, uncertainty and independence.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "secret_desires": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "purchase_drivers": {
+      "must_have_features": {
+        "value": "Exact text spans, explanation, candidate-source inspection and human control.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "service_expectations": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "quality_expectations": {
+        "value": "Distinguish model outputs from established facts.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "price_purchase_considerations": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "deal_killers": {
+        "value": "Unsupported verdicts, unverified citations or unsuitable handling of sensitive content.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "common_objections": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "additional_stakeholders": {
+        "value": "Analyst, team lead, editor or security/procurement reviewer where relevant.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "decision_maker": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "advocate": {
+        "value": "Analyst who conducts verification.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "champion": {
+        "value": "Verification lead proposing a pilot.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "final_budget_authority": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    },
+    "before_after": {
+      "HAVE": {
+        "before": {
+          "value": "Suspicious content and dispersed notes.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Structured findings and candidate sources for review.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "FEEL": {
+        "before": {
+          "value": "Uncertainty about an assertion.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Better informed, not guaranteed correct.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "AVERAGE_DAY": {
+        "before": {
+          "value": "Manual triage and repeated source checks.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Passage-level triage, source checking and human decision.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "STATUS": {
+        "before": {
+          "value": "Reviewer working from fragmented material.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Reviewer able to explain an assessment and its limits.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      },
+      "EVIL_GOOD": {
+        "before": {
+          "value": "Unverified claims treated as settled.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        },
+        "after": {
+          "value": "Claims explicitly distinguished from proof; informed correction or escalation.",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2"
+          ],
+          "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+        }
+      }
+    },
+    "commercial": {
+      "trigger": {
+        "value": "Suspicious or viral claim requiring a defensible decision.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "job_to_be_done": {
+        "value": "Investigate and substantiate a content assessment before responding.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "firmographics": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "technographics": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "economic_exposure": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "alternatives": {
+        "value": "Manual research, fact-checking workflows and general-purpose assistants.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "switching_cost": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "deadline": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "procurement": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "acceptance_criteria": {
+        "value": "Pilot uses non-sensitive sample content; findings include exact passages, source candidates and reviewer disposition.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "success_metric": {
+        "value": "Measure median review time, reviewer agreement, source validity and missed/incorrect findings on a labeled sample.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2"
+        ],
+        "boundary": "Product/use-case alignment only; not observed buyer psychology or performance."
+      },
+      "contractual_requirements": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "guarantee": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      },
+      "willingness_to_pay": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No first-party buyer evidence."
+      }
+    }
+  },
+  "decision": {
+    "product_fit": "DOCUMENTED",
+    "market_validation": "BLOCKED",
+    "publication": "BLOCKED",
+    "reason": "No confirmed Perseval buyer interview, observed intent, paid conversion, performance measurement or formal judge certificate. Exact CRM best-match query returns no matches for six catalogue codes. Page-scope transfer unvalidated.",
+    "next_action": "Recruit verification teams and relevant existing role models for a non-sensitive pilot; collect independent observations, buyer authority and actual prices accepted."
+  }
+}
