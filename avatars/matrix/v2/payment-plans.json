@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "product": "UMT Matrix",
+  "as_of": "2026-12-24",
+  "status": "REVIEW_ONLY",
+  "currency": "EUR",
+  "tax_basis": "HT / tax excluded",
+  "source": "S9 in each Matrix EGIA v2 artifact; read-only ERPNext Item and Subscription Plan records, 2026-12-24. Approved for avatar persistence; not active sales or observed WTP.",
+  "billing_boundary": "Annual prepaid, 12 monthly grants (no upfront annual credit grant), no rollover assumed. CPU/RAM/storage/network credits; independent storage/retention and provisioning limits pending. No Payment Terms Template found; Item Price endpoint error, alternate list empty. No checkout or payment executed.",
+  "plans": [
+    {
+      "candidate_id": "technical-operations",
+      "item_code": "UMT-MATRIX-BUSINESS",
+      "monthly_subscription_plan": "UMT-MATRIX-BUSINESS-MONTHLY",
+      "annual_subscription_plan": "UMT-MATRIX-BUSINESS-ANNUAL",
+      "monthly_price_eur_ht": 120,
+      "annual_price_eur_ht": 1440,
+      "included_named_seats": 10,
+      "monthly_shared_credits": 800,
+      "annual_aggregate_credits": 9600,
+      "draft_private_pilot": true,
+      "price_test_range_eur_ht_month": {
+        "min": 90,
+        "max": 180,
+        "status": "HYPOTHESIS"
+      },
+      "observed_wtp": null,
+      "approved_budget": null,
+      "break_even_at_50_eur_loaded_hour_minutes": 144
+    },
+    {
+      "candidate_id": "communication-operations",
+      "item_code": "UMT-MATRIX-WORKSPACE",
+      "monthly_subscription_plan": "UMT-MATRIX-WORKSPACE-MONTHLY",
+      "annual_subscription_plan": "UMT-MATRIX-WORKSPACE-ANNUAL",
+      "monthly_price_eur_ht": 45,
+      "annual_price_eur_ht": 540,
+      "included_named_seats": 5,
+      "monthly_shared_credits": 300,
+      "annual_aggregate_credits": 3600,
+      "draft_private_pilot": true,
+      "price_test_range_eur_ht_month": {
+        "min": 35,
+        "max": 75,
+        "status": "HYPOTHESIS"
+      },
+      "observed_wtp": null,
+      "approved_budget": null,
+      "break_even_at_50_eur_loaded_hour_minutes": 54
+    },
+    {
+      "candidate_id": "independent-consultant",
+      "item_code": "UMT-MATRIX-SEAT",
+      "monthly_subscription_plan": "UMT-MATRIX-SEAT-MONTHLY",
+      "annual_subscription_plan": "UMT-MATRIX-SEAT-ANNUAL",
+      "monthly_price_eur_ht": 15,
+      "annual_price_eur_ht": 180,
+      "included_named_seats": 1,
+      "monthly_shared_credits": 100,
+      "annual_aggregate_credits": 1200,
+      "draft_private_pilot": true,
+      "price_test_range_eur_ht_month": {
+        "min": 9,
+        "max": 19,
+        "status": "HYPOTHESIS"
+      },
+      "observed_wtp": null,
+      "approved_budget": null,
+      "break_even_at_50_eur_loaded_hour_minutes": 18
+    }
+  ],
+  "add_on": {
+    "item_code": "UMT-MATRIX-EXTRA-SEAT",
+    "monthly_subscription_plan": "UMT-MATRIX-EXTRA-SEAT-MONTHLY",
+    "annual_subscription_plan": "UMT-MATRIX-EXTRA-SEAT-ANNUAL",
+    "monthly_price_eur_ht": 15,
+    "annual_price_eur_ht": 180,
+    "additional_named_seats": 1,
+    "monthly_shared_credits": 100,
+    "annual_aggregate_credits": 1200,
+    "requires_base_and_matching_billing_period": true,
+    "draft_private_pilot": true
+  },
+  "economic_model": {
+    "status": "ILLUSTRATIVE_NOT_MEASURED",
+    "formula": "Monthly break-even minutes = subscription EUR per month / assumed loaded EUR per hour × 60; assumed rate EUR 50/hour; excludes installation, onboarding, review, tax and infrastructure/support beyond included plan. Released capacity is not necessarily cash savings."
+  },
+  "benchmark": "Prior official pricing indexed: Zulip Standard $8 monthly/user, Plus $12 monthly/user; Element Community free, Enterprise per-seat quote. Different currency and scope; no WTP inference."
+}

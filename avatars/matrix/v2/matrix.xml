@@ -1,0 +1,1817 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<egia>
+  <schema_version>2.0.0</schema_version>
+  <id>egia:matrix:technical-operations:v2</id>
+  <product>UMT Matrix</product>
+  <scope_url>https://docs.mickael-umt.com/docs/plateforme/matrix</scope_url>
+  <as_of>2026-12-24</as_of>
+  <status>REVIEW_ONLY</status>
+  <selected_candidate>technical-operations</selected_candidate>
+  <sources>
+    <item>
+      <id>S1</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Matrix — overview</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/matrix</locator>
+      <scope>Self-hosted Element/Synapse; invitation-only, administrator accounts and authorized addresses; potential bridges for WhatsApp, Signal, Messenger, Slack, Google Chat; no published MCP; bridge availability not guaranteed.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S2</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Matrix — rooms and spaces</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/matrix/salons</locator>
+      <scope>Team rooms, #ops-alerts and #crm-validations documented; invitations and historic visibility depend on room settings.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S3</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Matrix — messages</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/matrix/messages</locator>
+      <scope>Threads, reactions, pins, files, search and mentions documented; no measured workload improvement.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S4</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Matrix — human approvals</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/matrix/validations</locator>
+      <scope>Human approval of pipeline-generated draft using code; internal workflow, not a generic deployable customer automation promise.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S5</id>
+      <kind>FIRST_PARTY</kind>
+      <title>CRM — approval workflow</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/crm/envois-et-validations</locator>
+      <scope>Drafts remain pending for human decision and expire after 72 hours; not an external customer SLA.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S6</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Matrix — security and FAQ</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/matrix/securite</locator>
+      <scope>Device verification and recovery key documented; room encryption and bridge reading constraints detailed in FAQ; no claim of enterprise certification.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S7</id>
+      <kind>FIRST_PARTY</kind>
+      <title>Matrix — FAQ</title>
+      <locator>https://docs.mickael-umt.com/docs/plateforme/matrix/faq</locator>
+      <scope>Accounts administrator-created; encryption varies by room; bridges can read messages; mobile access configuration dependent; cohort community optional.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S8</id>
+      <kind>ARCHETYPE</kind>
+      <title>Published audience role models</title>
+      <locator>https://mickael-umt.com/engagement/audiences/</locator>
+      <scope>Claire Dumas (CTO / AI Platform), Marc Lefèvre (governance/security) and Camille Ferrand (marketing operations); scope-specific inspirations, not Matrix buyer evidence.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S9</id>
+      <kind>CRM_AGGREGATE</kind>
+      <title>ERPNext Matrix catalogue and Subscription Plans</title>
+      <locator>ERPNext read-only Item and Subscription Plan queries, 2026-12-24</locator>
+      <scope>Four draft Matrix billing items and eight monthly/yearly plan records returned. Prices are proposed commercial references, not paid WTP, checkout availability, or validated infrastructure economics.</scope>
+      <source_date>2026-12-24</source_date>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S10</id>
+      <kind>CRM_AGGREGATE</kind>
+      <title>ERPNext exact best-match projection</title>
+      <locator>ERPNext Lead Offer Match Projection; since_hours=720; exact custom_best_match_item for UMT-APP-MATRIX and UMT-MATRIX-{SEAT,WORKSPACE,BUSINESS,EXTRA-SEAT}</locator>
+      <scope>Zero exact best-match records for each of five codes, returned 0, untruncated; unfiltered projection total 3,083 during that window. Not ranked child offers, all demand, purchases or proof of no market. Text search Opportunity and Quotation returned zero; not a full line-item audit.</scope>
+      <source_date>2026-12-24</source_date>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S11</id>
+      <kind>ROADMAP</kind>
+      <title>Broadcast Controller and Response Intelligence Factory — internal product plans</title>
+      <locator>Read-only private Drive specifications, titles abstracted; identifiers omitted</locator>
+      <scope>Permission-aware one-to-many publication and response attribution/inbox are plans only; do not imply Discord/Telegram compatibility, bulk delivery, or automated outreach is ready.</scope>
+      <source_date>2026-12-23</source_date>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S12</id>
+      <kind>ROADMAP</kind>
+      <title>Media consent and lifecycle — internal product plans</title>
+      <locator>Read-only private Drive specifications; identifiers omitted</locator>
+      <scope>Proposed media consent, retention/eviction and recovery workflows; no measured savings or production readiness.</scope>
+      <source_date>2026-12-03</source_date>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S13</id>
+      <kind>GOVERNANCE</kind>
+      <title>Current NeoFort policies and scoped archetypes</title>
+      <locator>NeoFort read-only canonical-policy and scoped avatar lookup, 2026-12-24</locator>
+      <scope>12 referenced policy IDs current; searched avatar scope returned existing Claire, Marc and Camille records, no Matrix-scoped record. Scope transfer not validated; no judge certificate.</scope>
+      <source_date>2026-12-24</source_date>
+      <access>READ_ONLY_CURRENT</access>
+    </item>
+    <item>
+      <id>S14</id>
+      <kind>PUBLIC_PRIMARY_INDEXED</kind>
+      <title>Zulip plans and pricing</title>
+      <locator>https://chat.zulip.com/plans/</locator>
+      <scope>Prior official-site search result: Standard $8 monthly / $6.67 annual-equivalent per user; Plus $12 monthly / $10 annual-equivalent per user (10-user minimum). USD and different scope; indexed pricing context only, no WTP inference.</scope>
+      <source_date nil="true"/>
+      <access>INDEX_ONLY</access>
+    </item>
+    <item>
+      <id>S15</id>
+      <kind>PUBLIC_PRIMARY_INDEXED</kind>
+      <title>Element plans and pricing</title>
+      <locator>https://element.io/pricing</locator>
+      <scope>Prior official-site search result: Community self-hosted free, Enterprise per seat/month quote. Different scope and product terms; not proof of comparable demand.</scope>
+      <source_date nil="true"/>
+      <access>INDEX_ONLY</access>
+    </item>
+    <item>
+      <id>S16</id>
+      <kind>GOVERNANCE</kind>
+      <title>User-reviewed Matrix discovery hypotheses</title>
+      <locator>Accepted preceding Matrix ICP and pricing discussion, 2026-12-24</locator>
+      <scope>The user authorized persistence of three strategic hypotheses on GitHub. Not a sampled buyer interview, signed commercial agreement, or publication certificate.</scope>
+      <source_date>2026-12-24</source_date>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+    <item>
+      <id>S17</id>
+      <kind>ARCHETYPE</kind>
+      <title>Prior Drive avatar and source folder review</title>
+      <locator>Private canonical training avatar and Matrix product folder reviewed read-only; identifiers omitted</locator>
+      <scope>Canonical role-model structure and product specifications consulted; no actual Matrix buyer observed.</scope>
+      <source_date nil="true"/>
+      <access>READ_ONLY_PRIOR_AND_REVIEWED</access>
+    </item>
+  </sources>
+  <policy_ids>
+    <item>contract:customer-avatar:audiences:2026-09-03</item>
+    <item>contract:customer-avatar:it:2026-09-03-v3</item>
+    <item>policy:neofort:identifier-uri-v1</item>
+    <item>policy:evidence:canonical-epistemic-classification-v2</item>
+    <item>policy:evidence-agent-exploitability:deterministic-preflight-v2</item>
+    <item>policy:evidence-agent-exploitability:proof-carrying-v3</item>
+    <item>policy:llm-judge:deterministic-execution-v2</item>
+    <item>policy:evidence-judge-applicability:v2</item>
+    <item>policy:evidence-judge-verdict-normalization:v2</item>
+    <item>evidence-placement-policy:site-v5</item>
+    <item>policy:evidence-placement:claim-span-entailment-v2</item>
+    <item>policy:copy-claim:sources-per-section-v1</item>
+  </policy_ids>
+  <capabilities>
+    <item>
+      <value>Self-hosted Element Web and Synapse; invite-only access by authorized address and admin-created account; no published MCP.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+        <item>S7</item>
+      </source_refs>
+      <boundary>Documented current access boundary; not an external customer subscription or proof of tenant isolation.</boundary>
+    </item>
+    <item>
+      <value>Rooms, spaces, threads, reactions, pins, search, mentions, attachments and notifications.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S2</item>
+        <item>S3</item>
+      </source_refs>
+      <boundary>Documented functions; runtime and effectiveness not tested.</boundary>
+    </item>
+    <item>
+      <value>WhatsApp, Signal, Messenger, Slack and Google Chat conversations can appear via compatible bridges.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S1</item>
+        <item>S7</item>
+      </source_refs>
+      <boundary>Origin-service permissions/configuration and bridge session availability constrain operation; no Discord/Telegram delivery promise.</boundary>
+    </item>
+    <item>
+      <value>Operational failure alerts and #crm-validations rooms; approve/reject pipeline-generated drafts with a code.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S2</item>
+        <item>S4</item>
+        <item>S5</item>
+      </source_refs>
+      <boundary>Documented internal workflows; customer-specific integration is unvalidated; no generic CRM automation entitlement.</boundary>
+    </item>
+    <item>
+      <value>Device verification, recovery key and room-dependent encryption; bridges may read content.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S6</item>
+        <item>S7</item>
+      </source_refs>
+      <boundary>Do not infer universal end-to-end encryption, enterprise certification or confidentiality across bridged paths.</boundary>
+    </item>
+    <item>
+      <value>Three proposed base plans and a supplementary seat, with monthly/annual fixed-rate plan records.</value>
+      <status>DOCUMENTED</status>
+      <source_refs>
+        <item>S9</item>
+      </source_refs>
+      <boundary>CRM records describe draft private pilot terms; not an active checkout, commitment, approved budget or evidence of willingness to pay.</boundary>
+    </item>
+    <item>
+      <value>Permission-aware broadcast and response attribution/inbox.</value>
+      <status>HYPOTHESIS</status>
+      <source_refs>
+        <item>S11</item>
+      </source_refs>
+      <boundary>Private PRDs are planned extensions, not capabilities verified or included today.</boundary>
+    </item>
+    <item>
+      <value>Consent-based media retrieval and media retention/orchestration.</value>
+      <status>HYPOTHESIS</status>
+      <source_refs>
+        <item>S12</item>
+      </source_refs>
+      <boundary>Private PRDs only; no storage or cost saving claimed.</boundary>
+    </item>
+    <item>
+      <value>Tenant isolation, provisioning, credit quota enforcement, separate storage/retention limits, p95 cost-to-serve and external support.</value>
+      <status>TO_RESEARCH</status>
+      <source_refs>
+        <item>S9</item>
+      </source_refs>
+      <boundary>Commercial readiness gates pending; not promised functionality.</boundary>
+    </item>
+  </capabilities>
+  <candidates>
+    <item>
+      <id>technical-operations</id>
+      <role>Claire Dumas — Technical Operations &amp; Governance Leader / CTO / Head of AI Platform (fictional archetype)</role>
+      <priority>PRIMARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Highest proposed differentiation through documented operations alerts and human draft approval; governance and workflow integration must be scoped.</rationale>
+      <capability>Rooms, pipeline alerts, human approval codes and searchable conversations.</capability>
+      <gap>Customer-specific integrations, tenant isolation, permission boundaries, support, retention and p95 resources not validated.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S4</item>
+        <item>S5</item>
+        <item>S8</item>
+        <item>S9</item>
+        <item>S10</item>
+        <item>S13</item>
+        <item>S16</item>
+      </source_refs>
+      <organization>
+        <value>Technology organizations with a distributed 5–20-person technical operations team; pilot sized at up to 10 named seats.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>DevOps engineer / automation operator</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </user>
+        <advocate>
+          <value>DevOps lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </advocate>
+        <champion>
+          <value>Automation owner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </champion>
+        <economic_decider>
+          <value>CTO or company director</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Technical operations budget owner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Security lead, privacy officer, IT administrator, procurement where applicable</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Recurring failed pipelines, dispersed alerts or delayed approval decisions</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Repeated alert triage, channel switching and human approval coordination time</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </approved_budget>
+        <scenario nil="true"/>
+        <wtp_test>
+          <value>Test 90–180 EUR HT/month; reference draft price 120 EUR. Record confirmed authority, explicit acceptance/rejection and paid pilot if ready; not a market-price estimate.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S9</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Research or pilot test; not yet executed.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Existing Slack/Matrix, Grafana alert routing, email and current automation console</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S14</item>
+          <item>S15</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed alternatives; competitor pricing indexed for context, not equivalence or observed use.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Five exact Matrix item best-match filters returned zero in past 720h; not evidence of no demand.</finding>
+          <source_refs>
+            <item>S10</item>
+          </source_refs>
+        </item>
+        <item>
+          <finding>Customer-specific integrations, tenant isolation, permission boundaries, support, retention and p95 resources not validated.</finding>
+          <source_refs>
+            <item>S9</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>Non-sensitive synthetic alert and approval workflow for a bounded team; validate access and one deduplicated approval outcome.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Proposed non-sensitive pilot; do not activate until authorized and readiness gates pass.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Customer-specific integrations, tenant isolation, permission boundaries, support, retention and p95 resources not validated.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S9</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed direct buyer-specific measurements for criteria; priority is qualitative discovery order, not quantified ranking.</reason>
+      </score>
+      <validation_test>
+        <value>10 technical teams: observe recurring workflow, identify authority, test representative alert and approval, ask whether they will pay the pilot price after readiness gates.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>communication-operations</id>
+      <role>Camille Ferrand — Communication &amp; Marketing Operations Manager / Marketing Director (fictional archetype)</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>Shared rooms and compatible bridges fit team coordination; future permission-aware broadcast and response attribution could increase value, but are roadmap only.</rationale>
+      <capability>Compatible bridged conversations, rooms, threads, search, mentions, notifications and files.</capability>
+      <gap>Bridge-specific reliability, customer isolation and permissions untested; broadcast and response attribution are not shipped claims.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S2</item>
+        <item>S3</item>
+        <item>S7</item>
+        <item>S8</item>
+        <item>S9</item>
+        <item>S11</item>
+        <item>S10</item>
+        <item>S13</item>
+        <item>S16</item>
+      </source_refs>
+      <organization>
+        <value>Agency, association or SME with a 3–5-person communications team</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Community manager / communications specialist</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </user>
+        <advocate>
+          <value>Community manager</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </advocate>
+        <champion>
+          <value>Marketing Operations lead</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Marketing director or agency owner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Communications or revenue operations budget owner</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Client account administrator, privacy/security reviewer and platform moderator</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Recurring client/community conversations across different services and team members</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Manual channel checks, copying, handoff delays and duplicate coordination</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </approved_budget>
+        <scenario nil="true"/>
+        <wtp_test>
+          <value>Test 35–75 EUR HT/month; reference draft price 45 EUR. Record confirmed authority, explicit acceptance/rejection and paid pilot if ready; not a market-price estimate.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S9</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Research or pilot test; not yet executed.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>WhatsApp Business, Slack, existing agency inboxes and native messaging tools</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S14</item>
+          <item>S15</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed alternatives; competitor pricing indexed for context, not equivalence or observed use.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Five exact Matrix item best-match filters returned zero in past 720h; not evidence of no demand.</finding>
+          <source_refs>
+            <item>S10</item>
+          </source_refs>
+        </item>
+        <item>
+          <finding>Bridge-specific reliability, customer isolation and permissions untested; broadcast and response attribution are not shipped claims.</finding>
+          <source_refs>
+            <item>S9</item>
+            <item>S11</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>One authorized compatible bridge and a shared test room; manual human review; no bulk broadcast or unauthorized outreach.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+          <item>S11</item>
+        </source_refs>
+        <boundary>Proposed non-sensitive pilot; do not activate until authorized and readiness gates pass.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Bridge-specific reliability, customer isolation and permissions untested; broadcast and response attribution are not shipped claims.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S9</item>
+          <item>S11</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed direct buyer-specific measurements for criteria; priority is qualitative discovery order, not quantified ranking.</reason>
+      </score>
+      <validation_test>
+        <value>10 communications teams: count recurring handoffs and tools, establish permissions, run bounded bridge pilot, test actual purchase after readiness.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+          <item>S11</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </validation_test>
+    </item>
+    <item>
+      <id>independent-consultant</id>
+      <role>Alex Morgan — Multi-Client Independent Consultant / Fractional CTO (fictional archetype)</role>
+      <priority>SECONDARY_DISCOVERY</priority>
+      <status>HYPOTHESIS</status>
+      <rationale>One-seat entry tier is compatible with a simple fragmented-channel problem; free native alternatives make WTP uncertain.</rationale>
+      <capability>Searchable rooms and threads, notifications and compatible bridges.</capability>
+      <gap>Per-client permission boundaries, retention, support and setup friction untested; clients&#39; consent and bridge terms apply.</gap>
+      <source_refs>
+        <item>S1</item>
+        <item>S3</item>
+        <item>S7</item>
+        <item>S8</item>
+        <item>S9</item>
+        <item>S10</item>
+        <item>S13</item>
+        <item>S16</item>
+      </source_refs>
+      <organization>
+        <value>Independent consultant, freelance engineer or technology advisor serving multiple clients</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </organization>
+      <buying_unit>
+        <user>
+          <value>Independent consultant</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </user>
+        <advocate>
+          <value>Independent consultant</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </advocate>
+        <champion>
+          <value>Independent consultant</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </champion>
+        <economic_decider>
+          <value>Independent consultant</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </economic_decider>
+        <budget_holder>
+          <value>Independent consultant operating budget</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </budget_holder>
+        <technical_veto>
+          <value>Client IT/security rules and external platform permissions</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </technical_veto>
+        <confirmed_authority>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </confirmed_authority>
+      </buying_unit>
+      <buying_trigger>
+        <value>Recurring client conversations on multiple tools and lost time locating discussion history</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </buying_trigger>
+      <economics>
+        <cost_driver>
+          <value>Non-billable time spent checking channels, looking for messages and coordinating follow-up</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S3</item>
+            <item>S7</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </cost_driver>
+        <observed_baseline>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </observed_baseline>
+        <observed_wtp>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </observed_wtp>
+        <approved_budget>
+          <value nil="true"/>
+          <status>NOT_EVIDENCED</status>
+          <source_refs>
+
+          </source_refs>
+          <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+        </approved_budget>
+        <scenario nil="true"/>
+        <wtp_test>
+          <value>Test 9–19 EUR HT/month; reference draft price 15 EUR. Record confirmed authority, explicit acceptance/rejection and paid pilot if ready; not a market-price estimate.</value>
+          <status>TO_RESEARCH</status>
+          <source_refs>
+            <item>S9</item>
+            <item>S16</item>
+          </source_refs>
+          <boundary>Research or pilot test; not yet executed.</boundary>
+        </wtp_test>
+      </economics>
+      <alternatives>
+        <value>Free native apps, notification aggregation, email and manual search</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S14</item>
+          <item>S15</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Proposed alternatives; competitor pricing indexed for context, not equivalence or observed use.</boundary>
+      </alternatives>
+      <evidence_context>PRODUCT_CONTEXT</evidence_context>
+      <buyer_confidence>NONE_DIRECT</buyer_confidence>
+      <functional_fit>CONDITIONAL</functional_fit>
+      <contradictory_evidence>
+        <item>
+          <finding>Five exact Matrix item best-match filters returned zero in past 720h; not evidence of no demand.</finding>
+          <source_refs>
+            <item>S10</item>
+          </source_refs>
+        </item>
+        <item>
+          <finding>Per-client permission boundaries, retention, support and setup friction untested; clients&#39; consent and bridge terms apply.</finding>
+          <source_refs>
+            <item>S9</item>
+          </source_refs>
+        </item>
+      </contradictory_evidence>
+      <pilot_scope>
+        <value>One consultant and one explicitly authorized compatible test bridge; avoid real confidential client records.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Proposed non-sensitive pilot; do not activate until authorized and readiness gates pass.</boundary>
+      </pilot_scope>
+      <roadmap_gap>
+        <value>Per-client permission boundaries, retention, support and setup friction untested; clients&#39; consent and bridge terms apply.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S9</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </roadmap_gap>
+      <score>
+        <criteria>
+          <economic_cost nil="true"/>
+          <willingness_to_pay nil="true"/>
+          <functional_fit nil="true"/>
+          <recurrence nil="true"/>
+          <regulatory_or_mandate_pressure nil="true"/>
+          <purchase_authority nil="true"/>
+          <commercial_access nil="true"/>
+          <differentiation nil="true"/>
+        </criteria>
+        <weighted_score nil="true"/>
+        <coverage_weight>0</coverage_weight>
+        <confidence>NO_DIRECT_BUYER_EVIDENCE</confidence>
+        <reason>No confirmed direct buyer-specific measurements for criteria; priority is qualitative discovery order, not quantified ranking.</reason>
+      </score>
+      <validation_test>
+        <value>10 independent consultants: observe non-billable workflow, confirm client permissions, compare setup overhead and measured switching time, test price acceptance.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S3</item>
+          <item>S7</item>
+          <item>S8</item>
+          <item>S9</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </validation_test>
+    </item>
+  </candidates>
+  <fields>
+    <demographics_interests>
+      <age>
+        <value>35–55 years</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter.</boundary>
+      </age>
+      <gender>
+        <value>No gender restriction</value>
+        <status>NOT_APPLICABLE</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>Gender is irrelevant to B2B qualification.</boundary>
+      </gender>
+      <marital_status>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>Not required for role-first qualification.</boundary>
+      </marital_status>
+      <children>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>Not required for role-first qualification.</boundary>
+      </children>
+      <location>
+        <value>France and Europe; distributed teams</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter.</boundary>
+      </location>
+      <occupation_job_title>
+        <value>Claire Dumas — Technical Operations &amp; Governance Leader / CTO / Head of AI Platform. Claire Dumas and Marc Lefèvre; product-specific role adaptation, not observed personal traits.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S8</item>
+          <item>S13</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </occupation_job_title>
+      <annual_income>
+        <value>EUR 75,000–150,000 gross annually</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter. This is an unverified salary illustration, not budget or WTP.</boundary>
+      </annual_income>
+      <controlled_budget>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+      </controlled_budget>
+      <education>
+        <value>Engineering/computer science master&#39;s or equivalent experience</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter.</boundary>
+      </education>
+      <representative_quote>
+        <value>I don&#39;t want to discover an operational incident hours later because information was in the wrong tool.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Fictional illustrative quote created for the avatar; not customer testimony.</boundary>
+      </representative_quote>
+      <brands_influencers>
+        <value>GitHub, CNCF, Grafana, Airflow, Matrix</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter.</boundary>
+      </brands_influencers>
+      <information_sources>
+        <value>Official technical documentation, GitHub repositories, peer recommendations</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter.</boundary>
+      </information_sources>
+      <events_conferences>
+        <value>DevOps, engineering and open-source conferences</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter.</boundary>
+      </events_conferences>
+    </demographics_interests>
+    <frustrations_fears>
+      <keeps_awake>
+        <value>Not retaining control of automated operations and incidents</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </keeps_awake>
+      <annoyances>
+        <value>Notifications scattered across systems and context switches</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </annoyances>
+      <daily_challenges>
+        <value>Triage alerts, follow up incidents and validate drafts</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </daily_challenges>
+      <blockers>
+        <value>Technical debt, fragile integrations and limited operator bandwidth</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </blockers>
+      <failing_systems>
+        <value>Alert routing, incident communication and approval workflows</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </failing_systems>
+      <forced_interactions>
+        <value>Multiple automation and operations consoles</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </forced_interactions>
+      <feature_complaints>
+        <value>Lack of a common operational interface with bounded human decision capability</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </feature_complaints>
+    </frustrations_fears>
+    <wants_aspirations>
+      <self>
+        <value>Maintain operational control</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </self>
+      <others>
+        <value>Reduce avoidable interruptions and clarify team responsibilities</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </others>
+      <aspiration>
+        <value>Scale automation while retaining oversight</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </aspiration>
+      <goals>
+        <value>Improve time to notice alerts and decision latency</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </goals>
+      <values>
+        <value>Reliability, independence, responsibility</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </values>
+      <secret_desires>
+        <value>Delegate routine follow-up without losing oversight (hypothesis, not testimony)</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </secret_desires>
+    </wants_aspirations>
+    <purchase_drivers>
+      <must_have_features>
+        <value>Dedicated rooms, operational alerts, human approvals, access boundaries</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </must_have_features>
+      <service_expectations>
+        <value>Documented setup and integration scoped to customer&#39;s workflow</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </service_expectations>
+      <quality_expectations>
+        <value>Reliable routing, account recovery and tested isolation</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </quality_expectations>
+      <price_purchase_considerations>
+        <value>BUSINESS: UMT-MATRIX-BUSINESS; UMT-MATRIX-BUSINESS-MONTHLY (120 EUR HT/month), UMT-MATRIX-BUSINESS-ANNUAL (1440 EUR HT/year prepaid); 10 named seats, 800 shared credits replenished monthly, no rollover. Draft private pilot pending readiness.</value>
+        <status>DOCUMENTED</status>
+        <source_refs>
+          <item>S9</item>
+        </source_refs>
+        <boundary>CRM records describe draft private pilot terms; not an active checkout, commitment, approved budget or evidence of willingness to pay.</boundary>
+      </price_purchase_considerations>
+      <deal_killers>
+        <value>Inter-tenant access, missed or duplicate alert/approval, no human control</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </deal_killers>
+      <common_objections>
+        <value>We already use Slack and Grafana.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Hypothetical objection, not a verbatim buyer statement.</boundary>
+      </common_objections>
+      <additional_stakeholders>
+        <value>RSSI/security, DPO/privacy, system administration, procurement</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </additional_stakeholders>
+      <decision_maker>
+        <value>CTO or company director</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </decision_maker>
+      <advocate>
+        <value>DevOps lead</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </advocate>
+      <champion>
+        <value>Automation owner</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </champion>
+      <final_budget_authority>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+      </final_budget_authority>
+    </purchase_drivers>
+    <before_after>
+      <HAVE>
+        <before>
+          <value>Scattered alerts and decisions</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </before>
+        <after>
+          <value>A scoped operations workspace</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Desired transformation hypothesis; no observed product outcome or guaranteed benefit.</boundary>
+        </after>
+      </HAVE>
+      <FEEL>
+        <before>
+          <value>Reactive and constantly interrupted</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </before>
+        <after>
+          <value>Better informed and in control</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Desired transformation hypothesis; no observed product outcome or guaranteed benefit.</boundary>
+        </after>
+      </FEEL>
+      <AVERAGE_DAY>
+        <before>
+          <value>Checks several tools and chases approvals</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </before>
+        <after>
+          <value>Consults dedicated rooms and acts on bounded decisions</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Desired transformation hypothesis; no observed product outcome or guaranteed benefit.</boundary>
+        </after>
+      </AVERAGE_DAY>
+      <STATUS>
+        <before>
+          <value>Reactive operations coordinator</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </before>
+        <after>
+          <value>Owner of a structured operational process</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Desired transformation hypothesis; no observed product outcome or guaranteed benefit.</boundary>
+        </after>
+      </STATUS>
+      <EVIL_GOOD>
+        <before>
+          <value>Opaque automation</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+        </before>
+        <after>
+          <value>Accountable, human-supervised workflows</value>
+          <status>HYPOTHESIS</status>
+          <source_refs>
+            <item>S1</item>
+            <item>S2</item>
+            <item>S4</item>
+            <item>S5</item>
+            <item>S8</item>
+            <item>S9</item>
+          </source_refs>
+          <boundary>Desired transformation hypothesis; no observed product outcome or guaranteed benefit.</boundary>
+        </after>
+      </EVIL_GOOD>
+    </before_after>
+    <commercial>
+      <trigger>
+        <value>Recurring failed pipelines, dispersed alerts or delayed approval decisions</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </trigger>
+      <job_to_be_done>
+        <value>Supervise operational communications, alerts and human decisions in one controlled workspace.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </job_to_be_done>
+      <firmographics>
+        <value>5–20 technical operators; 10 named seats in proposed BUSINESS plan.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </firmographics>
+      <technographics>
+        <value>Airflow, ERPNext, configuration-specific Matrix/Element and existing monitoring tools; hypothesized stack.</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Discovery hypothesis; not observed buying behavior or measured outcome.</boundary>
+      </technographics>
+      <economic_exposure>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No observed labor baseline or financial exposure. Cost driver specified separately.</boundary>
+      </economic_exposure>
+      <alternatives>
+        <value>Existing Slack/Matrix, Grafana alert routing, email and current automation console</value>
+        <status>HYPOTHESIS</status>
+        <source_refs>
+          <item>S14</item>
+          <item>S15</item>
+          <item>S16</item>
+        </source_refs>
+        <boundary>Context and proposed alternatives; no buyer observation.</boundary>
+      </alternatives>
+      <switching_cost>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>Measure migration, setup, permissions and learning costs.</boundary>
+      </switching_cost>
+      <deadline>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No direct buyer observation; retain unknown rather than infer.</boundary>
+      </deadline>
+      <procurement>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>Obtain actual procurement route and payment authority from buyer.</boundary>
+      </procurement>
+      <acceptance_criteria>
+        <value>Non-sensitive synthetic alert and approval workflow for a bounded team; validate access and one deduplicated approval outcome.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </acceptance_criteria>
+      <success_metric>
+        <value>Baseline and pilot alert-to-acknowledgment time, approval latency, delivery errors and operator minutes; hold security and correctness constant.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S2</item>
+          <item>S4</item>
+          <item>S5</item>
+          <item>S8</item>
+          <item>S9</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </success_metric>
+      <contractual_requirements>
+        <value>Validate per-customer integrations, notification reliability, tenant boundaries, operator access, quotas and resource costs before resale.</value>
+        <status>TO_RESEARCH</status>
+        <source_refs>
+          <item>S1</item>
+          <item>S6</item>
+          <item>S7</item>
+          <item>S9</item>
+          <item>S11</item>
+          <item>S12</item>
+        </source_refs>
+        <boundary>Research or pilot test; not yet executed.</boundary>
+      </contractual_requirements>
+      <guarantee>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No SLA, outcome guarantee or externally sold support commitment verified.</boundary>
+      </guarantee>
+      <willingness_to_pay>
+        <value nil="true"/>
+        <status>NOT_EVIDENCED</status>
+        <source_refs>
+
+        </source_refs>
+        <boundary>No observed paid acceptance. Test hypothesis 90–180 EUR monthly; planned reference price 120 EUR, not evidence of WTP.</boundary>
+      </willingness_to_pay>
+    </commercial>
+  </fields>
+  <decision>
+    <product_fit>DOCUMENTED</product_fit>
+    <market_validation>BLOCKED</market_validation>
+    <publication>BLOCKED</publication>
+    <reason>Invite-only Matrix documentation and draft CRM catalogue establish conditional product fit, not customer readiness or paid demand. No direct interviews, approved budget, paid pilot, performance evidence or formal judge certificate; exact best matches zero in scoped query.</reason>
+    <next_action>10 technical teams: observe recurring workflow, identify authority, test representative alert and approval, ask whether they will pay the pilot price after readiness gates. Obtain explicit readiness, privacy and contractual approval before commercial sale.</next_action>
+  </decision>
+  <base_version>
+    <commit>ab34e60e7012b59ecc4b690d2252924593daa098</commit>
+    <artifact_path>avatars/perseval/v2/perseval.json</artifact_path>
+    <compatibility>Reuses EGIA v2 schema and template from Perseval, not a prior Matrix data version; no Matrix v1 existed at inspected base.</compatibility>
+  </base_version>
+  <score_contract>
+    <weights>
+      <economic_cost>20</economic_cost>
+      <willingness_to_pay>20</willingness_to_pay>
+      <functional_fit>15</functional_fit>
+      <recurrence>15</recurrence>
+      <regulatory_or_mandate_pressure>10</regulatory_or_mandate_pressure>
+      <purchase_authority>10</purchase_authority>
+      <commercial_access>5</commercial_access>
+      <differentiation>5</differentiation>
+    </weights>
+    <metric_scale>0–100 per criterion; score=sum(weight * criterion/100), only when every required criterion has observed or defensibly derived evidence. Null is not zero.</metric_scale>
+    <missing_policy>No score or rank when criteria lack evidence. Evidence coverage weight disclosed separately.</missing_policy>
+    <criteria_evidence_rule>Financial cost, WTP, actual buyer authority and access need direct observation; functional fit requires tested workflow, recurrence observed case logs, mandate explicitly scoped, differentiation comparison. Context sources are not buyer evidence.</criteria_evidence_rule>
+    <confidence_scale>
+      <item>NONE_DIRECT</item>
+      <item>DIRECT_SINGLE</item>
+      <item>DIRECT_CORROBORATED</item>
+      <item>PAID_VALIDATED</item>
+    </confidence_scale>
+  </score_contract>
+  <product_paths>
+    <public_now>Public documentation; actual Matrix service is private/invitation-only. Scoped conversations, compatible bridges, alerts and human draft approval are documented; no public checkout or MCP.</public_now>
+    <institutional_target>Permission-aware broadcast, response intelligence, media consent and lifecycle are proposed. Customer-specific integrations, provisioning and independent tenant controls require proof; no production readiness claimed.</institutional_target>
+    <hard_gates>
+      <item>Explicit authorization and service/bridge compatibility</item>
+      <item>Tenant isolation, account provisioning, credit ceilings and access rights tested</item>
+      <item>Security, room encryption, bridge visibility and retention terms established</item>
+      <item>p95 CPU/RAM/storage/network economics and support verified</item>
+      <item>Human approval and no unauthorized publishing</item>
+      <item>Observed workflow and confirmed buyer authority, paid pilot and verified outcomes</item>
+    </hard_gates>
+  </product_paths>
+  <discovery_plan>
+    <primary_buyer_roles>
+      <item>technical-operations</item>
+    </primary_buyer_roles>
+    <operational_user>technical-operations</operational_user>
+    <secondary>
+      <item>communication-operations</item>
+      <item>independent-consultant</item>
+    </secondary>
+    <defer>
+
+    </defer>
+    <public_only>
+
+    </public_only>
+    <why>Technical Operations prioritized qualitatively on documented alert and approval fit; Communication is second, Consultant third. User approved discovery structure, not market rank or publication. All three are independently testable.</why>
+  </discovery_plan>
+</egia>

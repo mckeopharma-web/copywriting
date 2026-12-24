@@ -1,0 +1,197 @@
+{
+  "schema_version": "2.0.0",
+  "product": "UMT Matrix",
+  "as_of": "2026-12-24",
+  "status": "REVIEW_ONLY",
+  "base_commit": "ab34e60e7012b59ecc4b690d2252924593daa098",
+  "template": "avatars/perseval/v2/perseval.json",
+  "repository_visibility": "public",
+  "source_review": [
+    {
+      "source": "GitHub",
+      "result": "PASS",
+      "detail": "Previous EGIA v2 Perseval review-branch head, schema, validator, skills, JSON/XML/HTML and report inspected. Matrix avatar directory absent at pinned parent. New branch based on previous v2 commit to preserve schema and existing artifacts."
+    },
+    {
+      "source": "NeoFort",
+      "result": "PASS_WITH_SCOPE_LIMIT",
+      "detail": "Schema read; 12 previous canonical policy IDs checked current. Query for Matrix-scoped contract/avatars and named existing archetypes returned Claire, Marc and Camille records only; no Matrix scope found using queried labels/properties. No NeoFort write or transfer validation.",
+      "policy_ids": [
+        "evidence-placement-policy:site-v5",
+        "policy:neofort:identifier-uri-v1",
+        "policy:evidence-agent-exploitability:deterministic-preflight-v2",
+        "policy:evidence-judge-applicability:v2",
+        "policy:llm-judge:deterministic-execution-v2",
+        "policy:evidence:canonical-epistemic-classification-v2",
+        "policy:evidence-judge-verdict-normalization:v2",
+        "policy:evidence-agent-exploitability:proof-carrying-v3",
+        "policy:evidence-placement:claim-span-entailment-v2",
+        "policy:copy-claim:sources-per-section-v1",
+        "contract:customer-avatar:audiences:2026-09-03",
+        "contract:customer-avatar:it:2026-09-03-v3"
+      ]
+    },
+    {
+      "source": "Drive",
+      "result": "PASS_WITH_COVERAGE_LIMIT",
+      "detail": "Read-only prior turn folder and title retrieval, four Matrix PRDs and one canonical training avatar reviewed; named-source identifiers omitted. No exhaustive avatar inventory, real buyer observation, or production-readiness proof."
+    },
+    {
+      "source": "mysite",
+      "result": "PASS_WITH_SCOPE_LIMIT",
+      "detail": "Prior read-only Matrix overview and eight associated pages, access/cost and CRM approvals; published audience catalogue returned 12 role models. Runtime and security not independently tested."
+    },
+    {
+      "source": "CRM",
+      "result": "PASS_WITH_COVERAGE_LIMIT",
+      "detail": "Draft items and eight Subscription Plan records confirmed through read-only queries on 2026-12-24. Exact code best-match 720h filters zero, untruncated; unfiltered projection 3,083. Text search Opportunity and Quotation zero; not exhaustive of linked line items or child offers. Item Price tool failed field min_qty upstream validation, alternate filtered Item Price list empty. Payment Terms Template list empty. No raw contacts, purchases or direct WTP inferred."
+    },
+    {
+      "source": "Market context",
+      "result": "INDEX_ONLY",
+      "detail": "Prior official Element and Zulip pricing results indexed; vendor list pricing not evidence of buyer budgets or comparable product effectiveness."
+    }
+  ],
+  "gates": [
+    {
+      "id": "schema_model",
+      "status": "PASS",
+      "boundary": "All three canonical JSON documents validate against unchanged EGIA v2 Draft 2020-12 schema using jsonschema 4.26.0 + FormatChecker; three distinct selected candidates, all six canvas groups and commercial fields."
+    },
+    {
+      "id": "source_references",
+      "status": "PASS",
+      "boundary": "Unique source/candidate IDs, resolving refs, null semantics, scope, unknown and negative checks tested. No immutable EU admission or direct buyer evidence."
+    },
+    {
+      "id": "xml_html_integrity",
+      "status": "PASS",
+      "boundary": "ElementTree recursive JSON/XML equivalence, HTMLParser field parity, unique IDs, anchor links, noindex, and native evidence disclosure checks passed: 518 BUSINESS, 555 WORKSPACE, 481 SEAT. No interactive browser render or accessibility audit."
+    },
+    {
+      "id": "commercial_score_and_payment_parity",
+      "status": "PASS",
+      "boundary": "Weight sums 100; coverage zero, weighted scores null, direct confidence NONE_DIRECT; eight payment plan IDs mapped with monthly/annual prices, credits, add-on dependency and break-even arithmetic. No price acceptance or readiness inference."
+    },
+    {
+      "id": "source_scope",
+      "status": "PASS",
+      "boundary": "Role reuse labeled hypothesis; demographic illustrations not qualifications; fictional quotes not testimony, private Drive IDs and individual CRM records omitted."
+    },
+    {
+      "id": "buyer_market_validation",
+      "status": "BLOCKED",
+      "boundary": "No measured demand, observed WTP, actual buyer authority, budget, or paid pilot."
+    },
+    {
+      "id": "product_runtime_and_effectiveness",
+      "status": "NOT_RUN",
+      "boundary": "Read-only documentation and draft PRDs; no tests of live bridges, tenant isolation, quotas, performance, workflow or support commitments."
+    },
+    {
+      "id": "formal_neofort_judges",
+      "status": "NOT_RUN",
+      "boundary": "Policies checked current; no immutable evidence snapshot, formal judge replicas, performance measurement or placement certificate."
+    },
+    {
+      "id": "publication",
+      "status": "BLOCKED",
+      "boundary": "User approved GitHub review artifacts only. No live website, Google Drive, CRM or NeoFort modification."
+    }
+  ],
+  "crm_exact_best_match": {
+    "since_hours": 720,
+    "field": "custom_best_match_item",
+    "projection_total_unfiltered": 3083,
+    "records": [
+      {
+        "item_code": "UMT-APP-MATRIX",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-MATRIX-SEAT",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-MATRIX-WORKSPACE",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-MATRIX-BUSINESS",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      },
+      {
+        "item_code": "UMT-MATRIX-EXTRA-SEAT",
+        "total": 0,
+        "returned": 0,
+        "truncated": false
+      }
+    ],
+    "limitation": "Exact best-match field only; not all candidate matches, demand, quotations or sales."
+  },
+  "discovery_priority": [
+    {
+      "id": "technical-operations",
+      "priority": "PRIMARY_DISCOVERY",
+      "reason": "Highest proposed differentiation through documented operations alerts and human draft approval; governance and workflow integration must be scoped.",
+      "buyer_confidence": "NONE_DIRECT",
+      "weighted_score": null,
+      "coverage_weight": 0
+    },
+    {
+      "id": "communication-operations",
+      "priority": "SECONDARY_DISCOVERY",
+      "reason": "Shared rooms and compatible bridges fit team coordination; future permission-aware broadcast and response attribution could increase value, but are roadmap only.",
+      "buyer_confidence": "NONE_DIRECT",
+      "weighted_score": null,
+      "coverage_weight": 0
+    },
+    {
+      "id": "independent-consultant",
+      "priority": "SECONDARY_DISCOVERY",
+      "reason": "One-seat entry tier is compatible with a simple fragmented-channel problem; free native alternatives make WTP uncertain.",
+      "buyer_confidence": "NONE_DIRECT",
+      "weighted_score": null,
+      "coverage_weight": 0
+    }
+  ],
+  "next_experiments": [
+    {
+      "hypothesis": "Supervise operational communications, alerts and human decisions in one controlled workspace.",
+      "method": "10 technical teams: observe recurring workflow, identify authority, test representative alert and approval, ask whether they will pay the pilot price after readiness gates.",
+      "price_test_eur_ht_month": [
+        90,
+        180
+      ],
+      "success": "Record observed recurring workflow and current cost, actual authority, consent, compatible scope and explicit paid-pilot decision. Determine renewal after measured pilot; no minimum conversion forecast."
+    },
+    {
+      "hypothesis": "Coordinate team conversations across authorized compatible messaging services.",
+      "method": "10 communications teams: count recurring handoffs and tools, establish permissions, run bounded bridge pilot, test actual purchase after readiness.",
+      "price_test_eur_ht_month": [
+        35,
+        75
+      ],
+      "success": "Record observed recurring workflow and current cost, actual authority, consent, compatible scope and explicit paid-pilot decision. Determine renewal after measured pilot; no minimum conversion forecast."
+    },
+    {
+      "hypothesis": "Find and organize compatible professional conversations without constantly changing messaging apps.",
+      "method": "10 independent consultants: observe non-billable workflow, confirm client permissions, compare setup overhead and measured switching time, test price acceptance.",
+      "price_test_eur_ht_month": [
+        9,
+        19
+      ],
+      "success": "Record observed recurring workflow and current cost, actual authority, consent, compatible scope and explicit paid-pilot decision. Determine renewal after measured pilot; no minimum conversion forecast."
+    }
+  ],
+  "validation_command": "python scripts/validate-matrix-egia-v2.py [repo root]",
+  "notes": "No raw sensitive CRM names, contact records, private document IDs, secrets, or inferred purchase intent exported. Three full avatar documents are schema-compatible; prices are approved review-plan references, not promises. Formal market and publication gates remain blocked."
+}

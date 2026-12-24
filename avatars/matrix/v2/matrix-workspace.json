@@ -1,0 +1,1803 @@
+{
+  "schema_version": "2.0.0",
+  "id": "egia:matrix:communication-operations:v2",
+  "product": "UMT Matrix",
+  "scope_url": "https://docs.mickael-umt.com/docs/plateforme/matrix",
+  "as_of": "2026-12-24",
+  "status": "REVIEW_ONLY",
+  "selected_candidate": "communication-operations",
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "FIRST_PARTY",
+      "title": "Matrix — overview",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/matrix",
+      "scope": "Self-hosted Element/Synapse; invitation-only, administrator accounts and authorized addresses; potential bridges for WhatsApp, Signal, Messenger, Slack, Google Chat; no published MCP; bridge availability not guaranteed.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S2",
+      "kind": "FIRST_PARTY",
+      "title": "Matrix — rooms and spaces",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/matrix/salons",
+      "scope": "Team rooms, #ops-alerts and #crm-validations documented; invitations and historic visibility depend on room settings.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S3",
+      "kind": "FIRST_PARTY",
+      "title": "Matrix — messages",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/matrix/messages",
+      "scope": "Threads, reactions, pins, files, search and mentions documented; no measured workload improvement.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S4",
+      "kind": "FIRST_PARTY",
+      "title": "Matrix — human approvals",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/matrix/validations",
+      "scope": "Human approval of pipeline-generated draft using code; internal workflow, not a generic deployable customer automation promise.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S5",
+      "kind": "FIRST_PARTY",
+      "title": "CRM — approval workflow",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/crm/envois-et-validations",
+      "scope": "Drafts remain pending for human decision and expire after 72 hours; not an external customer SLA.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S6",
+      "kind": "FIRST_PARTY",
+      "title": "Matrix — security and FAQ",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/matrix/securite",
+      "scope": "Device verification and recovery key documented; room encryption and bridge reading constraints detailed in FAQ; no claim of enterprise certification.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S7",
+      "kind": "FIRST_PARTY",
+      "title": "Matrix — FAQ",
+      "locator": "https://docs.mickael-umt.com/docs/plateforme/matrix/faq",
+      "scope": "Accounts administrator-created; encryption varies by room; bridges can read messages; mobile access configuration dependent; cohort community optional.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S8",
+      "kind": "ARCHETYPE",
+      "title": "Published audience role models",
+      "locator": "https://mickael-umt.com/engagement/audiences/",
+      "scope": "Claire Dumas (CTO / AI Platform), Marc Lefèvre (governance/security) and Camille Ferrand (marketing operations); scope-specific inspirations, not Matrix buyer evidence.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S9",
+      "kind": "CRM_AGGREGATE",
+      "title": "ERPNext Matrix catalogue and Subscription Plans",
+      "locator": "ERPNext read-only Item and Subscription Plan queries, 2026-12-24",
+      "scope": "Four draft Matrix billing items and eight monthly/yearly plan records returned. Prices are proposed commercial references, not paid WTP, checkout availability, or validated infrastructure economics.",
+      "source_date": "2026-12-24",
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S10",
+      "kind": "CRM_AGGREGATE",
+      "title": "ERPNext exact best-match projection",
+      "locator": "ERPNext Lead Offer Match Projection; since_hours=720; exact custom_best_match_item for UMT-APP-MATRIX and UMT-MATRIX-{SEAT,WORKSPACE,BUSINESS,EXTRA-SEAT}",
+      "scope": "Zero exact best-match records for each of five codes, returned 0, untruncated; unfiltered projection total 3,083 during that window. Not ranked child offers, all demand, purchases or proof of no market. Text search Opportunity and Quotation returned zero; not a full line-item audit.",
+      "source_date": "2026-12-24",
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S11",
+      "kind": "ROADMAP",
+      "title": "Broadcast Controller and Response Intelligence Factory — internal product plans",
+      "locator": "Read-only private Drive specifications, titles abstracted; identifiers omitted",
+      "scope": "Permission-aware one-to-many publication and response attribution/inbox are plans only; do not imply Discord/Telegram compatibility, bulk delivery, or automated outreach is ready.",
+      "source_date": "2026-12-23",
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S12",
+      "kind": "ROADMAP",
+      "title": "Media consent and lifecycle — internal product plans",
+      "locator": "Read-only private Drive specifications; identifiers omitted",
+      "scope": "Proposed media consent, retention/eviction and recovery workflows; no measured savings or production readiness.",
+      "source_date": "2026-12-03",
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S13",
+      "kind": "GOVERNANCE",
+      "title": "Current NeoFort policies and scoped archetypes",
+      "locator": "NeoFort read-only canonical-policy and scoped avatar lookup, 2026-12-24",
+      "scope": "12 referenced policy IDs current; searched avatar scope returned existing Claire, Marc and Camille records, no Matrix-scoped record. Scope transfer not validated; no judge certificate.",
+      "source_date": "2026-12-24",
+      "access": "READ_ONLY_CURRENT"
+    },
+    {
+      "id": "S14",
+      "kind": "PUBLIC_PRIMARY_INDEXED",
+      "title": "Zulip plans and pricing",
+      "locator": "https://chat.zulip.com/plans/",
+      "scope": "Prior official-site search result: Standard $8 monthly / $6.67 annual-equivalent per user; Plus $12 monthly / $10 annual-equivalent per user (10-user minimum). USD and different scope; indexed pricing context only, no WTP inference.",
+      "source_date": null,
+      "access": "INDEX_ONLY"
+    },
+    {
+      "id": "S15",
+      "kind": "PUBLIC_PRIMARY_INDEXED",
+      "title": "Element plans and pricing",
+      "locator": "https://element.io/pricing",
+      "scope": "Prior official-site search result: Community self-hosted free, Enterprise per seat/month quote. Different scope and product terms; not proof of comparable demand.",
+      "source_date": null,
+      "access": "INDEX_ONLY"
+    },
+    {
+      "id": "S16",
+      "kind": "GOVERNANCE",
+      "title": "User-reviewed Matrix discovery hypotheses",
+      "locator": "Accepted preceding Matrix ICP and pricing discussion, 2026-12-24",
+      "scope": "The user authorized persistence of three strategic hypotheses on GitHub. Not a sampled buyer interview, signed commercial agreement, or publication certificate.",
+      "source_date": "2026-12-24",
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    },
+    {
+      "id": "S17",
+      "kind": "ARCHETYPE",
+      "title": "Prior Drive avatar and source folder review",
+      "locator": "Private canonical training avatar and Matrix product folder reviewed read-only; identifiers omitted",
+      "scope": "Canonical role-model structure and product specifications consulted; no actual Matrix buyer observed.",
+      "source_date": null,
+      "access": "READ_ONLY_PRIOR_AND_REVIEWED"
+    }
+  ],
+  "policy_ids": [
+    "contract:customer-avatar:audiences:2026-09-03",
+    "contract:customer-avatar:it:2026-09-03-v3",
+    "policy:neofort:identifier-uri-v1",
+    "policy:evidence:canonical-epistemic-classification-v2",
+    "policy:evidence-agent-exploitability:deterministic-preflight-v2",
+    "policy:evidence-agent-exploitability:proof-carrying-v3",
+    "policy:llm-judge:deterministic-execution-v2",
+    "policy:evidence-judge-applicability:v2",
+    "policy:evidence-judge-verdict-normalization:v2",
+    "evidence-placement-policy:site-v5",
+    "policy:evidence-placement:claim-span-entailment-v2",
+    "policy:copy-claim:sources-per-section-v1"
+  ],
+  "capabilities": [
+    {
+      "value": "Self-hosted Element Web and Synapse; invite-only access by authorized address and admin-created account; no published MCP.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1",
+        "S7"
+      ],
+      "boundary": "Documented current access boundary; not an external customer subscription or proof of tenant isolation."
+    },
+    {
+      "value": "Rooms, spaces, threads, reactions, pins, search, mentions, attachments and notifications.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S2",
+        "S3"
+      ],
+      "boundary": "Documented functions; runtime and effectiveness not tested."
+    },
+    {
+      "value": "WhatsApp, Signal, Messenger, Slack and Google Chat conversations can appear via compatible bridges.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S1",
+        "S7"
+      ],
+      "boundary": "Origin-service permissions/configuration and bridge session availability constrain operation; no Discord/Telegram delivery promise."
+    },
+    {
+      "value": "Operational failure alerts and #crm-validations rooms; approve/reject pipeline-generated drafts with a code.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "boundary": "Documented internal workflows; customer-specific integration is unvalidated; no generic CRM automation entitlement."
+    },
+    {
+      "value": "Device verification, recovery key and room-dependent encryption; bridges may read content.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S6",
+        "S7"
+      ],
+      "boundary": "Do not infer universal end-to-end encryption, enterprise certification or confidentiality across bridged paths."
+    },
+    {
+      "value": "Three proposed base plans and a supplementary seat, with monthly/annual fixed-rate plan records.",
+      "status": "DOCUMENTED",
+      "source_refs": [
+        "S9"
+      ],
+      "boundary": "CRM records describe draft private pilot terms; not an active checkout, commitment, approved budget or evidence of willingness to pay."
+    },
+    {
+      "value": "Permission-aware broadcast and response attribution/inbox.",
+      "status": "HYPOTHESIS",
+      "source_refs": [
+        "S11"
+      ],
+      "boundary": "Private PRDs are planned extensions, not capabilities verified or included today."
+    },
+    {
+      "value": "Consent-based media retrieval and media retention/orchestration.",
+      "status": "HYPOTHESIS",
+      "source_refs": [
+        "S12"
+      ],
+      "boundary": "Private PRDs only; no storage or cost saving claimed."
+    },
+    {
+      "value": "Tenant isolation, provisioning, credit quota enforcement, separate storage/retention limits, p95 cost-to-serve and external support.",
+      "status": "TO_RESEARCH",
+      "source_refs": [
+        "S9"
+      ],
+      "boundary": "Commercial readiness gates pending; not promised functionality."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "technical-operations",
+      "role": "Claire Dumas — Technical Operations & Governance Leader / CTO / Head of AI Platform (fictional archetype)",
+      "priority": "PRIMARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Highest proposed differentiation through documented operations alerts and human draft approval; governance and workflow integration must be scoped.",
+      "capability": "Rooms, pipeline alerts, human approval codes and searchable conversations.",
+      "gap": "Customer-specific integrations, tenant isolation, permission boundaries, support, retention and p95 resources not validated.",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S4",
+        "S5",
+        "S8",
+        "S9",
+        "S10",
+        "S13",
+        "S16"
+      ],
+      "organization": {
+        "value": "Technology organizations with a distributed 5–20-person technical operations team; pilot sized at up to 10 named seats.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S4",
+          "S5",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "DevOps engineer / automation operator",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "advocate": {
+          "value": "DevOps lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "champion": {
+          "value": "Automation owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "economic_decider": {
+          "value": "CTO or company director",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "budget_holder": {
+          "value": "Technical operations budget owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "technical_veto": {
+          "value": "Security lead, privacy officer, IT administrator, procurement where applicable",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        }
+      },
+      "buying_trigger": {
+        "value": "Recurring failed pipelines, dispersed alerts or delayed approval decisions",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S4",
+          "S5",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Repeated alert triage, channel switching and human approval coordination time",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "scenario": null,
+        "wtp_test": {
+          "value": "Test 90–180 EUR HT/month; reference draft price 120 EUR. Record confirmed authority, explicit acceptance/rejection and paid pilot if ready; not a market-price estimate.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S9",
+            "S16"
+          ],
+          "boundary": "Research or pilot test; not yet executed."
+        }
+      },
+      "alternatives": {
+        "value": "Existing Slack/Matrix, Grafana alert routing, email and current automation console",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S14",
+          "S15",
+          "S16"
+        ],
+        "boundary": "Proposed alternatives; competitor pricing indexed for context, not equivalence or observed use."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "Five exact Matrix item best-match filters returned zero in past 720h; not evidence of no demand.",
+          "source_refs": [
+            "S10"
+          ]
+        },
+        {
+          "finding": "Customer-specific integrations, tenant isolation, permission boundaries, support, retention and p95 resources not validated.",
+          "source_refs": [
+            "S9"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "Non-sensitive synthetic alert and approval workflow for a bounded team; validate access and one deduplicated approval outcome.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S4",
+          "S5",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Proposed non-sensitive pilot; do not activate until authorized and readiness gates pass."
+      },
+      "roadmap_gap": {
+        "value": "Customer-specific integrations, tenant isolation, permission boundaries, support, retention and p95 resources not validated.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S9",
+          "S12"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed direct buyer-specific measurements for criteria; priority is qualitative discovery order, not quantified ranking."
+      },
+      "validation_test": {
+        "value": "10 technical teams: observe recurring workflow, identify authority, test representative alert and approval, ask whether they will pay the pilot price after readiness gates.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S4",
+          "S5",
+          "S8",
+          "S9",
+          "S16"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      }
+    },
+    {
+      "id": "communication-operations",
+      "role": "Camille Ferrand — Communication & Marketing Operations Manager / Marketing Director (fictional archetype)",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "Shared rooms and compatible bridges fit team coordination; future permission-aware broadcast and response attribution could increase value, but are roadmap only.",
+      "capability": "Compatible bridged conversations, rooms, threads, search, mentions, notifications and files.",
+      "gap": "Bridge-specific reliability, customer isolation and permissions untested; broadcast and response attribution are not shipped claims.",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S3",
+        "S7",
+        "S8",
+        "S9",
+        "S11",
+        "S10",
+        "S13",
+        "S16"
+      ],
+      "organization": {
+        "value": "Agency, association or SME with a 3–5-person communications team",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Community manager / communications specialist",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "advocate": {
+          "value": "Community manager",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "champion": {
+          "value": "Marketing Operations lead",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "economic_decider": {
+          "value": "Marketing director or agency owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "budget_holder": {
+          "value": "Communications or revenue operations budget owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "technical_veto": {
+          "value": "Client account administrator, privacy/security reviewer and platform moderator",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        }
+      },
+      "buying_trigger": {
+        "value": "Recurring client/community conversations across different services and team members",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Manual channel checks, copying, handoff delays and duplicate coordination",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "scenario": null,
+        "wtp_test": {
+          "value": "Test 35–75 EUR HT/month; reference draft price 45 EUR. Record confirmed authority, explicit acceptance/rejection and paid pilot if ready; not a market-price estimate.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S9",
+            "S16"
+          ],
+          "boundary": "Research or pilot test; not yet executed."
+        }
+      },
+      "alternatives": {
+        "value": "WhatsApp Business, Slack, existing agency inboxes and native messaging tools",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S14",
+          "S15",
+          "S16"
+        ],
+        "boundary": "Proposed alternatives; competitor pricing indexed for context, not equivalence or observed use."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "Five exact Matrix item best-match filters returned zero in past 720h; not evidence of no demand.",
+          "source_refs": [
+            "S10"
+          ]
+        },
+        {
+          "finding": "Bridge-specific reliability, customer isolation and permissions untested; broadcast and response attribution are not shipped claims.",
+          "source_refs": [
+            "S9",
+            "S11"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "One authorized compatible bridge and a shared test room; manual human review; no bulk broadcast or unauthorized outreach.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Proposed non-sensitive pilot; do not activate until authorized and readiness gates pass."
+      },
+      "roadmap_gap": {
+        "value": "Bridge-specific reliability, customer isolation and permissions untested; broadcast and response attribution are not shipped claims.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S9",
+          "S11",
+          "S12"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed direct buyer-specific measurements for criteria; priority is qualitative discovery order, not quantified ranking."
+      },
+      "validation_test": {
+        "value": "10 communications teams: count recurring handoffs and tools, establish permissions, run bounded bridge pilot, test actual purchase after readiness.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11",
+          "S16"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      }
+    },
+    {
+      "id": "independent-consultant",
+      "role": "Alex Morgan — Multi-Client Independent Consultant / Fractional CTO (fictional archetype)",
+      "priority": "SECONDARY_DISCOVERY",
+      "status": "HYPOTHESIS",
+      "rationale": "One-seat entry tier is compatible with a simple fragmented-channel problem; free native alternatives make WTP uncertain.",
+      "capability": "Searchable rooms and threads, notifications and compatible bridges.",
+      "gap": "Per-client permission boundaries, retention, support and setup friction untested; clients' consent and bridge terms apply.",
+      "source_refs": [
+        "S1",
+        "S3",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S13",
+        "S16"
+      ],
+      "organization": {
+        "value": "Independent consultant, freelance engineer or technology advisor serving multiple clients",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S7",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "buying_unit": {
+        "user": {
+          "value": "Independent consultant",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S7",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "advocate": {
+          "value": "Independent consultant",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S7",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "champion": {
+          "value": "Independent consultant",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S7",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "economic_decider": {
+          "value": "Independent consultant",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S7",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "budget_holder": {
+          "value": "Independent consultant operating budget",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S7",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "technical_veto": {
+          "value": "Client IT/security rules and external platform permissions",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S7",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "confirmed_authority": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        }
+      },
+      "buying_trigger": {
+        "value": "Recurring client conversations on multiple tools and lost time locating discussion history",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S7",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "economics": {
+        "cost_driver": {
+          "value": "Non-billable time spent checking channels, looking for messages and coordinating follow-up",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S3",
+            "S7",
+            "S8",
+            "S9"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "observed_baseline": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "observed_wtp": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "approved_budget": {
+          "value": null,
+          "status": "NOT_EVIDENCED",
+          "source_refs": [],
+          "boundary": "No direct buyer observation; retain unknown rather than infer."
+        },
+        "scenario": null,
+        "wtp_test": {
+          "value": "Test 9–19 EUR HT/month; reference draft price 15 EUR. Record confirmed authority, explicit acceptance/rejection and paid pilot if ready; not a market-price estimate.",
+          "status": "TO_RESEARCH",
+          "source_refs": [
+            "S9",
+            "S16"
+          ],
+          "boundary": "Research or pilot test; not yet executed."
+        }
+      },
+      "alternatives": {
+        "value": "Free native apps, notification aggregation, email and manual search",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S14",
+          "S15",
+          "S16"
+        ],
+        "boundary": "Proposed alternatives; competitor pricing indexed for context, not equivalence or observed use."
+      },
+      "evidence_context": "PRODUCT_CONTEXT",
+      "buyer_confidence": "NONE_DIRECT",
+      "functional_fit": "CONDITIONAL",
+      "contradictory_evidence": [
+        {
+          "finding": "Five exact Matrix item best-match filters returned zero in past 720h; not evidence of no demand.",
+          "source_refs": [
+            "S10"
+          ]
+        },
+        {
+          "finding": "Per-client permission boundaries, retention, support and setup friction untested; clients' consent and bridge terms apply.",
+          "source_refs": [
+            "S9"
+          ]
+        }
+      ],
+      "pilot_scope": {
+        "value": "One consultant and one explicitly authorized compatible test bridge; avoid real confidential client records.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S7",
+          "S8",
+          "S9"
+        ],
+        "boundary": "Proposed non-sensitive pilot; do not activate until authorized and readiness gates pass."
+      },
+      "roadmap_gap": {
+        "value": "Per-client permission boundaries, retention, support and setup friction untested; clients' consent and bridge terms apply.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S9",
+          "S12"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      },
+      "score": {
+        "criteria": {
+          "economic_cost": null,
+          "willingness_to_pay": null,
+          "functional_fit": null,
+          "recurrence": null,
+          "regulatory_or_mandate_pressure": null,
+          "purchase_authority": null,
+          "commercial_access": null,
+          "differentiation": null
+        },
+        "weighted_score": null,
+        "coverage_weight": 0,
+        "confidence": "NO_DIRECT_BUYER_EVIDENCE",
+        "reason": "No confirmed direct buyer-specific measurements for criteria; priority is qualitative discovery order, not quantified ranking."
+      },
+      "validation_test": {
+        "value": "10 independent consultants: observe non-billable workflow, confirm client permissions, compare setup overhead and measured switching time, test price acceptance.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S16"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      }
+    }
+  ],
+  "fields": {
+    "demographics_interests": {
+      "age": {
+        "value": "30–50 years",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter."
+      },
+      "gender": {
+        "value": "No gender restriction",
+        "status": "NOT_APPLICABLE",
+        "source_refs": [],
+        "boundary": "Gender is irrelevant to B2B qualification."
+      },
+      "marital_status": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "Not required for role-first qualification."
+      },
+      "children": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "Not required for role-first qualification."
+      },
+      "location": {
+        "value": "France, Belgium and French-speaking Europe",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter."
+      },
+      "occupation_job_title": {
+        "value": "Camille Ferrand — Communication & Marketing Operations Manager / Marketing Director. Camille Ferrand; adapted from Marketing Engineering role model, not scoped buyer validation.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S8",
+          "S13",
+          "S16"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "annual_income": {
+        "value": "EUR 40,000–90,000 gross annually",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter. This is an unverified salary illustration, not budget or WTP."
+      },
+      "controlled_budget": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No direct buyer observation; retain unknown rather than infer."
+      },
+      "education": {
+        "value": "Communications, marketing or management background or equivalent",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter."
+      },
+      "representative_quote": {
+        "value": "We have too many conversations spread across groups, teams and messaging apps; nobody has a complete view.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Fictional illustrative quote created for the avatar; not customer testimony."
+      },
+      "brands_influencers": {
+        "value": "HubSpot, Notion, Brevo, Slack",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter."
+      },
+      "information_sources": {
+        "value": "Professional documentation, peer communities, training",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter."
+      },
+      "events_conferences": {
+        "value": "Marketing operations and communications conferences",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Illustrative persona assumption approved for discovery only; not observed personal data and never a qualification filter."
+      }
+    },
+    "frustrations_fears": {
+      "keeps_awake": {
+        "value": "Missing an important inquiry or conversation",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "annoyances": {
+        "value": "Switching across several messaging tools",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "daily_challenges": {
+        "value": "Coordinate teams, handoffs and follow-up",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "blockers": {
+        "value": "Fragmented communities and limited time",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "failing_systems": {
+        "value": "Conversation tracking and campaign coordination",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "forced_interactions": {
+        "value": "Group and platform administration",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "feature_complaints": {
+        "value": "No shared place to organize discussions and approvals",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      }
+    },
+    "wants_aspirations": {
+      "self": {
+        "value": "Coordinate legitimate communications without multiplying tools",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "others": {
+        "value": "Give the team a common workspace",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "aspiration": {
+        "value": "Build a repeatable communications process",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "goals": {
+        "value": "Reduce omissions, duplication and coordination time",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "values": {
+        "value": "Relevance, coherence and professionalism",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "secret_desires": {
+        "value": "Demonstrate commercial contribution (hypothesis, not evidence)",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      }
+    },
+    "purchase_drivers": {
+      "must_have_features": {
+        "value": "Compatible bridges, rooms, threads, search and notifications",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "service_expectations": {
+        "value": "Support for scoped bridge setup and account onboarding",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "quality_expectations": {
+        "value": "Reliable authorized conversation relay and clear reconnection behavior",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "price_purchase_considerations": {
+        "value": "WORKSPACE: UMT-MATRIX-WORKSPACE; UMT-MATRIX-WORKSPACE-MONTHLY (45 EUR HT/month), UMT-MATRIX-WORKSPACE-ANNUAL (540 EUR HT/year prepaid); 5 named seats, 300 shared credits replenished monthly, no rollover. Draft private pilot pending readiness.",
+        "status": "DOCUMENTED",
+        "source_refs": [
+          "S9"
+        ],
+        "boundary": "CRM records describe draft private pilot terms; not an active checkout, commitment, approved budget or evidence of willingness to pay."
+      },
+      "deal_killers": {
+        "value": "Unstable bridge, unauthorized publication or difficult setup",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "common_objections": {
+        "value": "We already have WhatsApp Business and marketing tooling.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S16"
+        ],
+        "boundary": "Hypothetical objection, not a verbatim buyer statement."
+      },
+      "additional_stakeholders": {
+        "value": "Sales, clients, administrators and platform moderators",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "decision_maker": {
+        "value": "Marketing director or agency owner",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "advocate": {
+        "value": "Community manager",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "champion": {
+        "value": "Marketing Operations lead",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "final_budget_authority": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No direct buyer observation; retain unknown rather than infer."
+      }
+    },
+    "before_after": {
+      "HAVE": {
+        "before": {
+          "value": "Dispersed messaging channels",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "after": {
+          "value": "A shared workspace for compatible channels",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Desired transformation hypothesis; no observed product outcome or guaranteed benefit."
+        }
+      },
+      "FEEL": {
+        "before": {
+          "value": "Overwhelmed",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "after": {
+          "value": "Organized",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Desired transformation hypothesis; no observed product outcome or guaranteed benefit."
+        }
+      },
+      "AVERAGE_DAY": {
+        "before": {
+          "value": "Checks each channel manually",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "after": {
+          "value": "Consults an organized common space",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Desired transformation hypothesis; no observed product outcome or guaranteed benefit."
+        }
+      },
+      "STATUS": {
+        "before": {
+          "value": "Manual communications coordinator",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "after": {
+          "value": "Communications operations owner",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Desired transformation hypothesis; no observed product outcome or guaranteed benefit."
+        }
+      },
+      "EVIL_GOOD": {
+        "before": {
+          "value": "Fragmented communication",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+        },
+        "after": {
+          "value": "Continuity of authorized coordination",
+          "status": "HYPOTHESIS",
+          "source_refs": [
+            "S1",
+            "S2",
+            "S3",
+            "S7",
+            "S8",
+            "S9",
+            "S11"
+          ],
+          "boundary": "Desired transformation hypothesis; no observed product outcome or guaranteed benefit."
+        }
+      }
+    },
+    "commercial": {
+      "trigger": {
+        "value": "Recurring client/community conversations across different services and team members",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "job_to_be_done": {
+        "value": "Coordinate team conversations across authorized compatible messaging services.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "firmographics": {
+        "value": "3–5 communication staff; proposed WORKSPACE plan has 5 named seats.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "technographics": {
+        "value": "Existing messenger and team communication tools, compatible Matrix bridges; exact services must be verified.",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Discovery hypothesis; not observed buying behavior or measured outcome."
+      },
+      "economic_exposure": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No observed labor baseline or financial exposure. Cost driver specified separately."
+      },
+      "alternatives": {
+        "value": "WhatsApp Business, Slack, existing agency inboxes and native messaging tools",
+        "status": "HYPOTHESIS",
+        "source_refs": [
+          "S14",
+          "S15",
+          "S16"
+        ],
+        "boundary": "Context and proposed alternatives; no buyer observation."
+      },
+      "switching_cost": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "Measure migration, setup, permissions and learning costs."
+      },
+      "deadline": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No direct buyer observation; retain unknown rather than infer."
+      },
+      "procurement": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "Obtain actual procurement route and payment authority from buyer."
+      },
+      "acceptance_criteria": {
+        "value": "One authorized compatible bridge and a shared test room; manual human review; no bulk broadcast or unauthorized outreach.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      },
+      "success_metric": {
+        "value": "Baseline and pilot time spent switching, missed handoffs, duplicate work and bridge error count; no automated outreach.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S9",
+          "S11"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      },
+      "contractual_requirements": {
+        "value": "Verify supported bridges and rights, tenant quotas, seat provisioning, consent and moderation; broadcast and response intelligence remain proposed.",
+        "status": "TO_RESEARCH",
+        "source_refs": [
+          "S1",
+          "S6",
+          "S7",
+          "S9",
+          "S11",
+          "S12"
+        ],
+        "boundary": "Research or pilot test; not yet executed."
+      },
+      "guarantee": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No SLA, outcome guarantee or externally sold support commitment verified."
+      },
+      "willingness_to_pay": {
+        "value": null,
+        "status": "NOT_EVIDENCED",
+        "source_refs": [],
+        "boundary": "No observed paid acceptance. Test hypothesis 35–75 EUR monthly; planned reference price 45 EUR, not evidence of WTP."
+      }
+    }
+  },
+  "decision": {
+    "product_fit": "DOCUMENTED",
+    "market_validation": "BLOCKED",
+    "publication": "BLOCKED",
+    "reason": "Invite-only Matrix documentation and draft CRM catalogue establish conditional product fit, not customer readiness or paid demand. No direct interviews, approved budget, paid pilot, performance evidence or formal judge certificate; exact best matches zero in scoped query.",
+    "next_action": "10 communications teams: count recurring handoffs and tools, establish permissions, run bounded bridge pilot, test actual purchase after readiness. Obtain explicit readiness, privacy and contractual approval before commercial sale."
+  },
+  "base_version": {
+    "commit": "ab34e60e7012b59ecc4b690d2252924593daa098",
+    "artifact_path": "avatars/perseval/v2/perseval.json",
+    "compatibility": "Reuses EGIA v2 schema and template from Perseval, not a prior Matrix data version; no Matrix v1 existed at inspected base."
+  },
+  "score_contract": {
+    "weights": {
+      "economic_cost": 20,
+      "willingness_to_pay": 20,
+      "functional_fit": 15,
+      "recurrence": 15,
+      "regulatory_or_mandate_pressure": 10,
+      "purchase_authority": 10,
+      "commercial_access": 5,
+      "differentiation": 5
+    },
+    "metric_scale": "0–100 per criterion; score=sum(weight * criterion/100), only when every required criterion has observed or defensibly derived evidence. Null is not zero.",
+    "missing_policy": "No score or rank when criteria lack evidence. Evidence coverage weight disclosed separately.",
+    "criteria_evidence_rule": "Financial cost, WTP, actual buyer authority and access need direct observation; functional fit requires tested workflow, recurrence observed case logs, mandate explicitly scoped, differentiation comparison. Context sources are not buyer evidence.",
+    "confidence_scale": [
+      "NONE_DIRECT",
+      "DIRECT_SINGLE",
+      "DIRECT_CORROBORATED",
+      "PAID_VALIDATED"
+    ]
+  },
+  "product_paths": {
+    "public_now": "Public documentation; actual Matrix service is private/invitation-only. Scoped conversations, compatible bridges, alerts and human draft approval are documented; no public checkout or MCP.",
+    "institutional_target": "Permission-aware broadcast, response intelligence, media consent and lifecycle are proposed. Customer-specific integrations, provisioning and independent tenant controls require proof; no production readiness claimed.",
+    "hard_gates": [
+      "Explicit authorization and service/bridge compatibility",
+      "Tenant isolation, account provisioning, credit ceilings and access rights tested",
+      "Security, room encryption, bridge visibility and retention terms established",
+      "p95 CPU/RAM/storage/network economics and support verified",
+      "Human approval and no unauthorized publishing",
+      "Observed workflow and confirmed buyer authority, paid pilot and verified outcomes"
+    ]
+  },
+  "discovery_plan": {
+    "primary_buyer_roles": [
+      "technical-operations"
+    ],
+    "operational_user": "communication-operations",
+    "secondary": [
+      "communication-operations",
+      "independent-consultant"
+    ],
+    "defer": [],
+    "public_only": [],
+    "why": "Technical Operations prioritized qualitatively on documented alert and approval fit; Communication is second, Consultant third. User approved discovery structure, not market rank or publication. All three are independently testable."
+  }
+}
