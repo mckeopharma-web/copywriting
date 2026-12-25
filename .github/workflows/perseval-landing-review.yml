@@ -6,6 +6,7 @@ on:
       - 'contracts/perseval-landing-review.json'
       - 'contracts/perseval-first-party-doc-review.json'
       - 'contracts/perseval-placement-judge-request.json'
+      - 'reports/perseval-placement-preflight-2026-12-25.json'
       - 'benchmarks/perseval/**'
       - 'scripts/test_perseval_browser.py'
       - 'scripts/validate_perseval_landing_review.py'

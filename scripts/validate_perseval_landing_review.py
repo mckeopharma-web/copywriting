@@ -2,7 +2,7 @@
 """Fail-closed review-candidate checks; does NOT grant publication approval."""
 from pathlib import Path
 from html.parser import HTMLParser
-import argparse, hashlib, json, re, shutil, subprocess, sys, tempfile
+import argparse, hashlib, json, re, shutil, subprocess, sys, tempfile, unicodedata
 ROOT=Path(__file__).resolve().parents[1]
 PAGE=Path('pages/plateforme/perseval.html')
 CONTRACT=Path('contracts/perseval-landing-review.json')
@@ -11,14 +11,14 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.sections=[]; self.nav=[]; self.ctas=[]; self.ids={}; self.hrefs=[]; self.citations=[]
-        self.claims={}; self.active_claim=None; self.in_nav=False; self.section=None
+        self.claims={}; self.section_text={}; self.active_claim=None; self.in_nav=False; self.section=None
         self.html={}; self.robots=None; self.payload=False
     def handle_starttag(self,tag,attributes):
         a=dict(attributes)
         if tag=='html': self.html=a
         if tag=='meta' and a.get('name')=='robots': self.robots=a.get('content')
         if a.get('id'): self.ids[a['id']]=self.ids.get(a['id'],0)+1
-        if tag=='section': self.section=a.get('id'); self.sections.append(self.section)
+        if tag=='section': self.section=a.get('id'); self.sections.append(self.section); self.section_text[self.section]=[]
         if tag=='nav': self.in_nav=True
         if tag=='a':
             href=a.get('href'); self.hrefs.append(href)
@@ -32,6 +32,7 @@ class Page(HTMLParser):
         if tag=='script' and a.get('id')=='neofort-claim-loop-contract': self.payload=True
     def handle_data(self,data):
         if self.active_claim: self.claims[self.active_claim]['text']+=data
+        if self.section is not None: self.section_text[self.section].append(data)
     def handle_endtag(self,tag):
         if tag=='nav': self.in_nav=False
         if tag=='section': self.section=None
@@ -83,7 +84,31 @@ def main():
     assert judge['candidate_sha256']==hashlib.sha256((ROOT/PAGE).read_bytes()).hexdigest()
     assert judge['status']=='PENDING_FORMAL_JUDGE_EXECUTION' and not judge['publication_eligible']
     assert judge['replica_count']==3 and judge['minimum_score']==85 and not judge['replica_receipts']
-    assert judge['model_revision'] is None and judge['prompt_revision'] is None and judge['input_receipt_sha256'] is None
+    assert judge['judge']=='judge:evidence-placement:presentation-v1.2'
+    assert judge['model_revision'] is None and judge['input_receipt_sha256'] is None
+    assert judge['prompt_revision']=='prompt:evidence-placement:presentation-v1.2@1.2'
+    report=json.loads((ROOT/judge['preflight_report']).read_text())
+    assert report['candidate_sha256']==judge['candidate_sha256']
+    assert report['judge']['id']==judge['judge'] and report['judge']['current']
+    assert report['prompt_sha256']==judge['prompt_sha256']==hashlib.sha256(report['prompt']['prompt_template'].encode()).hexdigest()
+    assert report['output_contract_sha256']==judge['output_contract_sha256']==hashlib.sha256(report['prompt']['output_contract'].encode()).hexdigest()
+    assert report['model_runs_executed']==0 and report['required_model_runs']==9 and not report['publication_eligible']
+    assert report['model_revision'] is None and report['status']=='BLOCKED_PENDING_PINNED_MODEL_AND_FORMAL_REPLICAS'
+    assert len(report['decisions'])==len(judge['claims'])==3
+    parsed=Page(); parsed.feed(source)
+    for claim,decision in zip(judge['claims'],report['decisions']):
+        assert claim['decision_id']==decision['decision_id'] and claim['selectors']==decision['selectors']
+        assert claim['evidence_id']==decision['eu_id'] and claim['source_snapshot_hash']==decision['source_snapshot_hash']
+        selector=claim['selectors'];seq=selector['normalized_sequence_text'];q=selector['text_quote'];offset=selector['text_position']
+        assert seq==unicodedata.normalize('NFC',' '.join(' '.join(parsed.section_text[claim['section_id']]).split()))
+        assert seq[offset['start']:offset['end']]==q['exact']==claim['claim']
+        assert seq.count(q['exact'])==1 and selector['page_sha256']==judge['candidate_sha256']
+        assert selector['claim_sha256']==hashlib.sha256(q['exact'].encode()).hexdigest()
+        assert selector['sequence_sha256']==hashlib.sha256(seq.encode()).hexdigest()
+        assert set(decision['gate_checks'])==set(report['judge']['hard_gates']) and len(decision['gate_checks'])==38
+        assert decision['score_total'] is None and not decision['replica_receipts']
+        assert decision['status']=='BLOCKED_PENDING_PINNED_MODEL_AND_FORMAL_REPLICAS'
+    print('PASS: canonical placement judge v1.2, 38-gate preflight, exact selectors and prompt hashes; 0/9 model calls, no formal scores.')
     assert {x['claim_id'] for x in judge['claims']}=={x['claim_id'] for x in contract['external_claim_placements']}
     # Negative controls ensure the review gate cannot be silently promoted by changing metadata.
     for tampered in [source.replace('PENDING_FORMAL_LLM_JUDGE','PUBLISHED',1),source.replace('id="triggers"','id="changed"',1),source.replace('data-placement-status="PENDING_PAGE_SPECIFIC_PLACEMENT_JUDGE"','data-placement-status="PASS"',1)]:

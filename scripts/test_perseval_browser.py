@@ -16,13 +16,20 @@ def main():
             assert not pane.is_visible()
             toggle.click()
             assert toggle.get_attribute('aria-expanded')=='true'
-            for trigger in page.locator('.evidence-trigger').all():
+            for i,trigger in enumerate(page.locator('.evidence-trigger').all(),start=1):
                 trigger.click();assert pane.is_visible();assert trigger.get_attribute('aria-expanded')=='true'
                 assert 'Source admitted' in pane.inner_text()
                 assert 'page placement pending' in pane.inner_text()
                 page.keyboard.press('Escape')
                 assert not pane.is_visible()
                 assert trigger.evaluate('(e) => document.activeElement === e')
+                trigger.click()
+                internal=pane.get_by_role('link',name='Open internal evidence ledger entry')
+                assert internal.get_attribute('href')==f'#source-{i}'
+                internal.click()
+                assert not pane.is_visible()
+                entry=page.locator(f'#source-{i}')
+                assert entry.is_visible() and entry.evaluate('(e) => document.activeElement === e')
             toggle.click()
             assert toggle.get_attribute('aria-expanded')=='false'
             assert not errors,errors
