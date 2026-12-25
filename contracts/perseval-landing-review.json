@@ -277,9 +277,9 @@
       "E09"
     ],
     "reason": "No admitted directly relevant EU/EUG was found for these claim-verification benchmarks in NeoFort; original review draft remains unchanged in Library. Do not expose candidate quantitative claims.",
-    "product_effect": "No independent matched Perseval accuracy, precision/recall, ROI or decision-quality evaluation admitted.",
-    "product_documentation": "First-party claims preserved from v3; current docs and MCP URLs could not be opened by web retrieval; reverify prior to release.",
-    "placement": "Formal 3 identical pinned replicas, minimum score >=85, hard gates AND; not executed.",
+    "product_effect": "No independent matched Perseval evaluation admitted. Pre-registered seed corpus and evaluator under benchmarks/perseval; no live results obtained.",
+    "product_documentation": "Official first-party documentation reviewed via mysite connector on 2026-12-25; exact content hashes and bounded claim receipts in contracts/perseval-first-party-doc-review.json. Live instance access separately refused HTTP 403; deployed behavior unverified.",
+    "placement": "Formal 3 identical pinned replicas, minimum score >=85, hard gates AND; not executed. No dedicated connected Airflow placement judge DAG identified.",
     "graphics": "No directly relevant admitted graph; no EUG promoted."
   }
 }

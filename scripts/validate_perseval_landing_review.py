@@ -2,7 +2,7 @@
 """Fail-closed review-candidate checks; does NOT grant publication approval."""
 from pathlib import Path
 from html.parser import HTMLParser
-import argparse, json, re, shutil, subprocess, sys, tempfile
+import argparse, hashlib, json, re, shutil, subprocess, sys, tempfile
 ROOT=Path(__file__).resolve().parents[1]
 PAGE=Path('pages/plateforme/perseval.html')
 CONTRACT=Path('contracts/perseval-landing-review.json')
@@ -73,6 +73,18 @@ def main():
     args=parser.parse_args()
     source=(ROOT/PAGE).read_text(); contract=json.loads((ROOT/CONTRACT).read_text())
     validate(source,contract)
+    receipt=json.loads((ROOT/'contracts/perseval-first-party-doc-review.json').read_text())
+    assert len(receipt['documents'])==11 and len(receipt['claims'])==12
+    urls={x['url'] for x in receipt['documents']}
+    assert len(urls)==11 and all(re.fullmatch('[0-9a-f]{64}',x['sha256']) for x in receipt['documents'])
+    assert all(x['status']=='DOCUMENTED_NOT_RUNTIME_VERIFIED' and set(x['sources'])<=urls for x in receipt['claims'])
+    assert receipt['runtime_status']=='NOT_TESTED_HTTP_403_FROM_EXECUTION_ENVIRONMENT'
+    judge=json.loads((ROOT/'contracts/perseval-placement-judge-request.json').read_text())
+    assert judge['candidate_sha256']==hashlib.sha256((ROOT/PAGE).read_bytes()).hexdigest()
+    assert judge['status']=='PENDING_FORMAL_JUDGE_EXECUTION' and not judge['publication_eligible']
+    assert judge['replica_count']==3 and judge['minimum_score']==85 and not judge['replica_receipts']
+    assert judge['model_revision'] is None and judge['prompt_revision'] is None and judge['input_receipt_sha256'] is None
+    assert {x['claim_id'] for x in judge['claims']}=={x['claim_id'] for x in contract['external_claim_placements']}
     # Negative controls ensure the review gate cannot be silently promoted by changing metadata.
     for tampered in [source.replace('PENDING_FORMAL_LLM_JUDGE','PUBLISHED',1),source.replace('id="triggers"','id="changed"',1),source.replace('data-placement-status="PENDING_PAGE_SPECIFIC_PLACEMENT_JUDGE"','data-placement-status="PASS"',1)]:
         try: validate(tampered,contract)
@@ -91,5 +103,5 @@ def main():
             assert report['topology_preserved'] and report['source_section_gate']['pass']
             print('PASS: existing claim-loop materializer; Sou/Sec =', report['min_ratio'])
     print('PASS: 17 sections; navigation & CTA lock; 3 admitted source receipts; unique citation targets; negative controls.')
-    print('BLOCKED: formal page-specific placement/presentation judgement; current product documentation verification; no release.')
+    print('BLOCKED: formal page-specific placement/presentation judgement; live product verification; independent benchmark; no release.')
 if __name__=='__main__': main()

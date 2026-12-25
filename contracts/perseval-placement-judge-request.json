@@ -1,0 +1,44 @@
+{
+  "status": "PENDING_FORMAL_JUDGE_EXECUTION",
+  "publication_eligible": false,
+  "candidate": "pages/plateforme/perseval.html",
+  "candidate_sha256": "88c63e79568e540e88d1a556d2bd6c91d804cfadd664df16efbfb1cf2de5babd",
+  "judge": "judge:copy-claim:external-capability-grounding-v1.2",
+  "replica_count": 3,
+  "minimum_score": 85,
+  "aggregation": "all hard gates AND; minimum score across 3 identical pinned-input replicas",
+  "model_revision": null,
+  "prompt_revision": null,
+  "input_receipt_sha256": null,
+  "replica_receipts": [],
+  "claims": [
+    {
+      "evidence_id": "EU-SG-004",
+      "claim_id": "claim-scope-traceability",
+      "section_id": "scope",
+      "target_xpath": "//section[@id=\"scope\"]//p[@id=\"claim-scope-traceability\"]",
+      "claim": "If you plan to connect an agent, UK NCSC guidance calls for protected records of agent activity and sandbox logs to support oversight and investigation.",
+      "boundary": "Institutional design requirement only; no such logging or vault is asserted for Perseval.",
+      "source_snapshot_hash": "219c2dfbcdcd620904ccf4c414c985c8954a45355a035212b17db82913b12263"
+    },
+    {
+      "evidence_id": "EU-AGENTIC-AGENTDOJO-629-2024",
+      "claim_id": "claim-mcp-adversarial-evaluation",
+      "section_id": "modules",
+      "target_xpath": "//section[@id=\"modules\"]//p[@id=\"claim-mcp-adversarial-evaluation\"]",
+      "claim": "One independent 2024 benchmark includes 629 security test cases for agents working with untrusted data.",
+      "boundary": "Benchmark scope only; not a measured risk, accuracy rate or security claim for Perseval.",
+      "source_snapshot_hash": "2acb4ba431b243a0ebb788d70967f50c0be276dc943dde4d0aabd8b6e6a59d1a"
+    },
+    {
+      "evidence_id": "EU-AGENTIC-NIST-AIRMF-4-FUNCTIONS",
+      "claim_id": "claim-risk-management-framework",
+      "section_id": "commitments",
+      "target_xpath": "//section[@id=\"commitments\"]//p[@id=\"claim-risk-management-framework\"]",
+      "claim": "NIST AI RMF 1.0 frames AI risk management around four functions: Govern, Map, Measure and Manage.",
+      "boundary": "Voluntary cross-sector framework; no claim that Perseval implements it, is certified or meets its requirements.",
+      "source_snapshot_hash": "9d56d22539bb1aec4d3312b2e8f9a188a1bd1cae8af0b12c32768f248b00da56"
+    }
+  ],
+  "execution_note": "Resolve the authoritative existing judge policy and pin exact model, prompt and page/source input before execution. This request is not a judge result."
+}
