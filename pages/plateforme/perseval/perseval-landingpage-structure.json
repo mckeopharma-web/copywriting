@@ -1,0 +1,211 @@
+{
+  "status": "REVIEW_ONLY",
+  "canonical_devicev_final_pass": false,
+  "publication": "BLOCKED",
+  "scope": "User-directed landing-page topology correction. Existing technical documentation and previous evidence register left unchanged.",
+  "reference": {
+    "path": "pages/programme/ai-production-assurance.html",
+    "blob_sha": "02627482f7a1c559f320024942dc7ae70fbff50a",
+    "skill_path": ".skills/landingpage.md",
+    "skill_blob_sha": "be2171d229c1232a8a823769ed2d2ce51dcf69ec",
+    "template_sections": [
+      "triggers",
+      "consequences",
+      "for-whom",
+      "qualification",
+      "proposition",
+      "offers",
+      "deliverables",
+      "before-after",
+      "results",
+      "proof",
+      "scope",
+      "process",
+      "modules",
+      "intersection",
+      "commitments",
+      "questions",
+      "engagement"
+    ],
+    "hero_count": 1,
+    "nav_labels": [
+      "Triggers",
+      "Consequences",
+      "For whom",
+      "Qualification",
+      "Proposition",
+      "Offers",
+      "Deliverables",
+      "Before / after",
+      "Results",
+      "Proof",
+      "Scope",
+      "Process",
+      "Modules",
+      "Intersection",
+      "Commitments",
+      "Questions",
+      "Engagement"
+    ]
+  },
+  "structure": {
+    "previous_landing_sections": 7,
+    "technical_documentation_sections": 7,
+    "new_landing_sections": 17,
+    "new_section_order": [
+      "triggers",
+      "consequences",
+      "for-whom",
+      "qualification",
+      "proposition",
+      "offers",
+      "deliverables",
+      "before-after",
+      "results",
+      "proof",
+      "scope",
+      "process",
+      "modules",
+      "intersection",
+      "commitments",
+      "questions",
+      "engagement"
+    ],
+    "section_delta_vs_reference": 0,
+    "navigation_matches_reference": true,
+    "graph_sidecar_slots": [
+      "consequences",
+      "deliverables",
+      "modules",
+      "commitments"
+    ],
+    "template_adoption": "Explicitly requested by user; not a claim that the original documentation DOM had 17 sections."
+  },
+  "previous_html_sha256": "c2f08349c24a18edf0b4b74c2bbe5600512f807ec169a44edd50fb9e8271fee7",
+  "new_html_sha256": "cc5ffd9bcafbfab6806552215c5dfa21461c8d008e94c68b5fc6902993093c2b",
+  "research": {
+    "candidate_eu": 9,
+    "candidate_eug": 4,
+    "admitted_eu": 0,
+    "admitted_eug": 0,
+    "visible_by_default": false,
+    "source_numbers_by_first_occurrence": {
+      "https://aclanthology.org/2026.finnlp-1.32.pdf": 1,
+      "https://aclanthology.org/2024.fever-1.1.pdf": 2,
+      "https://aclanthology.org/2026.emnlp-main.1915.pdf": 3
+    },
+    "candidate_placements": [
+      {
+        "candidate_id": "E02",
+        "source_number": 1,
+        "section_id": "consequences",
+        "claim_selector": "#candidate-e02",
+        "trigger_selector": "button[data-eu=\"E02\"]",
+        "graph_id": "G03",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2026.finnlp-1.32.pdf"
+      },
+      {
+        "candidate_id": "E03",
+        "source_number": 1,
+        "section_id": "consequences",
+        "claim_selector": "#candidate-e03",
+        "trigger_selector": "button[data-eu=\"E03\"]",
+        "graph_id": "G03",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2026.finnlp-1.32.pdf"
+      },
+      {
+        "candidate_id": "E04",
+        "source_number": 1,
+        "section_id": "consequences",
+        "claim_selector": "#candidate-e04",
+        "trigger_selector": "button[data-eu=\"E04\"]",
+        "graph_id": "G03",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2026.finnlp-1.32.pdf"
+      },
+      {
+        "candidate_id": "E05",
+        "source_number": 1,
+        "section_id": "consequences",
+        "claim_selector": "#candidate-e05",
+        "trigger_selector": "button[data-eu=\"E05\"]",
+        "graph_id": "G03",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2026.finnlp-1.32.pdf"
+      },
+      {
+        "candidate_id": "E01",
+        "source_number": 2,
+        "section_id": "deliverables",
+        "claim_selector": "#candidate-e01",
+        "trigger_selector": "button[data-eu=\"E01\"]",
+        "graph_id": "G01",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2024.fever-1.1.pdf"
+      },
+      {
+        "candidate_id": "E06",
+        "source_number": 2,
+        "section_id": "modules",
+        "claim_selector": "#candidate-e06",
+        "trigger_selector": "button[data-eu=\"E06\"]",
+        "graph_id": "G02",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2024.fever-1.1.pdf"
+      },
+      {
+        "candidate_id": "E07",
+        "source_number": 2,
+        "section_id": "modules",
+        "claim_selector": "#candidate-e07",
+        "trigger_selector": "button[data-eu=\"E07\"]",
+        "graph_id": "G02",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2024.fever-1.1.pdf"
+      },
+      {
+        "candidate_id": "E08",
+        "source_number": 3,
+        "section_id": "commitments",
+        "claim_selector": "#candidate-e08",
+        "trigger_selector": "button[data-eu=\"E08\"]",
+        "graph_id": "G04",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2026.emnlp-main.1915.pdf"
+      },
+      {
+        "candidate_id": "E09",
+        "source_number": 3,
+        "section_id": "commitments",
+        "claim_selector": "#candidate-e09",
+        "trigger_selector": "button[data-eu=\"E09\"]",
+        "graph_id": "G04",
+        "status": "REVIEW_ONLY_NOT_ADMITTED",
+        "source_url": "https://aclanthology.org/2026.emnlp-main.1915.pdf"
+      }
+    ],
+    "charts_preserved_byte_for_byte": true,
+    "canonical_judges_executed": 0,
+    "limitations": "Original source-document materialization/hash and independent judge replicas remain unverified. External results are quarantined. No performance claim, fabricated testimonial, urgency, or institutional feature promise."
+  },
+  "commercial_hypotheses_not_offered": {
+    "team_discovery": "5–10 research teams, 10 public authorised dossiers proposed in prior review; not a validated offer",
+    "pricing_hypothesis_eur_ex_vat_per_team_month": [
+      199,
+      799
+    ]
+  },
+  "verification": {
+    "unique_ids": true,
+    "all_internal_links_resolve": true,
+    "single_claim_and_trigger_per_eu": true,
+    "exact_17_reference_section_ids": true,
+    "single_primary_cta_destination": "https://app.mickael-umt.com/perseval/",
+    "no_html_source_fidelity_claim": true,
+    "javascript_syntax": "PASS_NODE_CHECK",
+    "mock_dom_interaction": "PASS: 9 candidate records, opening/closing review, Escape and focus return; no real browser tested",
+    "browser_render": "NOT_RUN: installed Chromium launcher references missing browser binary; visual/responsive browser QA is not certified"
+  }
+}
