@@ -1,0 +1,22 @@
+name: Perseval landing review gate
+on:
+  pull_request:
+    paths:
+      - 'pages/plateforme/perseval.html'
+      - 'contracts/perseval-landing-review.json'
+      - 'scripts/validate_perseval_landing_review.py'
+      - 'tools/claim_loop_topology_preserving_v12.py'
+      - '.github/workflows/perseval-landing-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate review candidate and existing claim-loop materializer
+        run: python scripts/validate_perseval_landing_review.py --check-materializer
