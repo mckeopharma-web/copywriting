@@ -1,0 +1,587 @@
+[
+  {
+    "title": "AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web",
+    "url": "https://arxiv.org/abs/2305.13117",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "FEVER: a large-scale dataset for Fact Extraction and VERification",
+    "url": "https://arxiv.org/abs/1803.05355",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "url": "https://arxiv.org/abs/2305.14251",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Fact or Fiction: Verifying Scientific Claims",
+    "url": "https://arxiv.org/abs/2004.14974",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "The Automated Verification of Textual Claims (AVeriTeC) Shared Task",
+    "url": "https://arxiv.org/abs/2410.23850",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "MMM-Fact: A Multimodal, Multi-Domain Fact-Checking Dataset with Multi-Level Retrieval Difficulty",
+    "url": "https://arxiv.org/abs/2510.25120",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "InFact: A Strong Baseline for Automated Fact-Checking",
+    "url": "https://aclanthology.org/2024.fever-1.12/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "DialFact: A Benchmark for Fact-Checking in Dialogue",
+    "url": "https://aclanthology.org/2022.acl-long.263/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "FEVEROUS: Fact Extraction and VERification Over Unstructured and Structured information",
+    "url": "https://arxiv.org/abs/2106.05707",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "RW-Post: Auditable Evidence-Grounded Multimodal Fact-Checking in the Wild",
+    "url": "https://arxiv.org/abs/2605.10357",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "ClaimDB: A Fact Verification Benchmark over Large Structured Data",
+    "url": "https://aclanthology.org/2026.acl-long.1589/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "MIC: Explaining Image-Claim Inconsistencies in AI-Generated Multimodal Misinformation",
+    "url": "https://arxiv.org/abs/2609.33441",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "GM-DF: Generalized Multi-Scenario Deepfake Detection",
+    "url": "https://arxiv.org/abs/2406.20078",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "VeriTaS: The First Dynamic Benchmark for Multimodal Automated Fact-Checking",
+    "url": "https://arxiv.org/abs/2601.08611",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Relevant Is Not Enough: Expert-Audited Decision-Grade Web Evidence for Financial Fact Verification",
+    "url": "https://aclanthology.org/2026.finnlp-1.32/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "MultiFC: A Real-World Multi-Domain Dataset for Evidence-Based Fact Checking of Claims - ACL Anthology",
+    "url": "https://aclanthology.org/D19-1475/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "EviReport: From Reasoned Outlines to Evidence Tracked Long-Form Reports",
+    "url": "https://aclanthology.org/2026.findings-acl.1397/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Evaluating Evidence Attribution in Generated Fact Checking Explanations",
+    "url": "https://aclanthology.org/2025.naacl-long.282/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "The Fact Extraction and VERification (FEVER) Shared Task",
+    "url": "https://aclanthology.org/W18-5501/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Deepfake Detection that Generalizes Across Benchmarks",
+    "url": "https://arxiv.org/abs/2508.06248",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "SciFact-Open: Towards open-domain scientific claim verification",
+    "url": "https://arxiv.org/abs/2210.13777",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Attribution, Citation, and Quotation: A Survey of Evidence-based Text Generation with Large Language Models",
+    "url": "https://aclanthology.org/2026.acl-long.1430/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Cited but Not Verified: Parsing and Evaluating Source Attribution in LLM Deep Research Agents",
+    "url": "https://arxiv.org/abs/2605.06635",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models",
+    "url": "https://arxiv.org/abs/2406.11288",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Evidence Selection as a Token-Level Prediction Task",
+    "url": "https://aclanthology.org/2021.fever-1.2/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "SemEval-2025 Task 7: Multilingual and Crosslingual Fact-Checked Claim Retrieval",
+    "url": "https://arxiv.org/abs/2505.10740",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Verdict Inference with Claim and Retrieved Elements Using RoBERTa",
+    "url": "https://aclanthology.org/2021.fever-1.7/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Is a Picture Worth a Thousand Words? Adaptive Multimodal Fact-Checking with Visual Evidence Necessity",
+    "url": "https://arxiv.org/abs/2604.04692",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Face the Facts! Evaluating RAG-based Pipelines for Professional Fact-Checking",
+    "url": "https://aclanthology.org/2025.inlg-main.50/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "How Robust Are Automated Fact-Checking Systems? A Cross-Benchmark Evaluation",
+    "url": "https://arxiv.org/abs/2608.25934",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "OpenFActScore: Open-Source Atomic Evaluation of Factuality in Text Generation",
+    "url": "https://arxiv.org/abs/2507.05965",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "WorldFact-Bench: Beyond Image-Internal Plausibility to Image-World Consistency",
+    "url": "https://arxiv.org/abs/2610.11184",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Fact or Fake? Assessing the Role of Deepfake Detectors in Multimodal Misinformation Detection",
+    "url": "https://arxiv.org/abs/2602.01854",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "DF40: Toward Next-Generation Deepfake Detection",
+    "url": "https://arxiv.org/abs/2406.13495",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Selective Multimodal Retrieval for Automated Verification of Image–Text Claims",
+    "url": "https://aclanthology.org/2026.fever-1.10/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Evidence Triangulation for Multimodal Fact-Checking in the Wild",
+    "url": "https://arxiv.org/abs/2606.31367",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) - ACL Anthology",
+    "url": "https://aclanthology.org/volumes/2022.acl-long/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Large Language Models Help Humans Verify Truthfulness – Except When They Are Convincingly Wrong",
+    "url": "https://aclanthology.org/2024.naacl-long.81/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "ClaimCheck: Automatic Fact-Checking of Textual Claims using Web Evidence",
+    "url": "https://aclanthology.org/2025.knowledgenlp-1.26/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality",
+    "url": "https://aclanthology.org/2026.acl-long.1586/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Evaluating Verifiability in Generative Search Engines",
+    "url": "https://aclanthology.org/2023.findings-emnlp.467/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "CommunityFact: A Dynamic, Multilingual, Multi-domain Benchmark for Misinformation Detection in the Wild",
+    "url": "https://arxiv.org/abs/2605.30241",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "WiCE: Real-World Entailment for Claims in Wikipedia",
+    "url": "https://aclanthology.org/2023.emnlp-main.470/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "RAMA: Retrieval-Augmented Multi-Agent Framework for Misinformation Detection in Multimodal Fact-Checking",
+    "url": "https://arxiv.org/abs/2507.09174",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "SCITAB: A Challenging Benchmark for Compositional Reasoning and Claim Verification on Scientific Tables",
+    "url": "https://aclanthology.org/2023.emnlp-main.483/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "From Articles to Premises: Building PrimeFacts, an Extraction Methodology and Resource for Fact-Checking Evidence",
+    "url": "https://aclanthology.org/2026.lrec-1.613/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "HerO at AVeriTeC: The Herd of Open Large Language Models for Verifying Real-World Claims",
+    "url": "https://aclanthology.org/2024.fever-1.15/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "RAG-Fusion Based Information Retrieval for Fact-Checking",
+    "url": "https://aclanthology.org/2024.fever-1.4/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "OldJoe at AVeriTeC: In-context learning for fact-checking",
+    "url": "https://aclanthology.org/2025.fever-1.18/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "RIGOURATE: Quantifying Scientific Exaggeration with Evidence-Aligned Claim Evaluation",
+    "url": "https://aclanthology.org/2026.findings-acl.1699/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Contrastive Learning to Improve Retrieval for Real-world Fact Checking",
+    "url": "https://arxiv.org/abs/2410.04657",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "M4FC: a Multimodal, Multilingual, Multicultural, Multitask Real-World Fact-Checking Dataset",
+    "url": "https://arxiv.org/abs/2510.23508",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "TSVer: A Benchmark for Fact Verification Against Time-Series Evidence",
+    "url": "https://aclanthology.org/2025.emnlp-main.1519/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Findings of the Association for Computational Linguistics: EMNLP 2024 - ACL Anthology",
+    "url": "https://aclanthology.org/volumes/2024.findings-emnlp/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "DFBench: Benchmarking Deepfake Image Detection Capability of Large Multimodal Models",
+    "url": "https://arxiv.org/abs/2506.03007",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "DEFAME: Dynamic Evidence-based FAct-checking with Multimodal Experts",
+    "url": "https://arxiv.org/abs/2412.10510",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Attribute or Abstain: Large Language Models as Long Document Assistants",
+    "url": "https://aclanthology.org/2024.emnlp-main.463/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Word2winners at SemEval-2025 Task 7: Multilingual and Crosslingual Fact-Checked Claim Retrieval",
+    "url": "https://aclanthology.org/2025.semeval-1.182/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Ev2R: Evaluating Evidence Retrieval in Automated Fact-Checking",
+    "url": "https://aclanthology.org/2026.tacl-1.25/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Frame-Guided Synthetic Claim Generation for Automatic Fact-Checking Using High-Volume Tabular Data",
+    "url": "https://aclanthology.org/2026.lrec-1.136/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Generating Media Background Checks for Automated Source Critical Reasoning",
+    "url": "https://aclanthology.org/2024.findings-emnlp.283/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Teaching Language Models to Check Grounded Claim Factuality with Human Test-Taking Strategies",
+    "url": "https://aclanthology.org/2026.acl-long.1468/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "End-to-End Multimodal Fact-Checking and Explanation Generation: A Challenging Dataset and Models",
+    "url": "https://arxiv.org/abs/2205.12487",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "QED: A fact verification system for the FEVER shared task",
+    "url": "https://aclanthology.org/W18-5526/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "FactBench: A Dynamic Benchmark for In-the-Wild Language Model Factuality Evaluation",
+    "url": "https://aclanthology.org/2025.acl-long.1587/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Enabling Large Language Models to Generate Text with Citations",
+    "url": "https://aclanthology.org/2023.emnlp-main.398/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Towards Effective Extraction and Evaluation of Factual Claims",
+    "url": "https://aclanthology.org/2025.acl-long.348/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Comparing Knowledge Sources for Open-Domain Scientific Claim Verification",
+    "url": "https://aclanthology.org/2024.eacl-long.128/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "UHH at AVeriTeC: RAG for Fact-Checking with Real-World Claims",
+    "url": "https://aclanthology.org/2024.fever-1.5/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "User-Centric Evidence Ranking for Attribution and Fact Verification",
+    "url": "https://aclanthology.org/2026.eacl-long.340/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Assisting the Human Fact-Checkers: Detecting All Previously Fact-Checked Claims in a Document",
+    "url": "https://aclanthology.org/2022.findings-emnlp.151/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "SAFE-MR: Evidence Sufficiency Learning for Selective Multimodal Rumor Detection",
+    "url": "https://arxiv.org/abs/2610.06708",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "\"Image, Tell me your story!\" Predicting the original meta-context of visual misinformation",
+    "url": "https://arxiv.org/abs/2408.09939",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "MultiCW: A Large-Scale Balanced Benchmark Dataset for Training Robust Check-Worthiness Detection Models",
+    "url": "https://arxiv.org/abs/2602.16298",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Complex Claim Verification with Evidence Retrieved in the Wild",
+    "url": "https://aclanthology.org/2024.naacl-long.196/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "AttributionBench: How Hard is Automatic Attribution Evaluation?",
+    "url": "https://aclanthology.org/2024.findings-acl.886/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "What Changes When Fact-Verification Scores Improve? Evidence and Answer Accounting Across Trained Verifiers and LLMs",
+    "url": "https://arxiv.org/abs/2609.27064",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "FZI-WIM at AVeriTeC Shared Task: Real-World Fact-Checking with Question Answering",
+    "url": "https://aclanthology.org/2024.fever-1.8/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Get Your Vitamin C! Robust Fact Verification with Contrastive Evidence",
+    "url": "https://aclanthology.org/2021.naacl-main.52/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Fact-Checking at Scale: Multimodal AI for Authenticity and Context Verification in Online Media",
+    "url": "https://arxiv.org/abs/2508.08592",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "VeriFastScore: Speeding up long-form factuality evaluation",
+    "url": "https://aclanthology.org/2025.findings-emnlp.491/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Multimodal Fact Checking with Unified Visual, Textual, and Contextual Representations",
+    "url": "https://arxiv.org/abs/2508.05097",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "DeepfakeBench: A Comprehensive Benchmark of Deepfake Detection",
+    "url": "https://arxiv.org/abs/2307.01426",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "SynClaimEval: A Framework for Evaluating the Utility of Synthetic Data in Long-Context Claim Verification",
+    "url": "https://aclanthology.org/2025.eval4nlp-1.8/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Evaluating the Robustness of Fact-Checking LLMs on Multilingual Evidence",
+    "url": "https://arxiv.org/abs/2611.18623",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "SciClaimEval: Cross-modal Claim Verification in Scientific Papers",
+    "url": "https://aclanthology.org/2026.lrec-1.864/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task",
+    "url": "https://aclanthology.org/2021.fever-1.1/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "AmbiFC: Fact-Checking Ambiguous Claims with Evidence",
+    "url": "https://aclanthology.org/2024.tacl-1.1/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "CaseFacts: A Benchmark for Legal Fact-Checking and Precedent Retrieval",
+    "url": "https://aclanthology.org/2026.acl-long.785/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Learning to Generate Answers with Citations via Factual Consistency Models",
+    "url": "https://aclanthology.org/2024.acl-long.641/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "UWBa at SemEval-2025 Task 7: Multilingual and Crosslingual Fact-Checked Claim Retrieval",
+    "url": "https://aclanthology.org/2025.semeval-1.31/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Enhancing Information Retrieval in Fact Extraction and Verification",
+    "url": "https://aclanthology.org/2023.fever-1.4/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Verifiable Generation with Subsentence-Level Fine-Grained Citations",
+    "url": "https://aclanthology.org/2024.findings-acl.920/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Link Rot and Digital Decay on Government, News and Other Webpages | Pew Research Center",
+    "url": "https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Pew Re",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/05/pl_2024.05.17_link-rot_report.pdf#page=2",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER) - ACL Anthology",
+    "url": "https://aclanthology.org/volumes/2024.fever-1/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Striking findings from 2024 | Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2024/12/06/striking-findings-from-2024/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Protocole de Berkeley",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/Berkeley-Protocol-French_0.pdf#page=82",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "# When Online Content Dis",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/05/pl_2024.05.17_link-rot_report.pdf#page=3",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Retrieval-Induced Mirage: When Similar Cases Become Fabricated Evidence in Medical VLMs",
+    "url": "https://aclanthology.org/2026.findings-aacl.108/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Methodology | Pew Research Center",
+    "url": "https://www.pewresearch.org/data-labs/2024/05/17/methodology-link-rot/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Retrieve Few, Verify Many: Segment-Level Evidence Reuse for Long-Form Factuality Assessment",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1584/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Findings of the Association for Computational Linguistics: EACL 2026 - ACL Anthology",
+    "url": "https://aclanthology.org/volumes/2026.findings-eacl/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Um, Actually: Timely and Calibrated Fact-Checking with DIVER",
+    "url": "https://aclanthology.org/2026.findings-emnlp.855/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "<table id=\"e1\">",
+    "url": "https://aclanthology.org/2024.fever-1.13.pdf#page=4",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Advancing Fact-Checking for Large Language Models via Argumentative Reasoning",
+    "url": "https://aclanthology.org/2026.emnlp-main.1207/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "The 2nd Automated Verification of Textual Claims (AVeriTeC) Shared Task: Open-weights, Reproducible and Efficient Systems",
+    "url": "https://aclanthology.org/2025.fever-1.15/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER) - ACL Anthology",
+    "url": "https://aclanthology.org/volumes/2025.fever-1/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "| United Nations",
+    "url": "https://www.ohchr.org/sites/default/files/Documents/Publications/OHCHRreport2020.pdf#page=71",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Adversarial Robustness of Retrieval-Based Fact-Checking: Detecting and Mitigating Evidence Contamination",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1701/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Iffat Maab - ACL Anthology",
+    "url": "https://aclanthology.org/people/iffat-maab/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Workshop on Fact Extraction and Verification (2026) - ACL Anthology",
+    "url": "https://aclanthology.org/events/fever-2026/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Large Language Models Require Curated Context for Reliable Political Fact-Checking—Even with Reasoning and Web Search",
+    "url": "https://aclanthology.org/2026.findings-acl.1467/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "REVEAL: Retrieval-Enhanced Verification for Multimodal Fact-Checking",
+    "url": "https://aclanthology.org/2026.fever-1.8/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts",
+    "url": "https://aclanthology.org/2026.acl-long.2085/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "More Evidence Is Not Always More Support: Controlled Diagnostics for Evidence Aggregation in Fact Verification",
+    "url": "https://aclanthology.org/2026.findings-emnlp.747/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  },
+  {
+    "title": "Retrieving Facts or Reinforcing Beliefs? Towards Understanding Confirmation Bias in RAG Systems for Scientific Claim Verification",
+    "url": "https://aclanthology.org/2026.emnlp-main.44/",
+    "status": "DISCOVERED_NOT_ADMITTED"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "source_structure": {
+    "status": "PASS_MARKDOWN_ONLY",
+    "source_sections": 7,
+    "draft_sections": 7,
+    "source_heading_order": [
+      "Perseval",
+      "What you can do",
+      "How an analysis works",
+      "Screens",
+      "What is in preparation",
+      "Early access",
+      "See also"
+    ],
+    "actual_html_fidelity": "NOT_TESTED_USER_REQUEST_NO_HTML"
+  },
+  "candidate_counts": {
+    "eu": 455,
+    "graph_contracts": 30,
+    "selected_eu_placement_proposals": 9,
+    "selected_graph_placement_proposals": 4,
+    "discovery_records": 117,
+    "admitted_eu": 0,
+    "admitted_eug": 0
+  },
+  "deterministic_local_checks": {
+    "unique_candidate_ids": true,
+    "all_graph_points_resolve": true,
+    "all_graphs_have_at_least_5_points": true,
+    "all_placements_resolve": true,
+    "all_candidate_data_finite": true,
+    "source_markdown_sha256": "66b16eb1cf7d44552d90d3c4eca0f3c31ba931501ac58ef92fb2a23aec43c0c5",
+    "no_html_artifact": true
+  },
+  "canonical_gates": {
+    "origin_document_materialization": "BLOCKED_NOT_FULL_BYTES",
+    "source_document_sha256": "BLOCKED_NOT_AVAILABLE",
+    "deterministic_preflight": "NOT_PASSED",
+    "factfulness": "NOT_RUN",
+    "specialist_judges": "NOT_RUN",
+    "judge_replica_config_required": {
+      "temperature": 0,
+      "top_p": 1,
+      "replicas": 3,
+      "aggregation": "AND, MIN, unanimous"
+    },
+    "judge_replicas_executed": 0,
+    "agent_exploitability": "NOT_CERTIFIED",
+    "placement": "NOT_ADMITTED",
+    "presentation": "NOT_RUN",
+    "xpath": "NOT_APPLICABLE_TO_MARKDOWN_NO_HTML; PUBLIC_HTML_XPATH_UNVERIFIED"
+  },
+  "canonical_policies_retrieved": 24,
+  "final_pass": false,
+  "github_commit": null,
+  "publication": "BLOCKED",
+  "prd_diff_xml": "DEFERRED_UNTIL_USER_APPROVAL",
+  "notes": [
+    "NeoFort returned current canonical policy records, but independent judge execution was unavailable.",
+    "No product impact or pricing performance was established.",
+    "Original HTML design not reconstructed or verified; user requested no HTML.",
+    "Individual evidence cells are candidates from three papers, not independently replicated studies.",
+    "No graph/proposed claim is admissible before full canonical gates.",
+    "Working evidence tables are transcriptions; visual outputs are review-only."
+  ]
+}
