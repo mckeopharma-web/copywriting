@@ -1,0 +1,173 @@
+{
+  "id": "architecture:saas-landing-page:v1",
+  "version": "1.0.0",
+  "page_family": "saas_product_landing",
+  "offer_type": "saas_application",
+  "reference_html_path": "templates/saas-landing-page/v1/mickael-umt.com.html",
+  "section_count": 10,
+  "ordered_sections": [
+    {
+      "id": "hero",
+      "role": "product_outcome_and_primary_cta",
+      "major_components": [
+        "section-heading",
+        "conversion",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "hero-references",
+      "graph_slot": null,
+      "cta_slots": [
+        "hero-primary",
+        "hero-secondary"
+      ]
+    },
+    {
+      "id": "buyer-fit",
+      "role": "buyer_context_and_qualification",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "buyer-fit-references",
+      "graph_slot": "G01",
+      "cta_slots": []
+    },
+    {
+      "id": "workflow",
+      "role": "mechanism_and_deliverables",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "workflow-references",
+      "graph_slot": "G02",
+      "cta_slots": []
+    },
+    {
+      "id": "capabilities",
+      "role": "product_capabilities_and_controls",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "capabilities-references",
+      "graph_slot": null,
+      "cta_slots": []
+    },
+    {
+      "id": "applications",
+      "role": "use_cases_and_job_to_be_done",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "applications-references",
+      "graph_slot": "G03",
+      "cta_slots": []
+    },
+    {
+      "id": "governance",
+      "role": "permission_security_and_dependency_boundaries",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "governance-references",
+      "graph_slot": null,
+      "cta_slots": []
+    },
+    {
+      "id": "evaluation",
+      "role": "pilot_acceptance_and_evaluation",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "evaluation-references",
+      "graph_slot": "G04",
+      "cta_slots": []
+    },
+    {
+      "id": "scope",
+      "role": "commercial_scope_and_limits",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "scope-references",
+      "graph_slot": null,
+      "cta_slots": []
+    },
+    {
+      "id": "questions",
+      "role": "purchase_objections_and_faq",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "questions-references",
+      "graph_slot": null,
+      "cta_slots": []
+    },
+    {
+      "id": "next-step",
+      "role": "next_step_and_cta",
+      "major_components": [
+        "section-heading",
+        "conversion",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "next-step-references",
+      "graph_slot": null,
+      "cta_slots": [
+        "next-step-primary",
+        "next-step-secondary"
+      ]
+    }
+  ],
+  "navigation": [
+    "#workflow",
+    "#capabilities",
+    "#governance",
+    "#questions"
+  ],
+  "header_cta": "header-docs",
+  "rules": [
+    "Exact section ids, roles, count, nesting and ordered major components; evidence children only within declared slots.",
+    "No unsupported scientific outcomes, pricing or access promises.",
+    "Publication is separate from structure validity and requires formal DEVICEV gates."
+  ],
+  "reference_html_sha256": "a466b4dbed3ba0047f9aaf947a4cc2bb5d6cfb4f3c889f929ec72425038be6aa",
+  "reference_structure_sha256": "e1008b5ecfd116fc7ace42c3e8f6f9e443fd8ff8c7855a8d4ba590fc27ceea23",
+  "structure_extractor_version": "1.0.0"
+}

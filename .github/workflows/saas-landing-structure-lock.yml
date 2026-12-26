@@ -1,0 +1,40 @@
+name: SaaS landing page structure lock
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'templates/saas-landing-page/**'
+      - 'contracts/saas-landing-page-v1.json'
+      - 'scripts/validate_saas_landing_structure.py'
+      - 'reviews/videos/nadia/**'
+      - '.github/workflows/saas-landing-structure-lock.yml'
+  pull_request:
+    paths:
+      - 'templates/saas-landing-page/**'
+      - 'contracts/saas-landing-page-v1.json'
+      - 'scripts/validate_saas_landing_structure.py'
+      - 'reviews/videos/nadia/**'
+      - '.github/workflows/saas-landing-structure-lock.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate the canonical reference
+        run: python3 scripts/validate_saas_landing_structure.py --candidate templates/saas-landing-page/v1/mickael-umt.com.html
+      - name: Validate the Videos review when present
+        run: |
+          if [ -f reviews/videos/nadia/mickael-umt.com.html ]; then
+            python3 scripts/validate_saas_landing_structure.py --report saas-structure-validation.json
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('saas-structure-validation.json') != '' }}
+        with:
+          name: saas-structure-validation
+          path: saas-structure-validation.json
