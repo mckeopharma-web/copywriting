@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<devicev_preflight version="1.0.0" date="2026-12-26" result="VERIFIED_EXISTING_REVIEW_PUBLICATION_BLOCKED" publication_allowed="false">
+  <scope product="Videos" buyer="Nadia Benali — AI Transformation &amp; Learning Intelligence Director" buyer_status="REVIEW_ONLY_HYPOTHESIS" language="en" target_url="https://mickael-umt.com/ressources/produits/applications/videos/" target_route_status="PROPOSED_NOT_LIVE" />
+  <reference architecture_id="architecture:saas-landing-page:v1" current="true" revision="8209fc3c464a9675bb4c3f0f332a944904087a4c" reference_path="templates/saas-landing-page/v1/mickael-umt.com.html" reference_sha256="a466b4dbed3ba0047f9aaf947a4cc2bb5d6cfb4f3c889f929ec72425038be6aa" />
+  <deterministic_structure status="PASS" checks="8/8" section_count="10" candidate_sha256="27ce177936853146a5c3d51b601e9ce48b618c839a213030f58c6931c585a8ce" validator="scripts/validate_saas_landing_structure.py" contract="contracts/saas-landing-page-v1.json" />
+  <documentation_references count="13" sections="10" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU" />
+  <evidence_discovery eu_retrieved="188" eug_retrieved="52" eu_screened="80" eug_screened="30" fresh_arxiv_candidates="0" disposition="CANDIDATES_ONLY" unique_web_urls="38" fresh_candidate_urls="4" fresh_publication_titles="2" />
+  <formal_judging status="NOT_EXECUTED" replicas_required="3" replicas_completed="0" temperature="0" top_p="1">Formal access not established; Airflow discovery returned MCP internal error. No fabricated judge verdicts. Current canonical policies remain binding.</formal_judging>
+  <commercial_binding status="BLOCKED" offer="offer:videos:business" buyer="buyer-role:videos:nadia" canonical_offer_current="false" buyer_current="false" price="NOT_VERIFIED_PUBLISHED" />
+  <placement requested_eu_minimum="9" requested_eug_minimum="4" admitted_eu="0" admitted_eug="0" graph_slots_reserved="4" status="BLOCKED_PENDING_FORMAL_JUDGES_AND_BINDINGS" />
+  <xpath status="NOT_RUN_FOR_ADMITTED_EVIDENCE" reason="No admitted EU or EUG claims to place; structural selectors validated" />
+  <github_actions status="REMOTE_STRUCTURE_WORKFLOW_SUCCESS" workflow=".github/workflows/saas-landing-structure-lock.yml" run_id="51936729519" />
+  <prd_diff status="DEFERRED_UNTIL_USER_SATISFIED" />
+  <final_decision final_pass="false" review_only="true" publication="BLOCKED" agent_exploitability="NOT_GRANTED_FOR_NEW_EVIDENCE" />
+  <existing_review commit="af81e011e3d4757a230d5eccad11858bebda1c12" blob_sha="a5c86b9d454f7ce19053364c52aa5d544836cae8" sha256="27ce177936853146a5c3d51b601e9ce48b618c839a213030f58c6931c585a8ce" hashes_verified_against_xml="true" action="PRESERVED" />
+  <repository_generic_loop status="FAILURE_UNRELATED_EXISTING_AGENTIC_AI_PARTS" run_id="51936729549" scope="NO_MUTATION_OUTSIDE_VIDEOS_REVIEW" />
+  <visual_review status="NOT_RENDERED" reason="Local Chromium executable not installed; static DOM checks passed." />
+</devicev_preflight>
