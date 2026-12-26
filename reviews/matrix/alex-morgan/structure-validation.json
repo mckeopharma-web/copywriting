@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "STRUCTURE_ONLY_NOT_DEVICEV_ADMISSION",
+  "checks": {
+    "reference_hash_locked": true,
+    "reference_structure_hash_locked": true,
+    "reference_equals_contract": true,
+    "candidate_equals_contract": true,
+    "reference_and_candidate_topology_equal": true,
+    "section_count": true,
+    "navigation": true,
+    "header_cta": true
+  },
+  "reference_sha256": "a466b4dbed3ba0047f9aaf947a4cc2bb5d6cfb4f3c889f929ec72425038be6aa",
+  "candidate_sha256": "b12a63fb6c6991b30f76099bb7f93f9b16a6ea256fbb678dd036838df0ed7bc0",
+  "section_count": 10,
+  "documentation_reference_count": 14
+}

@@ -7,6 +7,7 @@ on:
       - 'contracts/saas-landing-page-v1.json'
       - 'scripts/validate_saas_landing_structure.py'
       - 'reviews/videos/nadia/**'
+      - 'reviews/matrix/alex-morgan/**'
       - '.github/workflows/saas-landing-structure-lock.yml'
   pull_request:
     paths:
@@ -14,6 +15,7 @@ on:
       - 'contracts/saas-landing-page-v1.json'
       - 'scripts/validate_saas_landing_structure.py'
       - 'reviews/videos/nadia/**'
+      - 'reviews/matrix/alex-morgan/**'
       - '.github/workflows/saas-landing-structure-lock.yml'
   workflow_dispatch:
 permissions:
@@ -33,6 +35,16 @@ jobs:
           if [ -f reviews/videos/nadia/mickael-umt.com.html ]; then
             python3 scripts/validate_saas_landing_structure.py --report saas-structure-validation.json
           fi
+      - name: Validate the Matrix Seat review when present
+        run: |
+          if [ -f reviews/matrix/alex-morgan/matrix.mickael-umt.com.html ]; then
+            python3 scripts/validate_saas_landing_structure.py --candidate reviews/matrix/alex-morgan/matrix.mickael-umt.com.html --report matrix-seat-structure-validation.json
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('matrix-seat-structure-validation.json') != '' }}
+        with:
+          name: matrix-seat-structure-validation
+          path: matrix-seat-structure-validation.json
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('saas-structure-validation.json') != '' }}
         with:

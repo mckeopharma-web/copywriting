@@ -1,0 +1,442 @@
+{
+  "status": "NOT_ADMITTED",
+  "graph_leads_screened": 30,
+  "current_graph_objects_screened": 30,
+  "slots_reserved": 4,
+  "admitted": 0,
+  "rendered_on_page": 0,
+  "candidates": [
+    {
+      "id": "MS-QGEU-CAND-01",
+      "status": "QUARANTINED_REVIEW_ONLY",
+      "graph_slot": "G01",
+      "target_section": "buyer-fit",
+      "target_xpath": "//*[@data-graph-slot=\"G01\"]",
+      "buyer_question": "How does the broad self-employment share vary across EU member states?",
+      "metric_contract": {
+        "subject": "How does the broad self-employment share vary across EU member states?",
+        "variable": "self-employment share",
+        "unit": "%",
+        "population": "All self-employed persons as classified in the reported ILOSTAT table; not multi-client consultants",
+        "period": "2025; table dated 2026-12-10",
+        "geography": "EU27",
+        "comparator": "country",
+        "answer_type": "comparison"
+      },
+      "source_url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Data-Topic/Tables/BasicData_SelfEmployedPersons.html?view=main%5BPrint%5D",
+      "source_locator": "Europe table: individual country rows; date at bottom",
+      "boundary": "Broad labour-market context only; cannot estimate Matrix Seat addressable market, independent consultants, or demand. Underlying ILOSTAT extraction and observation classification not verified.",
+      "points": [
+        {
+          "label": "Austria",
+          "value": 15.5,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Austria | 2025 | 15.5",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Belgium",
+          "value": 15.1,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Belgium | 2025 | 15.1",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Bulgaria",
+          "value": 13.1,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Bulgaria | 2025 | 13.1",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Croatia",
+          "value": 13.1,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Croatia | 2025 | 13.1",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Cyprus",
+          "value": 9.8,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Cyprus | 2025 | 9.8",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Czechia",
+          "value": 15.7,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Czechia | 2025 | 15.7",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Denmark",
+          "value": 7.3,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Denmark | 2025 | 7.3",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Estonia",
+          "value": 12.0,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Estonia | 2025 | 12.0",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Finland",
+          "value": 12.6,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Finland | 2025 | 12.6",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "France",
+          "value": 13.5,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "France | 2025 | 13.5",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Germany",
+          "value": 8.4,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Germany | 2025 | 8.4",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Greece",
+          "value": 27.8,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Greece | 2025 | 27.8",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Hungary",
+          "value": 12.4,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Hungary | 2025 | 12.4",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Ireland",
+          "value": 13.7,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Ireland | 2025 | 13.7",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Italy",
+          "value": 21.5,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Italy | 2025 | 21.5",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Latvia",
+          "value": 14.5,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Latvia | 2025 | 14.5",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Lithuania",
+          "value": 11.2,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Lithuania | 2025 | 11.2",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Luxembourg",
+          "value": 10.3,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Luxembourg | 2025 | 10.3",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Malta",
+          "value": 13.8,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Malta | 2025 | 13.8",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Netherlands",
+          "value": 16.0,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Netherlands | 2025 | 16.0",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Poland",
+          "value": 23.6,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Poland | 2025 | 23.6",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Portugal",
+          "value": 15.2,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Portugal | 2025 | 15.2",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Romania",
+          "value": 13.1,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Romania | 2025 | 13.1",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Slovakia",
+          "value": 15.4,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Slovakia | 2025 | 15.4",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Slovenia",
+          "value": 13.8,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Slovenia | 2025 | 13.8",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Spain",
+          "value": 14.8,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Spain | 2025 | 14.8",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        },
+        {
+          "label": "Sweden",
+          "value": 10.1,
+          "unit": "%",
+          "period": "2025",
+          "source_locator": "Sweden | 2025 | 10.1",
+          "observed_status": null,
+          "status_reason": "Reported value; observed versus modelled ILO series not established"
+        }
+      ],
+      "point_count": 27,
+      "requested_mark_minimum": 5,
+      "publication_allowed": false,
+      "agent_exploitable": false,
+      "deterministic_preflight": "BLOCKED_PRECHECK",
+      "graph_presentation_judge": "NOT_EXECUTED",
+      "placement_judge": "NOT_EXECUTED",
+      "blockers": [
+        "Original ILOSTAT source series and metadata not materialized",
+        "Country denominator and source estimation status must be verified",
+        "Not direct ICP population",
+        "Formal judge unavailable"
+      ]
+    },
+    {
+      "id": "MS-QGEU-CAND-02",
+      "status": "QUARANTINED_REVIEW_ONLY",
+      "graph_slot": "G02",
+      "target_section": "workflow",
+      "target_xpath": "//*[@data-graph-slot=\"G02\"]",
+      "buyer_question": "What design priorities did a small conversational-AI recovery study assign to its criteria?",
+      "metric_contract": {
+        "subject": "What design priorities did a small conversational-AI recovery study assign to its criteria?",
+        "variable": "author-assigned Pugh matrix weight",
+        "unit": "author-assigned weight points",
+        "population": "Six design criteria defined by the researchers from formative work; interviews and observations with eight graduate researchers",
+        "period": "Preprint dated 2026-12-05; collection dates not established",
+        "geography": "Research context; geography of participants not established",
+        "comparator": "criteria",
+        "answer_type": "comparison"
+      },
+      "source_url": "https://arxiv.org/pdf/2612.08625",
+      "source_locator": "Table 1, p. 3 (PDF page index 2); §3.2 and §7.1",
+      "boundary": "Author-assigned design weights, not effect-size observations or representative preferences. Conversational AI, not human-client messaging. No transfer to Matrix Seat.",
+      "points": [
+        {
+          "label": "Find answers without exact keywords",
+          "value": 5,
+          "unit": "weight points",
+          "source_locator": "Table 1, C3",
+          "observed_status": "OBSERVED",
+          "boundary": "Observed as reported authored prioritization, not empirically measured performance"
+        },
+        {
+          "label": "Control search/reference scope",
+          "value": 4,
+          "unit": "weight points",
+          "source_locator": "Table 1, C2",
+          "observed_status": "OBSERVED",
+          "boundary": "Observed as reported authored prioritization, not empirically measured performance"
+        },
+        {
+          "label": "Rank relevant results",
+          "value": 4,
+          "unit": "weight points",
+          "source_locator": "Table 1, C4",
+          "observed_status": "OBSERVED",
+          "boundary": "Observed as reported authored prioritization, not empirically measured performance"
+        },
+        {
+          "label": "Assess relevance before opening",
+          "value": 4,
+          "unit": "weight points",
+          "source_locator": "Table 1, C5",
+          "observed_status": "OBSERVED",
+          "boundary": "Observed as reported authored prioritization, not empirically measured performance"
+        },
+        {
+          "label": "Navigate to original conversation",
+          "value": 3,
+          "unit": "weight points",
+          "source_locator": "Table 1, C6",
+          "observed_status": "OBSERVED",
+          "boundary": "Observed as reported authored prioritization, not empirically measured performance"
+        },
+        {
+          "label": "Understand session structure",
+          "value": 3,
+          "unit": "weight points",
+          "source_locator": "Table 1, C1",
+          "observed_status": "OBSERVED",
+          "boundary": "Observed as reported authored prioritization, not empirically measured performance"
+        }
+      ],
+      "point_count": 6,
+      "requested_mark_minimum": 5,
+      "publication_allowed": false,
+      "agent_exploitable": false,
+      "deterministic_preflight": "BLOCKED_PRECHECK",
+      "graph_presentation_judge": "NOT_EXECUTED",
+      "placement_judge": "NOT_EXECUTED",
+      "blockers": [
+        "Preprint peer review not verified",
+        "No product/workload population match",
+        "Source PDF not byte-materialized",
+        "No formal judge"
+      ]
+    },
+    {
+      "id": "MS-QGEU-CAND-03",
+      "status": "QUARANTINED_REVIEW_ONLY",
+      "graph_slot": "G03",
+      "target_section": "applications",
+      "target_xpath": "//*[@data-graph-slot=\"G03\"]",
+      "buyer_question": "What share of workers work from home by professional status and country?",
+      "metric_contract": {
+        "subject": "What share of workers work from home by professional status and country?",
+        "variable": "workers working from home by professional status",
+        "unit": "%",
+        "population": "Eurostat labour force survey series; select own-account cohort and explicit age/status categories",
+        "period": null,
+        "geography": "EU member states",
+        "comparator": "country/status",
+        "answer_type": "comparison"
+      },
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ehomp/default/table?lang=en",
+      "source_locator": "Dataset lfsa_ehomp; source table dimensions to be frozen",
+      "boundary": "This may contextualize remote-work fit only. It cannot prove fragmented messaging, client consent, demand or product effect.",
+      "points": [],
+      "point_count": 0,
+      "requested_mark_minimum": 5,
+      "publication_allowed": false,
+      "agent_exploitable": false,
+      "deterministic_preflight": "BLOCKED_PRECHECK",
+      "graph_presentation_judge": "NOT_EXECUTED",
+      "placement_judge": "NOT_EXECUTED",
+      "blockers": [
+        "Exact dataset slice and observations not retrieved",
+        "Period, denominator, status and source value metadata not frozen",
+        "Formal judge unavailable"
+      ]
+    },
+    {
+      "id": "MS-QGEU-CAND-04",
+      "status": "QUARANTINED_REVIEW_ONLY",
+      "graph_slot": "G04",
+      "target_section": "evaluation",
+      "target_xpath": "//*[@data-graph-slot=\"G04\"]",
+      "buyer_question": "Which measured workflow friction and autonomy constraints are observed in a relevant self-employed sample?",
+      "metric_contract": {
+        "subject": "Which measured workflow friction and autonomy constraints are observed in a relevant self-employed sample?",
+        "variable": "Organisational dependency / operational autonomy",
+        "unit": "UNRESOLVED",
+        "population": "Self-employed and solo self-employed workers examined in Eurofound working paper WPEF26049",
+        "period": "Report dated 2026-12-15; observation periods not retrieved",
+        "geography": "EU",
+        "comparator": "employment subtype",
+        "answer_type": "comparison"
+      },
+      "source_url": "https://www.eurofound.europa.eu/en/publications/all/self-employment-and-vulnerability",
+      "source_locator": "WPEF26049, overview; full empirical tables not retrieved",
+      "boundary": "Association not causality. No Matrix effect, no measured multi-client retrieval or billable-time metric.",
+      "points": [],
+      "point_count": 0,
+      "requested_mark_minimum": 5,
+      "publication_allowed": false,
+      "agent_exploitable": false,
+      "deterministic_preflight": "BLOCKED_PRECHECK",
+      "graph_presentation_judge": "NOT_EXECUTED",
+      "placement_judge": "NOT_EXECUTED",
+      "blockers": [
+        "Working paper not fully editorially evaluated",
+        "No quantitative tables or methods materialized",
+        "Population and measured outcome do not match product pilot",
+        "Formal judge unavailable"
+      ]
+    }
+  ]
+}

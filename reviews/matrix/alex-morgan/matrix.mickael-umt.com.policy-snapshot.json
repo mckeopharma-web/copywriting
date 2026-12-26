@@ -1,0 +1,408 @@
+{
+  "source": "NeoFort",
+  "filter": "current=true",
+  "resolved_date": "2026-12-26",
+  "canonical_judges": {
+    "factfulness": "judge:evidence:factfulness-epistemology-methodology-v2",
+    "eu": "judge:evidence-unit:champion-v2",
+    "placement": "judge:evidence-placement:presentation-v1.2",
+    "graph_presentation": "judge:evidence-graphic:presentation-v3",
+    "copy_claim": "judge:copy-claim:external-capability-grounding-v1.1"
+  },
+  "legacy_requested_id": "judge:eu:placementv1",
+  "legacy_requested_id_resolution": "No exact canonical node returned; use current placement judge",
+  "formal_runtime": "AIRFLOW_CONNECTION_TIMED_OUT",
+  "replica_count": 3,
+  "temperature": 0,
+  "top_p": 1,
+  "replica_completed": 0,
+  "policies_and_prompts": [
+    {
+      "id": "policy:evidence-coverage-v4",
+      "version": "4.0",
+      "labels": [
+        "EvidencePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "judge:evidence-unit:champion-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceUnitJudge",
+        "Judge"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence-unit:dominant-research-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-unit-judge:source-dominance-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgeSourcePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-unit-judge:champion-100-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgeScorePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "trigger:evidence-unit-judge:on-upsert-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgeTrigger"
+      ],
+      "current": true
+    },
+    {
+      "id": "contract:evidence-unit-judge-run:v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgeRunContract"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence-unit:macro-market-v1",
+      "version": "1.0",
+      "labels": [
+        "EvidenceJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "evidence-placement-policy:site-v5",
+      "version": "5.0",
+      "labels": [
+        "EvidencePlacementPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence-placement:presentation-v1",
+      "version": "1.1",
+      "labels": [
+        "EvidencePresentationJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-placement:presentation-100-v1",
+      "version": "1.1",
+      "labels": [
+        "EvidencePresentationJudgeScorePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:llm-judge:evidence-to-presentation-v1",
+      "version": "2.0",
+      "labels": [
+        "LLMJudgeOrchestrationPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:neofort:identifier-uri-v1",
+      "version": "1.0",
+      "labels": [
+        "IdentifierPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence-unit:programmability-performance-v1",
+      "version": null,
+      "labels": [
+        "EvidenceJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence-unit:programmability-decision-value-v1",
+      "version": null,
+      "labels": [
+        "EvidenceJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "run:blockchain-programmability-performance:2026-09-01-v1",
+      "version": null,
+      "labels": [
+        "EvidenceJudgeRunContract"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence:factfulness-epistemology-methodology-v1",
+      "version": "1.0",
+      "labels": [
+        "EvidenceJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-judge:factfulness-100-v1",
+      "version": "1.0",
+      "labels": [
+        "EvidenceJudgeScorePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "contract:evidence-factfulness-judge-run:v1",
+      "version": "1.0",
+      "labels": [
+        "EvidenceJudgeRunContract"
+      ],
+      "current": true
+    },
+    {
+      "id": "trigger:evidence-factfulness:on-change-v1",
+      "version": "1.0",
+      "labels": [
+        "EvidenceJudgeTrigger"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-agent-exploitability:deterministic-preflight-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceDeterministicGatePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "judge:evidence:factfulness-epistemology-methodology-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceUnitJudge",
+        "Judge"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence:factfulness-semantic-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-judge:factfulness-semantic-100-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgeScorePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "contract:evidence-factfulness-semantic-run:v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceJudgeRunContract"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-judge-applicability:v2",
+      "version": "2.0",
+      "labels": [
+        "JudgeApplicabilityPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:llm-judge:deterministic-execution-v2",
+      "version": "2.0",
+      "labels": [
+        "LLMJudgeDeterminismPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence:canonical-epistemic-classification-v2",
+      "version": "2.0",
+      "labels": [
+        "EpistemicClassificationPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-judge-verdict-normalization:v2",
+      "version": "2.0",
+      "labels": [
+        "JudgeVerdictNormalizationPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-agent-exploitability:proof-carrying-v3",
+      "version": "3.0",
+      "labels": [
+        "EvidenceAgentExploitabilityPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence:factfulness-replacement-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidenceReplacementPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-placement:claim-span-entailment-v2",
+      "version": "2.2",
+      "labels": [
+        "EvidencePlacementPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "judge:evidence-placement:presentation-v1.2",
+      "version": "1.2",
+      "labels": [
+        "Judge",
+        "EvidencePlacementPresentationJudge"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:evidence-placement:presentation-100-v1.2",
+      "version": "1.2",
+      "labels": [
+        "EvidencePresentationJudgeScorePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:evidence-placement:presentation-v1.2",
+      "version": "1.2",
+      "labels": [
+        "EvidencePresentationJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:copy-claim:external-semantic-compression-v1",
+      "version": "1.0.0",
+      "labels": [
+        "EvidenceJudgeSourcePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:copy-claim:sources-per-section-v1",
+      "version": "1.0.0",
+      "labels": [
+        "SourceSectionCoveragePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "prompt:copy-claim:external-capability-grounding-v1.1",
+      "version": "1.1.0",
+      "labels": [
+        "EvidenceJudgePrompt"
+      ],
+      "current": true
+    },
+    {
+      "id": "contract:copy-claim:external-capability-grounding-v1.1",
+      "version": "1.1.0",
+      "labels": [
+        "EvidenceJudgeRunContract"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:copy-claim:grounding-score-v1.1",
+      "version": "1.1.0",
+      "labels": [
+        "EvidenceJudgeScorePolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "judge:copy-claim:external-capability-grounding-v1.1",
+      "version": "1.1.0",
+      "labels": [
+        "Judge"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:llm-judge:copy-claim-upgrade-v1.1",
+      "version": "1.1.0",
+      "labels": [
+        "LLMJudgeOrchestrationPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:qgeu:ordering-contract-v1",
+      "version": "1.0",
+      "labels": [
+        "OrderingPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:eug-placement:statistical-display-ordering-contract-v2",
+      "version": "2.0",
+      "labels": [
+        "EvidencePlacementPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "judge:evidence-graphic:presentation-v3",
+      "version": "3.0",
+      "labels": [
+        "Judge"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:qgeu:visual-diagnostic-speed-v1",
+      "version": "1.0",
+      "labels": [
+        "VisualDiagnosticPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:qgeu:origin-document-materialization-v2",
+      "version": "2.0",
+      "labels": [
+        "SourceMaterializationPolicy"
+      ],
+      "current": true
+    },
+    {
+      "id": "policy:qgeu:data-visualization-analyst-v3",
+      "version": "3.0",
+      "labels": [
+        "DataVisualizationPolicy"
+      ],
+      "current": true
+    }
+  ]
+}
