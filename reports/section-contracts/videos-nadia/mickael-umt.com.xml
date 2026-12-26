@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<devicev_preflight version="1.0.0" date="2026-12-26" result="BLOCKED_STRUCTURE" publication_allowed="false" review_only="true">
+  <scope>
+    <product>Videos</product>
+    <buyer_avatar status="REVIEW_ONLY">Nadia Benali — AI Transformation &amp; Learning Intelligence Director</buyer_avatar>
+    <target_host>mickael-umt.com</target_host>
+    <target_url status="UNRESOLVED"/>
+    <excluded_target_hosts>docs.mickael-umt.com; app.mickael-umt.com</excluded_target_hosts>
+    <source_brief library_file_id="libfile_b62052cd5bc08191bf2042ce608adf79"/>
+  </scope>
+  <references>
+    <skill repository="mckeopharma-web/copywriting" path=".skills/landingpage.md" blob_sha="3fdbdea0d151cb3a8c806e218c83b78757f2a398" version="3.1"/>
+    <repository_tree ref="main" retrieval_sha="e119f6008f0c46be8c0d97a06be84576a0cd88ac" entries="274" truncated="false" videos_path_matches="0"/>
+    <existing_avatar repository_path="engagement/audiences/avatar-training.html" disposition="NOT_PRODUCT_LANDING_PAGE"/>
+    <existing_training repository_path="expertises/training/training.md" disposition="NOT_VIDEOS_OFFER"/>
+    <documentation url="https://docs.mickael-umt.com/docs/plateforme/videos" role="PRODUCT_CAPABILITY_REFERENCE_ONLY" observation="Catalogue lists configurable search, ranking and playlist creation; app access by invitation."/>
+  </references>
+  <preflight>
+    <check id="NEOFORT_CONNECTION" status="PASS">Schema and current policy inventory retrieved.</check>
+    <check id="GITHUB_CONNECTION" status="PASS">Landing-page skill and complete repository tree retrieved.</check>
+    <check id="TARGET_DISCOVERY" status="BLOCKED">
+      <observation source="NeoFort" query="WebPage id, label, url and path containing video" matches="0"/>
+      <observation source="NeoFort" query="ConsultingOffer id, title and slug containing video" matches="0"/>
+      <observation source="mysite" query="pages: videos; video curation">Returned consulting pages mentioning video or phone; no corresponding Videos marketing page identified.</observation>
+      <observation source="GitHub" query="recursive main tree path contains video" matches="0"/>
+      <boundary>Absence in these inventories is not proof of an HTTP 404 at an undiscovered URL.</boundary>
+    </check>
+    <check id="CANONICAL_REFERENCE" status="BLOCKED">No applicable current=true architecture for a Videos SaaS landing page with an explicit reference HTML path and immutable GitHub revision was resolved. Existing consulting and persona pages were not substituted.</check>
+    <check id="STRUCTURE_LOCK" status="NOT_RUN">No reference DOM; SC0, STRUCT0 and structure hashes cannot be established.</check>
+    <check id="EVIDENCE_RESEARCH" status="NOT_RUN"/>
+    <check id="JUDGE_REPLICAS" status="NOT_RUN"/>
+    <check id="XPATH_PLACEMENT" status="NOT_RUN"/>
+    <check id="GITHUB_ACTION_STRUCTURE_VALIDATION" status="NOT_RUN"/>
+  </preflight>
+  <policy_inventory status="RESOLVED_IDS_ONLY_NO_ADMISSION">
+    <policy id="policy:evidence-agent-exploitability:deterministic-preflight-v2" version="2.0"/>
+    <policy id="policy:evidence-agent-exploitability:proof-carrying-v3" version="3.0"/>
+    <policy id="policy:evidence-judge-applicability:v2" version="2.0"/>
+    <policy id="policy:evidence-judge-verdict-normalization:v2" version="2.0"/>
+    <policy id="policy:evidence-placement:claim-span-entailment-v2" version="2.2"/>
+    <policy id="policy:qgeu:data-visualization-analyst-v3" version="3.0"/>
+    <policy id="policy:llm-judge:deterministic-execution-v2" version="2.0"/>
+    <judge id="judge:evidence:factfulness-epistemology-methodology-v2" current="true"/>
+    <judge id="judge:evidence-unit:champion-v2" current="true"/>
+    <judge id="judge:evidence-graphic:presentation-v3" current="true"/>
+    <judge id="judge:evidence-placement:presentation-v1.2" current="true"/>
+  </policy_inventory>
+  <requested_outputs>
+    <html status="BLOCKED" reason="Canonical reference absent or unresolved"/>
+    <evidence_placements status="NOT_RUN" requested_minimum="9"/>
+    <graph_placements status="NOT_RUN" requested_minimum="4"/>
+    <research_pool status="NOT_RUN" requested="80"/>
+    <research_loop status="NOT_RUN" requested="30"/>
+    <prd_diff status="DEFERRED_PENDING_USER_SATISFACTION"/>
+  </requested_outputs>
+  <remediation>
+    <step order="1">Establish the canonical public Videos URL and a current SaaS landing-page architecture with a pinned reference HTML path and revision.</step>
+    <step order="2">Freeze and validate the reference DOM and structure-lock manifest with a deterministic parser.</step>
+    <step order="3">Resolve the complete applicable policy objects and offer/buyer bindings; execute the evidence selection and formal three-replica gates.</step>
+    <step order="4">Render the English night-mode page with exact placement, then run the compatible GitHub Actions before any landing-page commit.</step>
+  </remediation>
+  <final_decision>BLOCKED_STRUCTURE</final_decision>
+</devicev_preflight>
