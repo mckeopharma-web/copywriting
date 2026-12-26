@@ -28,16 +28,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test full-document and immutable artifact scope
+        run: python tools/test_claim_loop_scope.py
       - name: Apply topology-preserving NeoFort loop
         run: python tools/claim_loop_topology_preserving_v12.py
       - name: Verify no destructive replacement occurred
         shell: bash
         run: |
           python - <<'PY'
-          import json,re
+          import json,hashlib,sys
           from pathlib import Path
+          sys.path.insert(0, str(Path('tools').resolve()))
+          from claim_loop_topology_preserving_v12 import discover_html, ROOT
           failures=[]
-          for p in sorted(Path('.').rglob('*.html')):
+          documents, exclusions = discover_html()
+          for p in documents:
               s=p.read_text(encoding='utf-8')
               if 'CLAIM_LOOP_UPGRADE_BEGIN' in s or 'claim-loop-seed-archive' in s or 'class="claim-loop-page"' in s:
                   failures.append(f'{p}:destructive-v1.1-residue')
@@ -46,8 +51,26 @@ jobs:
               if 'id="neofort-claim-loop-contract"' not in s:
                   failures.append(f'{p}:missing-contract-payload')
           report=json.loads(Path('reports/claim-loop-topology-preserving-v12.json').read_text())
-          if report['html_total'] != len(list(Path('.').rglob('*.html'))):
+          if report['html_total'] != len(documents):
               failures.append('report:html-count-mismatch')
+          if report.get('html_discovered_total') != len(documents) + len(exclusions):
+              failures.append('report:discovered-html-count-mismatch')
+          if report.get('excluded_artifacts') != exclusions:
+              failures.append('report:protected-artifact-scope-or-byte-hash-changed')
+          if {item['path'] for item in report['files']} != {p.relative_to(ROOT).as_posix() for p in documents}:
+              failures.append('report:document-scope-mismatch')
+          for item in exclusions:
+              p=ROOT/item['path']
+              if hashlib.sha256(p.read_bytes()).hexdigest() != item['sha256']:
+                  failures.append(f"{item['path']}:excluded-artifact-mutated")
+              if item['reason'] == 'ASSEMBLY_FRAGMENT':
+                  s=p.read_text(encoding='utf-8')
+                  if 'CLAIM_LOOP_UPGRADE_BEGIN' in s or 'claim-loop-seed-archive' in s or 'class="claim-loop-page"' in s:
+                      failures.append(f"{item['path']}:destructive-v1.1-residue")
+          if any(item['reason'] == 'ASSEMBLY_FRAGMENT' for item in exclusions):
+              assembled = ROOT/'expertises/agentic-ai/generated/agentic-ai.html'
+              if assembled not in documents:
+                  failures.append('missing-assembled-document')
           if report['topology_preserved'] is not True:
               failures.append('report:topology-not-preserved')
           if report['body_replacement_forbidden'] is not True:
@@ -56,7 +79,7 @@ jobs:
               failures.append('report:SouSec-gate-failed')
           if failures:
               raise SystemExit('\n'.join(failures))
-          print(f"PASS: {report['html_total']} HTML pages preserved; Sou/Sec > 0.72")
+          print(f"PASS: {report['html_total']} full HTML pages preserved; {len(exclusions)} immutable excluded artifacts; Sou/Sec > 0.72")
           PY
       - name: Commit non-destructive contract materialisation
         shell: bash

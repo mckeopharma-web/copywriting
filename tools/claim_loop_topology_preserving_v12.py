@@ -242,14 +242,48 @@ def process(path: Path) -> dict:
     }
 
 
+# The four generated parts are fragments assembled into a full document.
+# The canonical SaaS reference and the Nadia REVIEW_ONLY package are immutable
+# inputs to independent structure/evidence gates, not publication material.
+FRAGMENT_RE = re.compile(r"expertises/agentic-ai/generated/agentic-ai\.part-[1-4]\.html")
+LOCKED_PREFIXES = ("templates/saas-landing-page/v1/", "reviews/videos/nadia/")
+
+def scope_of(rel: str, content: str) -> str:
+    if rel.startswith(LOCKED_PREFIXES):
+        return "LOCKED_REFERENCE_OR_REVIEW"
+    if FRAGMENT_RE.fullmatch(rel):
+        if re.search(r"<(?:html|head|body)\b", content, re.I):
+            raise RuntimeError(f"generated fragment unexpectedly contains a document root: {rel}")
+        return "ASSEMBLY_FRAGMENT"
+    return "FULL_DOCUMENT"
+
+
+def discover_html() -> tuple[list[Path], list[dict]]:
+    documents, exclusions = [], []
+    for path in sorted(p for p in ROOT.rglob("*.html") if ".git" not in p.parts):
+        rel = path.relative_to(ROOT).as_posix()
+        raw = path.read_bytes()
+        content = raw.decode("utf-8")
+        scope = scope_of(rel, content)
+        if scope == "FULL_DOCUMENT":
+            if not re.search(r"<html\b", content, re.I):
+                raise RuntimeError(f"unclassified HTML fragment: {rel}")
+            documents.append(path)
+        else:
+            exclusions.append({"path": rel, "reason": scope, "sha256": hashlib.sha256(raw).hexdigest()})
+    return documents, exclusions
+
+
 def main() -> None:
-    files = sorted(p for p in ROOT.rglob("*.html") if ".git" not in p.parts)
+    files, exclusions = discover_html()
     results = [process(p) for p in files]
     failures = [r for r in results if r["gate"] != "PASS"]
     report = {
         "loop": LOOP_ID,
         "judge": JUDGE_ID,
         "html_total": len(results),
+        "html_discovered_total": len(results) + len(exclusions),
+        "excluded_artifacts": exclusions,
         "topology_preserved": True,
         "body_replacement_forbidden": True,
         "visible_copy_wholesale_replacement_forbidden": True,
