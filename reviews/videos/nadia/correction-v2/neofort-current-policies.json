@@ -1,6 +1,6 @@
 {
   "status": "SNAPSHOT_OF_RETRIEVED_CURRENT_TRUE_OBJECTS",
-  "policy_payload_sha256": "4ef3d98cdc0b7b9f4cd30d3ec2f195a6d82d1645fcb6c81f4708eca0054fed81",
+  "policy_payload_sha256": "d3096874d4a5a763748bb9fc12d4839123c603c0d3cf78514ce0808125f5a757",
   "policies": [
     {
       "agent_exploitability_effect": "NONE_UNLESS_UPSTREAM_AND_APPLICABLE_JUDGES_PASS",
@@ -920,18 +920,19 @@
       "current": true,
       "fail_closed": true,
       "id": "policy:evidence-judge-applicability:v2",
+      "last_change": "Repair two stale judge reference versions to uniquely current judges; fail-closed predicates unchanged.",
       "name": "Deterministic EU/EUG Judge Applicability v2",
       "rules": [
         "EU:any -> factfulness-v2 + champion-v2",
         "EU:claim_kind=MACRO_MICRO_ECONOMIC_SIGNAL OR judge_id=macro-market-v1 -> macro-market-v1",
         "EU:programmability_dual_judge_run present OR programmability_selection_status present OR claim_kind in [OPERATIONAL_PERFORMANCE,OPERATIONAL_COST,TECHNICAL_COMPARATOR,OFFICIAL_IMPLEMENTATION_ROADMAP,MECHANISM_SUPPORT] -> programmability-decision-value-v1 + programmability-performance-v1",
-        "EUG:any -> factfulness-v2 + evidence-graphic:presentation-v1",
+        "EUG:any -> factfulness-v2 + evidence-graphic:presentation-v3",
         "EUG:USES_MECHANISM_EVIDENCE -> every linked EU must itself be agent_exploitability_status=ALLOWED",
-        "EvidencePlacement -> evidence-placement:presentation-v1, but placement judgement is not required for raw EU retrieval unless the agent is exploiting that placement"
+        "EvidencePlacement -> evidence-placement:presentation-v1.2, but placement judgement is not required for raw EU retrieval unless the agent is exploiting that placement"
       ],
       "unknown_policy": "UNKNOWN_APPLICABILITY_BLOCKS_UNTIL_CLASSIFIED",
-      "updated_at": "2026-09-01T09:14:23.172Z",
-      "version": "2.0"
+      "updated_at": "2026-12-26T17:50:21.42Z",
+      "version": "2.1"
     }
   ]
 }

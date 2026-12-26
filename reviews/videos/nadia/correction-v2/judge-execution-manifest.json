@@ -15,7 +15,7 @@
   "source_input_sha256": "1ef5e224469c5c1b50bcb513fa9ee6de42e56eaf5a07059e2b17195380e27bd6",
   "candidate_input_sha256": "dcac75102d3ad9b7162f690b5ca0c93475ff9d695c7d63e9fd361e13eb5d63aa",
   "graph_input_sha256": "712ee56a9c62a7166d92ce06f0d828413da1d34d14b4770392f2bd94b155e7c5",
-  "policy_snapshot_sha256": "4ef3d98cdc0b7b9f4cd30d3ec2f195a6d82d1645fcb6c81f4708eca0054fed81",
+  "policy_snapshot_sha256": "d3096874d4a5a763748bb9fc12d4839123c603c0d3cf78514ce0808125f5a757",
   "judge_inputs": [
     {
       "judge_id": "judge:evidence-unit:programmability-performance-v1",
@@ -99,8 +99,15 @@
     "Exact model snapshot / provider identity",
     "Machine-resolvable strict JSON schema for each applicable judge",
     "Formal pinned runner availability",
-    "Canonical applicability resolution: v2 applicability rules name obsolete graph/placement judge versions; current judges are graphic v3 and placement v1.2",
     "Canonical preflight and graph quality gates"
   ],
-  "note": "No judge was called; zero replica results. Prompt hashes pinned from current NeoFort objects, not a substitute for exact model/schema or a complete formal run."
+  "note": "No judge was called; zero replica results. Prompt hashes pinned from current NeoFort objects, not a substitute for exact model/schema or a complete formal run.",
+  "judge_routing_correction": {
+    "status": "VERIFIED",
+    "policy_id": "policy:evidence-judge-applicability:v2",
+    "version": "2.1",
+    "graph_judge": "judge:evidence-graphic:presentation-v3",
+    "placement_judge": "judge:evidence-placement:presentation-v1.2",
+    "fail_closed_unchanged": true
+  }
 }
