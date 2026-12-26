@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<devicevPreflight version="1.0" date="2026-12-26" normalizedStatus="BLOCKED" reason="BLOCKED_STRUCTURE" publicationAllowed="false" agentExploitable="false" artifactType="EXECUTION_AUDIT_ONLY">
+  <scope>
+    <product>Videos</product>
+    <buyerRole>AI Transformation and Learning Intelligence Director</buyerRole>
+    <avatar status="REVIEW_ONLY">Nadia Benali — hypothetical buyer model, not an actual customer</avatar>
+    <site>https://mickael-umt.com/</site>
+    <targetUrl status="UNRESOLVED"/>
+    <language>en</language>
+    <mode status="UNRESOLVED">Neither UPDATE_EXISTING nor CREATE_FROM_CANONICAL_TEMPLATE could be established.</mode>
+    <repository>mckeopharma-web/copywriting</repository>
+    <branch>main</branch>
+    <reportPath>reports/videos-nadia/2026-12-26/mickael-umt.com.xml</reportPath>
+  </scope>
+  <inputs>
+    <input type="userPrompt" filename="Texte collé(20261226-103159).txt"/>
+    <input type="landingPageSkill" path=".skills/landingpage.md" blobSha="3fdbdea0d151cb3a8c806e218c83b78757f2a398" version="3.1"/>
+    <input type="devicevSkill" path=".skills/devicev-evidence-copywriting/SKILL.md" blobSha="35b11d57c2e1a1de20624dbb2e67819fd13cdffe"/>
+    <input type="repositoryReadme" path="README.md" blobSha="d91a1340fad0e394ef73c5d3e21f2f26dad20098"/>
+    <input type="productDocumentation" url="https://docs.mickael-umt.com/docs/plateforme/videos" status="NOT_RETRIEVED" targetLandingPage="false"/>
+  </inputs>
+  <policyResolution source="NeoFort" strategy="CURRENT_TRUE_ONLY" status="RETRIEVED_BEFORE_EVIDENCE">
+    <policy id="policy:evidence-agent-exploitability:deterministic-preflight-v2" version="2.0"/>
+    <policy id="policy:evidence-agent-exploitability:proof-carrying-v3" version="3.0"/>
+    <policy id="policy:evidence-judge-applicability:v2" version="2.0"/>
+    <policy id="policy:evidence-judge-verdict-normalization:v2" version="2.0"/>
+    <policy id="policy:evidence-unit-judge:champion-100-v2" version="2.0"/>
+    <policy id="policy:evidence-unit-judge:source-dominance-v2" version="2.0"/>
+    <policy id="policy:qgeu:data-visualization-analyst-v3" version="3.0"/>
+    <policy id="policy:qgeu:origin-document-materialization-v2" version="2.0"/>
+    <policy id="policy:eug-placement:statistical-display-ordering-contract-v2" version="2.0"/>
+    <policy id="policy:evidence-placement:claim-span-entailment-v2" version="2.2"/>
+    <policy id="evidence-placement-policy:site-v5" version="5.0"/>
+    <policy id="policy:llm-judge:deterministic-execution-v2" version="2.0"/>
+    <judge id="judge:evidence:factfulness-epistemology-methodology-v2" version="2.0" threshold="90" execution="NOT_RUN"/>
+    <judge id="judge:evidence-unit:champion-v2" version="2.0" execution="NOT_RUN"/>
+    <judge id="judge:evidence-graphic:presentation-v3" version="3.0" threshold="90" execution="NOT_RUN"/>
+    <judge id="judge:evidence-placement:presentation-v1.2" version="1.2" threshold="85" championThreshold="95" execution="NOT_RUN"/>
+    <requestedJudge id="graph:judge:eu:placementv1" status="NO_EXACT_CURRENT_RESULT" resolvedCurrentPresentationJudge="judge:evidence-placement:presentation-v1.2"/>
+    <replicaContract temperature="0" topP="1" replicas="3" hardGateReducer="AND" scoreReducer="MIN" categoricalReducer="UNANIMOUS_ELSE_BLOCK" executionStatus="NOT_RUN"/>
+  </policyResolution>
+  <observations>
+    <check id="neo-connectivity" status="PASS">Schema and current policy records returned.</check>
+    <check id="graph-target-lookup" status="NO_MATCH">No matching Videos record returned by label-scoped lookup of WebPage, ConsultingOffer, BuyerRole, WebPageSnapshot, PageSection, CopySequence, ProductRequirementDocument and GraphResearchRun identifiers and target URL fields.</check>
+    <check id="github-connectivity" status="PASS">Repository metadata and both canonical skills fetched.</check>
+    <check id="github-target-search" status="NO_MATCH">No result for Videos; Nadia Benali results refer to Training or other existing pages, not an identified Videos landing page.</check>
+    <check id="canonical-architecture" status="MISSING">No unique current Videos product landing-page architecture with immutable GitHub HTML revision was established. Blockchain structure contract is specific to Blockchain and cannot substitute.</check>
+    <check id="public-index-discovery" status="NO_MATCH">Public search returned no matching Videos landing page; absence is not proven.</check>
+    <check id="product-catalog" status="ACCESS_DENIED" httpStatus="403" url="https://mickael-umt.com/ressources/produits/">Live browser returned Forbidden. Calls to this URL are not allowed.</check>
+    <check id="sitemap" status="NOT_RETRIEVED" url="https://mickael-umt.com/sitemap.xml"/>
+    <check id="documentation" status="NOT_RETRIEVED" url="https://docs.mickael-umt.com/docs/plateforme/videos"/>
+    <check id="github-action-structure" status="NOT_APPLICABLE" path=".github/workflows/blockchain-offer-structure-lock.yml" blobSha="1f0e4097db2bcb434d1ca0358bc55b89388fb193">Scope is expertises/blockchain and its 18-section contract; not executed against Videos.</check>
+    <check id="github-action-evidence" status="NOT_RETRIEVED" path=".github/workflows/evidence-unit-quality-gate.yml" httpStatus="404">Referenced in NeoFort, unavailable at this path on main.</check>
+  </observations>
+  <structureGate status="BLOCKED_STRUCTURE" sourceHtml="MISSING" canonicalReference="MISSING" sourceHash="UNAVAILABLE" sectionCountBefore="UNKNOWN" sectionCountAfter="NOT_GENERATED" xpathValidation="NOT_RUN">
+    <constraint>Retrieval error or unknown page existence must not be interpreted as confirmed absence. An absent page requires exactly one applicable current canonical architecture and immutable source HTML.</constraint>
+  </structureGate>
+  <execution>
+    <phase id="A" name="INGEST" status="BLOCKED_STRUCTURE"/>
+    <phase id="B" name="MODEL" status="NOT_RUN"/>
+    <phase id="C" name="RETRIEVE" status="NOT_RUN"/>
+    <phase id="D" name="RESEARCH" status="NOT_RUN"/>
+    <phase id="E" name="MATERIALIZE" status="NOT_RUN"/>
+    <phase id="F" name="GATE" status="NOT_RUN"/>
+    <phase id="G" name="SELECT" status="NOT_RUN"/>
+    <phase id="H" name="WRITE" status="NOT_RUN"/>
+    <phase id="I" name="PLACE" status="NOT_RUN"/>
+    <phase id="J" name="RENDER" status="NOT_RUN"/>
+    <phase id="K" name="FINAL_QA" status="NOT_RUN"/>
+    <requestedEvidence candidatePool="80" publicResearchShortlist="30" distributedPlacementComparator="gt" distributedPlacementThreshold="8" graphPlacementComparator="gt" graphPlacementThreshold="3"/>
+    <actualEvidence candidatesScreened="0" admittedEU="0" admittedEUG="0" placements="0" formalReplicas="0" status="NOT_RUN_UPSTREAM_BLOCK"/>
+    <publication landingPageHtmlCreated="false" pageCommitted="false" livePagePublished="false" finalPass="false"/>
+  </execution>
+  <resumeRequirements>
+    <requirement id="R1">Resolve verified English target URL and obtain full reference DOM, or establish confirmed page absence and register exactly one applicable current canonical product landing-page architecture with immutable HTML revision in NeoFort.</requirement>
+    <requirement id="R2">Freeze structure-lock manifest, source SHA-256, ordered stable section identities, semantic roles, navigation, CTA slots and permitted insertion slots; implement or identify applicable deterministic validator.</requirement>
+    <requirement id="R3">Verify product capability and commercial scope from authoritative current records; keep the hypothetical avatar, price and pilot outcomes as hypotheses until qualified.</requirement>
+    <requirement id="R4">Screen the requested evidence inventory only after structural preflight; materialize source extracts, immutable snapshots and metric contracts; use only admitted evidence and applicable three-replica judgments before placement and presentation.</requirement>
+    <requirement id="R5">Use accessible progressive disclosure with lp-evidence-bubble-scroll, exact claim anchors and XPath uniqueness; publish and commit landing page only after final deterministic and semantic gates pass.</requirement>
+  </resumeRequirements>
+  <reviewNote>Audit of execution and blockers only, not a landing page, source verification certificate, evidence admission, or publication approval. No customer copy, invented data, citations, or graphs were generated.</reviewNote>
+</devicevPreflight>
