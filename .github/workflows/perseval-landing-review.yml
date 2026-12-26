@@ -1,0 +1,69 @@
+name: Perseval landing review gate
+on:
+  pull_request:
+    paths:
+      - 'pages/plateforme/perseval.html'
+      - 'contracts/perseval-landing-review.json'
+      - 'contracts/perseval-first-party-doc-review.json'
+      - 'contracts/perseval-placement-judge-request.json'
+      - 'reports/perseval-placement-preflight-2026-12-25.json'
+      - 'integrations/airflow/neofort_placement_judge/**'
+      - 'benchmarks/perseval/**'
+      - 'scripts/test_perseval_browser.py'
+      - 'scripts/validate_perseval_landing_review.py'
+      - 'tools/claim_loop_topology_preserving_v12.py'
+      - '.github/workflows/perseval-landing-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate review candidate and existing claim-loop materializer
+        run: python scripts/validate_perseval_landing_review.py --check-materializer
+
+  benchmark-harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate seed and run offline synthetic fixture tests
+        run: |
+          python benchmarks/perseval/evaluate.py --validate-only
+          python -m unittest discover -s benchmarks/perseval -p 'test_*.py' -v
+          python -m py_compile benchmarks/perseval/capture.py
+  browser-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned browser test dependency
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Test local HTML at desktop, tablet and mobile sizes
+        run: python scripts/test_perseval_browser.py
+
+  placement-judge-handoff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate shadow orchestrator with offline fixtures
+        env:
+          PYTHONPATH: integrations/airflow
+        run: |
+          python -m unittest discover -s integrations/airflow/neofort_placement_judge -p 'test_*.py' -v
+          python -m py_compile integrations/airflow/neofort_placement_judge/*.py

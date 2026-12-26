@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Perseval normalized review records (local private input)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["case_id", "status", "raw_response_sha256"],
+    "properties": {
+      "case_id": {"type": "string"},
+      "status": {"enum": ["completed", "error", "quota", "timeout"]},
+      "raw_response_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "latency_ms": {"type": "number", "minimum": 0},
+      "candidates": {"type": "array", "maxItems": 5, "items": {
+        "type": "object", "required": ["url", "review"],
+        "properties": {"url": {"type": "string"}, "review": {"type": "array", "items": {
+          "type": "object", "required": ["reviewer_id", "primary", "relevant", "sufficient", "relation"],
+          "properties": {"reviewer_id": {"type": "string"}, "primary": {"type": "boolean"}, "relevant": {"type": "boolean"}, "sufficient": {"type": "boolean"}, "relation": {"enum": ["support", "contradict", "unclear"]}}
+        }}}
+      }},
+      "findings": {"type": "array", "items": {"type": "object", "properties": {"quote": {"type": ["string","null"]}}}},
+      "case_review": {"type": "array", "items": {
+        "type": "object", "required": ["reviewer_id"],
+        "properties": {"reviewer_id": {"type": "string"}, "gold_confirmed": {"type": "boolean"}, "relevant_signal": {"type": "boolean"}}
+      }}
+    }
+  }
+}

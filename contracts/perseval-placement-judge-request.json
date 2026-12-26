@@ -1,0 +1,112 @@
+{
+  "status": "PENDING_FORMAL_JUDGE_EXECUTION",
+  "publication_eligible": false,
+  "candidate": "pages/plateforme/perseval.html",
+  "candidate_sha256": "11fda755fa4bec76434a76c2835ae8a0bc093edc533821d0bc437e4f9a7c5ab1",
+  "judge": "judge:evidence-placement:presentation-v1.2",
+  "replica_count": 3,
+  "minimum_score": 85,
+  "aggregation": "all hard gates AND; minimum score across 3 identical pinned-input replicas",
+  "model_revision": null,
+  "prompt_revision": "prompt:evidence-placement:presentation-v1.2@1.2",
+  "input_receipt_sha256": null,
+  "replica_receipts": [],
+  "claims": [
+    {
+      "evidence_id": "EU-SG-004",
+      "claim_id": "claim-scope-traceability",
+      "section_id": "scope",
+      "target_xpath": "//section[@id=\"scope\"]//p[@id=\"claim-scope-traceability\"]",
+      "claim": "If you plan to connect an agent, UK NCSC guidance calls for protected records of agent activity and sandbox logs to support oversight and investigation.",
+      "boundary": "Institutional design requirement only; no such logging or vault is asserted for Perseval.",
+      "source_snapshot_hash": "219c2dfbcdcd620904ccf4c414c985c8954a45355a035212b17db82913b12263",
+      "selectors": {
+        "sequence_scope": "//section[@id=\"scope\"]",
+        "normalized_sequence_text": "Scope Know what the public instance can — and cannot — support. Keep current public capabilities, requirements under consideration and user responsibilities separate. In scope Analysis of suspicious text or images, passage-level findings, severity and confidence cues, and candidate source retrieval. For Instagram or TikTok links, only the caption is retrieved when available. Not available as assured features Institutional evidence register, controlled retention, secure vault, chain of custody, independent review and signed exports. Account-based code is documented but not published. Your responsibilities Authorised non-sensitive input, independent source checks, case governance, human decision, and any response or report. If you plan to connect an agent, UK NCSC guidance calls for protected records of agent activity and sandbox logs to support oversight and investigation. [1] Institutional design requirement only; no such logging or vault is asserted for Perseval.",
+        "text_quote": {
+          "exact": "If you plan to connect an agent, UK NCSC guidance calls for protected records of agent activity and sandbox logs to support oversight and investigation.",
+          "prefix": "ce, human decision, and any response or report. ",
+          "suffix": " [1] Institutional design requirement only; no s"
+        },
+        "text_position": {
+          "start": 732,
+          "end": 884,
+          "unit": "Unicode code point"
+        },
+        "dom_xpath": "//section[@id=\"scope\"]//p[@id=\"claim-scope-traceability\"]",
+        "claim_sha256": "368c0f56be99d6ef8764666cae9da7155d91f9dd674261b84df639057a384b93",
+        "sequence_sha256": "1149638498a0f35e8a3b0aca3e3583b6f55458ae0ba970a3fc8f2816bb4e0a90",
+        "page_sha256": "11fda755fa4bec76434a76c2835ae8a0bc093edc533821d0bc437e4f9a7c5ab1",
+        "unique_occurrences": 1
+      },
+      "internal_evidence_route": "#source-1",
+      "decision_id": "proposed:perseval:claim-scope-traceability:11fda755fa4b"
+    },
+    {
+      "evidence_id": "EU-AGENTIC-AGENTDOJO-629-2024",
+      "claim_id": "claim-mcp-adversarial-evaluation",
+      "section_id": "modules",
+      "target_xpath": "//section[@id=\"modules\"]//p[@id=\"claim-mcp-adversarial-evaluation\"]",
+      "claim": "One independent 2024 benchmark includes 629 security test cases for agents working with untrusted data.",
+      "boundary": "Benchmark scope only; not a measured risk, accuracy rate or security claim for Perseval.",
+      "source_snapshot_hash": "2acb4ba431b243a0ebb788d70967f50c0be276dc943dde4d0aabd8b6e6a59d1a",
+      "selectors": {
+        "sequence_scope": "//section[@id=\"modules\"]",
+        "normalized_sequence_text": "Modules Eight documented capabilities, selected by the review task. The documented screens include home, checker, analyze, red-team/blue-team, evidence, history/espace and marketplace/alternatives. Select the relevant capability rather than assume every module is needed. Getting started Start a first public analysis. Documentation Content analysis Inspect suspicious messages, listings or emails. Documentation Disinformation & countermeasures Identify possible DISARM techniques and prepare a response for review. The documentation explicitly states that the diagnosis has not been evaluated on a labelled dataset. Documentation Legal reference Compare an assertion against a closed legal-reference register; it does not determine that an event is a crime or provide legal advice. Documentation Evidence search Look for candidate sources for an assertion. Documentation Marketplace & trust scores Review marketplace score criteria and underlying sources; scores are not certification or identity verification. Documentation Cases, history & backup Optional browser-local history and backup export are documented; an account-based workspace is not published. Documentation Assistant integration Six documented read tools; analysis and evidence retrieval consume the shared usage allowance. Documentation One independent 2024 benchmark includes 629 security test cases for agents working with untrusted data. [2] Benchmark scope only; not a measured risk, accuracy rate or security claim for Perseval.",
+        "text_quote": {
+          "exact": "One independent 2024 benchmark includes 629 security test cases for agents working with untrusted data.",
+          "prefix": "nsume the shared usage allowance. Documentation ",
+          "suffix": " [2] Benchmark scope only; not a measured risk, "
+        },
+        "text_position": {
+          "start": 1306,
+          "end": 1409,
+          "unit": "Unicode code point"
+        },
+        "dom_xpath": "//section[@id=\"modules\"]//p[@id=\"claim-mcp-adversarial-evaluation\"]",
+        "claim_sha256": "9ed707fb3ff0e1554a50fcb810a2184ac3744fcb33b8265e03e2e5e38d89b35f",
+        "sequence_sha256": "8cc26ab9f326d8d2f3b8e112a96cc8423d387995b4326e61de796da642e52026",
+        "page_sha256": "11fda755fa4bec76434a76c2835ae8a0bc093edc533821d0bc437e4f9a7c5ab1",
+        "unique_occurrences": 1
+      },
+      "internal_evidence_route": "#source-2",
+      "decision_id": "proposed:perseval:claim-mcp-adversarial-evaluation:11fda755fa4b"
+    },
+    {
+      "evidence_id": "EU-AGENTIC-NIST-AIRMF-4-FUNCTIONS",
+      "claim_id": "claim-risk-management-framework",
+      "section_id": "commitments",
+      "target_xpath": "//section[@id=\"commitments\"]//p[@id=\"claim-risk-management-framework\"]",
+      "claim": "NIST AI RMF 1.0 frames AI risk management around four functions: Govern, Map, Measure and Manage.",
+      "boundary": "Voluntary cross-sector framework; no claim that Perseval implements it, is certified or meets its requirements.",
+      "source_snapshot_hash": "9d56d22539bb1aec4d3312b2e8f9a188a1bd1cae8af0b12c32768f248b00da56",
+      "selectors": {
+        "sequence_scope": "//section[@id=\"commitments\"]",
+        "normalized_sequence_text": "Commitments Promise the boundary, not the verdict. Use documented access and behavior as a basis for a trial. Do not interpret outputs as certified evidence or a guarantee of results. Documented operating basis Public instance without an account. Per-visitor usage limit. French and English analysis. Response or report remains at your initiative. Explicit limits No artificial scarcity, price promise or deadline. No guaranteed accuracy, recovery or availability SLA. No automatic publication or institutional assurance. Do not submit restricted or sensitive investigation material. NIST AI RMF 1.0 frames AI risk management around four functions: Govern, Map, Measure and Manage. [3] Voluntary cross-sector framework; no claim that Perseval implements it, is certified or meets its requirements.",
+        "text_quote": {
+          "exact": "NIST AI RMF 1.0 frames AI risk management around four functions: Govern, Map, Measure and Manage.",
+          "prefix": "restricted or sensitive investigation material. ",
+          "suffix": " [3] Voluntary cross-sector framework; no claim "
+        },
+        "text_position": {
+          "start": 584,
+          "end": 681,
+          "unit": "Unicode code point"
+        },
+        "dom_xpath": "//section[@id=\"commitments\"]//p[@id=\"claim-risk-management-framework\"]",
+        "claim_sha256": "5ae5014e2a0b54464b9149c7bd1df86719e71391a4d014dbea19006f0f94447e",
+        "sequence_sha256": "f0b718fa6e8de42008de1356096195b65ab170c28c1cc918d08daead4049c1d7",
+        "page_sha256": "11fda755fa4bec76434a76c2835ae8a0bc093edc533821d0bc437e4f9a7c5ab1",
+        "unique_occurrences": 1
+      },
+      "internal_evidence_route": "#source-3",
+      "decision_id": "proposed:perseval:claim-risk-management-framework:11fda755fa4b"
+    }
+  ],
+  "execution_note": "Canonical NeoFort placement judge resolved. Three proposed snapshot-bound decisions preflighted; model revision is not available in the connected environment and no model calls have been performed. No publication or graph admission.",
+  "copy_claim_judge": "judge:copy-claim:external-capability-grounding-v1.2",
+  "prompt_sha256": "6ad4a3814942d2e64fa8e0006029e9f182bfb0ec0eeb9985f93ca69306cb4045",
+  "output_contract_sha256": "4be505ad20a93cd103185ab4fe07c08e708a170b48800b8a97dde291f2397cab",
+  "preflight_status": "BLOCKED_PENDING_PINNED_MODEL_AND_FORMAL_REPLICAS",
+  "preflight_report": "reports/perseval-placement-preflight-2026-12-25.json"
+}

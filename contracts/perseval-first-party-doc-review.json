@@ -1,0 +1,178 @@
+{
+  "retrieved_date": "2026-12-25",
+  "source": "mysite get_catalogue_item (docs_page)",
+  "scope": "First-party documentation only, not a live runtime test or evidence of product effect. Full snapshots retrieved; hashes use exact UTF-8 markdown content.",
+  "documents": [
+    {
+      "path": "plateforme/perseval/index.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval",
+      "sha256": "66b16eb1cf7d44552d90d3c4eca0f3c31ba931501ac58ef92fb2a23aec43c0c5"
+    },
+    {
+      "path": "plateforme/perseval/analyser.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/analyser",
+      "sha256": "e917baa7d9a79124778021ba1a920ce5ded7f6e6e5dea68ff6b29245b667b277"
+    },
+    {
+      "path": "plateforme/perseval/mcp.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/mcp",
+      "sha256": "829c5833900da7b2a8ddcf392b16254beff8c398365770300fe4b132d0db4d21"
+    },
+    {
+      "path": "plateforme/perseval/donnees.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/donnees",
+      "sha256": "ff79aca330e948902a2a11759c028a302554935f1eee8b5071378621e9179134"
+    },
+    {
+      "path": "plateforme/perseval/dossiers.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/dossiers",
+      "sha256": "0f35c716ce642cb0441272b1eb482f19a1d69be93b1ce0ab0357fe1596a53c41"
+    },
+    {
+      "path": "plateforme/perseval/desinformation.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/desinformation",
+      "sha256": "f5ab874d63bd1dc0d755b1c4eeb13e47cb521ea7274e475368df5a6bb21e98a3"
+    },
+    {
+      "path": "plateforme/perseval/juridique.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/juridique",
+      "sha256": "2a6b4282d46d31ad7062b08b130fd9f91cbb15aeb69cffd30c2879a919e48243"
+    },
+    {
+      "path": "plateforme/perseval/marketplace.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/marketplace",
+      "sha256": "ec87a3d9cc2fadbbf58fc96587c025d97fd4202b9e44e876bdae75658714b09f"
+    },
+    {
+      "path": "plateforme/perseval/faq.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/faq",
+      "sha256": "56973093271785d2e129b4d74ac95077b521fe81a99ae5ba0379abeceec8a7d0"
+    },
+    {
+      "path": "plateforme/perseval/cas-usage.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/cas-usage",
+      "sha256": "c26ca7ce8c39d9bbc9675725861c5523b75b16eacf874c6daa0a1c361877f11a"
+    },
+    {
+      "path": "plateforme/perseval/prise-en-main.md",
+      "url": "https://docs.mickael-umt.com/docs/plateforme/perseval/prise-en-main",
+      "sha256": "642a590810f2c5acadeb4e3b2dba0ec7b2ce0841d7da1509b5e2362bd64c2337"
+    }
+  ],
+  "claims": [
+    {
+      "id": "access",
+      "bounded_claim": "public, without account, quota per visitor",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval",
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/faq"
+      ],
+      "locator": "Public, sans compte, avec une limite d'usage par visiteur",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "workflow",
+      "bounded_claim": "passage, severity/confidence, rule/model and human decision",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval",
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/analyser"
+      ],
+      "locator": "Chaque constat indique",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "input",
+      "bounded_claim": "text, image, Instagram/TikTok public post caption only; retrieval may fail",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/analyser"
+      ],
+      "locator": "Seule la légende est lue",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "candidate",
+      "bounded_claim": "up to five HTTPS source candidates, not a verdict",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/analyser",
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/mcp"
+      ],
+      "locator": "cinq pages",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "data",
+      "bounded_claim": "model or search provider; server-side response and text prefix; no sensitive data",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/donnees"
+      ],
+      "locator": "premiers caractères du texte (200)",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "cases",
+      "bounded_claim": "optional browser-local history, backup, account-based version unpublished",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/dossiers",
+        "https://docs.mickael-umt.com/docs/plateforme/perseval"
+      ],
+      "locator": "Historique **dans votre navigateur**",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "disarm",
+      "bounded_claim": "diagnostic techniques only; no labelled-dataset evaluation",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/desinformation"
+      ],
+      "locator": "Il n'a pas été évalué sur un jeu de données étiqueté",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "legal",
+      "bounded_claim": "closed reference register: no event determination or legal advice",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/juridique"
+      ],
+      "locator": "registre fermé",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "marketplace",
+      "bounded_claim": "trust scores not certification or identity verification",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/marketplace"
+      ],
+      "locator": "ni une certification, ni une vérification d'identité",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "mcp",
+      "bounded_claim": "six public read tools; analysis consumes shared quota",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/mcp"
+      ],
+      "locator": "Six outils de **lecture**",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "response",
+      "bounded_claim": "draft response only; no automatic publishing",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval/desinformation",
+        "https://docs.mickael-umt.com/docs/plateforme/perseval"
+      ],
+      "locator": "Rien n'est posté automatiquement",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "early-access",
+      "bounded_claim": "account is not published; early-access consent documented",
+      "sources": [
+        "https://docs.mickael-umt.com/docs/plateforme/perseval"
+      ],
+      "locator": "n'est pas publiée",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    }
+  ],
+  "runtime_status": "NOT_TESTED_HTTP_403_FROM_EXECUTION_ENVIRONMENT"
+}
