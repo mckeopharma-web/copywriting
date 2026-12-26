@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LandingPageReview version="1.0" status="REVIEW_ONLY_PENDING_DEVICEV" subdomain="matrix.mickael-umt.com" date="2026-12-26">
+  <Purpose>English-language dark-mode review draft for communications and marketing operations teams. No live site deployment or publication certificate. This is a preflight audit, not a before/after PRD diff.</Purpose>
+  <SourceResolution>
+    <Avatar url="https://github.com/mckeopharma-web/copywriting/blob/2f8f0dde2c18d43fecb6b75597f025dfa7d9125b/avatars/matrix/v2/matrix-workspace.json" blob_sha="8f7586e52c79493a65f52362ab6532c993622ff3">Camille Ferrand, hypothetical role model; EGIA v2 REVIEW_ONLY</Avatar>
+    <PageMode>CREATE_CANONICAL_REVIEW. Main recursive tree contained 302 entries, no Matrix landing page; mysite page search returned unrelated uses of the word matrix. Application subdomain confirmed by first-party docs; live app retrieval failed, so do not edit or replace the live app.</PageMode>
+    <Reference path="templates/saas-landing-page/v1/mickael-umt.com.html" sha256="a466b4dbed3ba0047f9aaf947a4cc2bb5d6cfb4f3c889f929ec72425038be6aa" structure_sha256="e1008b5ecfd116fc7ace42c3e8f6f9e443fd8ff8c7855a8d4ba590fc27ceea23">8209fc3c464a9675bb4c3f0f332a944904087a4c</Reference>
+    <LandingPageSkill version="3.1">https://github.com/mckeopharma-web/copywriting/blob/main/.skills/landingpage.md</LandingPageSkill>
+  </SourceResolution>
+  <BuyerDecision>
+    <ICP>3–5 communications staff; agency, association or SME; hypothesis, not verified market segment</ICP>
+    <JTBD>Coordinate authorized compatible conversations and accountable handoffs</JTBD>
+    <Offer>Private bounded bridge pilot; no automated external outreach, no bulk broadcast</Offer>
+    <CommercialHypothesis>WORKSPACE 45 EUR excl. VAT/month or 540 EUR excl. VAT annual prepaid; 5 named seats, 300 shared credits renewed monthly, no rollover. Not a current checkout or paid WTP.</CommercialHypothesis>
+    <ValidationPlan>10 discovery teams proposed; confirm authority and acceptance, then paid pilot only after readiness.</ValidationPlan>
+    <Acceptance>One authorized compatible bridge, one shared room, human review; check rights, isolation, quotas, reconnection and stop conditions</Acceptance>
+  </BuyerDecision>
+  <StructureGate status="PASS" scope="STRUCTURE_ONLY_NOT_DEVICEV_ADMISSION" SC0="10" SC1="10">
+    <CandidateSHA256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</CandidateSHA256>
+    <Check name="reference_hash_locked">PASS</Check>
+    <Check name="reference_structure_hash_locked">PASS</Check>
+    <Check name="reference_equals_contract">PASS</Check>
+    <Check name="candidate_equals_contract">PASS</Check>
+    <Check name="reference_and_candidate_topology_equal">PASS</Check>
+    <Check name="section_count">PASS</Check>
+    <Check name="navigation">PASS</Check>
+    <Check name="header_cta">PASS</Check>
+    <QA name="static_dom_unique_ids">PASS</QA>
+    <QA name="static_anchor_integrity">PASS</QA>
+    <QA name="javascript_syntax">PASS</QA>
+    <QA name="browser_render">NOT_EXECUTED_CHROMIUM_BINARY_MISSING</QA>
+    <QA name="formal_devicev">BLOCKED_NO_PINNED_REPLICA_RUNS</QA>
+  </StructureGate>
+  <CurrentPolicies source="NeoFort" current_only="true">
+    <Policy id="evidence-placement-policy:site-v5" version="5.0" current="true" />
+    <Policy id="judge:evidence-graphic:presentation-v3" version="3.0" current="true" />
+    <Policy id="judge:evidence-placement:presentation-v1.2" version="1.2" current="true" />
+    <Policy id="judge:evidence-unit:champion-v2" version="2.0" current="true" />
+    <Policy id="judge:evidence:factfulness-epistemology-methodology-v2" version="2.0" current="true" />
+    <Policy id="policy:copy-claim:sources-per-section-v1" version="1.0.0" current="true" />
+    <Policy id="policy:evidence-agent-exploitability:deterministic-preflight-v2" version="2.0" current="true" />
+    <Policy id="policy:evidence-agent-exploitability:proof-carrying-v3" version="3.0" current="true" />
+    <Policy id="policy:evidence-judge-applicability:v2" version="2.0" current="true" />
+    <Policy id="policy:evidence-judge-verdict-normalization:v2" version="2.0" current="true" />
+    <Policy id="policy:evidence-judge:factfulness-100-v1" version="1.0" current="true" />
+    <Policy id="policy:evidence-judge:factfulness-semantic-100-v2" version="2.0" current="true" />
+    <Policy id="policy:evidence-placement:claim-span-entailment-v2" version="2.2" current="true" />
+    <Policy id="policy:evidence-placement:presentation-100-v1" version="1.1" current="true" />
+    <Policy id="policy:evidence-placement:presentation-100-v1.2" version="1.2" current="true" />
+    <Policy id="policy:evidence-unit-judge:champion-100-v2" version="2.0" current="true" />
+    <Policy id="policy:evidence-unit-judge:macro-market-100-v1" version="1.0" current="true" />
+    <Policy id="policy:evidence-unit-judge:macro-market-source-v1" version="1.0" current="true" />
+    <Policy id="policy:evidence-unit-judge:source-dominance-v2" version="2.0" current="true" />
+    <Policy id="policy:evidence:canonical-epistemic-classification-v2" version="2.0" current="true" />
+    <Policy id="policy:evidence:factfulness-replacement-v2" version="2.0" current="true" />
+    <Policy id="policy:llm-judge:copy-claim-upgrade-v1.1" version="1.1.0" current="true" />
+    <Policy id="policy:llm-judge:deterministic-execution-v2" version="2.0" current="true" />
+    <Policy id="policy:llm-judge:evidence-to-presentation-v1" version="2.0" current="true" />
+    <Policy id="policy:qgeu:data-visualization-analyst-v3" version="3.0" current="true" />
+    <Policy id="policy:qgeu:ordering-contract-v1" version="1.0" current="true" />
+    <Policy id="policy:qgeu:origin-document-materialization-v2" version="2.0" current="true" />
+    <Policy id="policy:qgeu:visual-diagnostic-speed-v1" version="1.0" current="true" />
+    <VersionResolution>EUG presentation v3 supersedes skill reference v1; data visualization analyst v3 supersedes v1. No policy weakened.</VersionResolution>
+  </CurrentPolicies>
+  <PublicationGates status="BLOCKED">
+    <Gate id="structure" state="PASS">Deterministic canonical validator executed; 10 sections and identity/hierarchy/navigation/CTA slot exact</Gate>
+    <Gate id="documentary_reference_integrity" state="PASS">Source URLs were opened by web tool; exact local claim span and reference ID each resolve once. Not a source-content hash or scientific admission.</Gate>
+    <Gate id="deterministic_evidence_preflight" state="BLOCKED">No qualifying immutable external primary-source extract plus snapshot and full measurement contract bound to a Matrix EU/EUG.</Gate>
+    <Gate id="factfulness" state="NOT_RUN">Prerequisite blocked; no score assigned.</Gate>
+    <Gate id="specialist_judges" state="NOT_RUN">External orchestrator Airflow discovery timed out; no pinned model, strict schema, three replicas or reduction results.</Gate>
+    <Gate id="agent_exploitability" state="BLOCKED">No admitted Matrix EU/EUG. Current NeoFort search for Matrix/messaging/collaboration matching IDs returned no candidate specific to this offer.</Gate>
+    <Gate id="graph_quality" state="NOT_RUN">No complete source-closure manifest / ready observations and ordering gate; all four canonical graph slots remain hidden.</Gate>
+    <Gate id="placement_judge" state="NOT_RUN">No admitted EU =&gt; no published exact claim-span PASS. Documentation references only.</Gate>
+    <Gate id="publication" state="BLOCKED">Review artifact only; no deployment. User approval does not substitute for evidence gates.</Gate>
+    <JudgeConfig>Required configuration, not executed: replicas=3, temperature=0, top_p=1; model and prompt snapshot pinned; deterministic min/AND reducers, disagreement blocks.</JudgeConfig>
+  </PublicationGates>
+  <DocumentationPlacements count="13" source_count="6" distributed_sections="7" admitted_eu_count="0">
+    <DocumentationReference id="D01" number="1" section="hero" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>UMT Matrix is a self-hosted messaging service using Synapse and Element.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/</source_url>
+      <locator>Overview, software and access table</locator>
+      <boundary>First-party product documentation; features described, not operational validation.</boundary>
+      <xpath>//*[@id='claim-D01']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>bb5132c37c907ece78da5a85397246a61bd5604af973f509c539d44363869c42</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D02" number="1" section="workflow" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>The documentation describes possible bridges for WhatsApp, Signal, Messenger, Slack and Google Chat.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/</source_url>
+      <locator>Overview, Bridges section</locator>
+      <boundary>First-party product documentation; features described, not operational validation.</boundary>
+      <xpath>//*[@id='claim-D02']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>2456af6403e188088d7c0ed070fe66868e69c8fe5cd0a18bc9ef5619bfe07d08</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D03" number="2" section="workflow" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>A Matrix space groups rooms; a room is a conversation around a topic.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/salons/</source_url>
+      <locator>Rooms and spaces, introduction</locator>
+      <boundary>First-party product documentation; history visibility is room-setting dependent.</boundary>
+      <xpath>//*[@id='claim-D03']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>d907cfbec111fc7a4b378080cc99b45c34767704f2bbc24391af2c9a8d808e3b</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D04" number="1" section="workflow" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>A bridge disconnection can require signing in again to the source service.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/</source_url>
+      <locator>Overview, Bridges section</locator>
+      <boundary>First-party product documentation; features described, not operational validation.</boundary>
+      <xpath>//*[@id='claim-D04']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>dd601c1ae806f95f004e0d2126ea13c1611243b4dd5a2c1ef121675ea3cd6e3a</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D05" number="3" section="capabilities" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>Matrix supports replies in threads.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/messages/</source_url>
+      <locator>Write and retrieve, reply in thread</locator>
+      <boundary>First-party product documentation; not a measured improvement in workload.</boundary>
+      <xpath>//*[@id='claim-D05']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>56f06990e1843519c9d24674066546efbe420fe22b26b1b5f9ff44b822cff0de</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D06" number="3" section="capabilities" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>The documentation describes search across rooms, people, spaces and messages.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/messages/</source_url>
+      <locator>Write and retrieve, find</locator>
+      <boundary>First-party product documentation; not a measured improvement in workload.</boundary>
+      <xpath>//*[@id='claim-D06']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>9877db0163ba3447be4607d03c7964a049adf875fc278eb4d470485f3f55624c</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D07" number="3" section="capabilities" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>Messages can be pinned, and mentions can notify a named person.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/messages/</source_url>
+      <locator>Write and retrieve, pin and mention</locator>
+      <boundary>First-party product documentation; not a measured improvement in workload.</boundary>
+      <xpath>//*[@id='claim-D07']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>d60a728f33f5be5d76704ff149146b03ef289395db43d351bd1496fa2177600c</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D08" number="4" section="applications" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>The documented internal pipeline sends drafts only after human approval in Matrix.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/validations/</source_url>
+      <locator>Draft approval, introductory rule</locator>
+      <boundary>First-party documentation of the internal pipeline workflow, not a customer automation promise.</boundary>
+      <xpath>//*[@id='claim-D08']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>d3fb8ad397c15c6222884be62ea8bb05c559cd31b46bf8759ae7d9c6bcfd50c2</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D09" number="2" section="governance" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>Room settings determine whether new members can see past messages.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/salons/</source_url>
+      <locator>Rooms and spaces, invitations</locator>
+      <boundary>First-party product documentation; history visibility is room-setting dependent.</boundary>
+      <xpath>//*[@id='claim-D09']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>fed9b67c3349ef7b98740fec8658abf5a504b703dcce290baa1377f5e3b4a556</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D10" number="5" section="governance" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>Bridges read messages to relay them between services.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/faq/</source_url>
+      <locator>Frequently asked questions, encryption</locator>
+      <boundary>First-party documentation; actual account, room and bridge configuration matters.</boundary>
+      <xpath>//*[@id='claim-D10']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>071980edf0de2029e93d9249220bfe403ff113a94034b1bd54a8009cb251bf5f</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D11" number="6" section="governance" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>New devices can be verified using an already verified device or a recovery key.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/securite/</source_url>
+      <locator>Security and devices, verify a new device</locator>
+      <boundary>First-party documentation; not a certification or assurance of all deployments.</boundary>
+      <xpath>//*[@id='claim-D11']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>ec3523417ea3475e4127133d62d7a4bef476d70f8ecc780958fb1e5cf458ebf2</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D12" number="5" section="scope" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>Matrix accounts are created by the administrator.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/faq/</source_url>
+      <locator>Frequently asked questions, account creation</locator>
+      <boundary>First-party documentation; actual account, room and bridge configuration matters.</boundary>
+      <xpath>//*[@id='claim-D12']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>11b768a0aac3894d221e9cdb2c1837d25e560492482ef9a93f27c410cb3f9e1e</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+    <DocumentationReference id="D13" number="5" section="questions" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+      <claim>Whether messages are encrypted depends on the room.</claim>
+      <source_url>https://docs.mickael-umt.com/docs/plateforme/matrix/faq/</source_url>
+      <locator>Frequently asked questions, encryption</locator>
+      <boundary>First-party documentation; actual account, room and bridge configuration matters.</boundary>
+      <xpath>//*[@id='claim-D13']</xpath>
+      <xpath_match_count>1</xpath_match_count>
+      <claim_sha256>57de6ea248dc544e987e579e1f083effd4ab39b9b92b50e1321674c3187602f5</claim_sha256>
+      <page_sha256>5b27d2eaf249b77131991aac57a3eb6a5acda36ca411512b2850b22ce687ae77</page_sha256>
+    </DocumentationReference>
+  </DocumentationPlacements>
+  <ResearchLoop requested_EU_candidates="80" requested_EUG_candidates="30" requested_EU_placements="9" requested_EUG_placements="4" actual_admitted_EU="0" actual_admitted_EUG="0" status="PARTIAL_BLOCKED">
+    <Round>Opened Matrix first-party docs and FAQ, security, rooms, messages and approvals; cross-checking documentary product boundaries.</Round>
+    <Round>arXiv literature queries: workplace communication/task switching, interoperable messaging security and collaboration handoffs, recency 30 days. Retrieved mainly one 2023 survey and duplicate extracts; excluded by user recency constraint.</Round>
+    <Round>Eurostat and public open data searches, then IETF/Matrix recent interoperability and security context; no matching recent quantitative causal product-effect study or adequate target-ICP dataset.</Round>
+    <CandidateSource organisation="arXiv" url="https://arxiv.org/abs/2303.14178" title="One Protocol to Rule Them All? On Securing Interoperable Messaging" date="2023" status="REJECT_RECENCY_AND_NO_PRODUCT_EFFECT">Technical comparison and security trade-offs, not measured Matrix Workspace outcomes. Duplicate snippets count once.</CandidateSource>
+    <CandidateSource organisation="Eurostat" url="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260612-2" title="EU enterprises using social media" date="2026-06-12" status="REJECT_RECENCY_AND_POPULATION">2025 survey, enterprises with at least 10 employees; not 3–5 communications teams, not bridge use or saved time.</CandidateSource>
+    <CandidateSource organisation="Eurostat" url="https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/33473.pdf?v=3139754366689075" title="Digital economy and society statistics — enterprises" date="2026-12-11" status="HOLD_SOURCE_CLOSURE_AND_SCOPE">Recent PDF issue but underlying 2025 enterprise data; no direct communications workflow effect.</CandidateSource>
+    <CandidateSource organisation="Eurostat" url="https://ec.europa.eu/eurostat/databrowser/view/isoc_e_inp_dps/default/table?lang=en" title="Enterprises with digital presence, size class" date="2026-12-15 update" status="HOLD_DATASET_EXTRACTION">Updated dataset locator, not a materialized data extract; ICP and indicator applicability unverified.</CandidateSource>
+    <CandidateSource organisation="Eurostat" url="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2" title="EU businesses using AI" date="2026-12-15" status="REJECT_SEMANTIC_MISMATCH">AI adoption is not messaging coordination, handoff efficiency or bridge demand.</CandidateSource>
+    <CandidateSource organisation="Eurofound" url="https://www.eurofound.europa.eu/en/publications/all/the-shift-to-hybrid-working-management-challenges" title="Shift to hybrid working: management challenges" date="2026 (4 months before review)" status="REJECT_RECENCY">Broader hybrid workplace evidence; not the exact team, service or intervention.</CandidateSource>
+    <CandidateSource organisation="IETF" url="https://datatracker.ietf.org/doc/html/draft-xiang-e2e-human-ai-message-00" title="End-to-End Encrypted Messaging for Humans and AI Services" date="2026-12-11" status="REJECT_MECHANISM_MISMATCH">Informational Internet-Draft for a different protocol, not a Matrix bridge performance study.</CandidateSource>
+    <CandidateSource organisation="Matrix.org" url="https://matrix.org/blog/2026/12/24/metadata-private-matrix/" title="What if I told you Matrix can be 100% metadata private?" date="2026-12-24" status="HOLD_ROADMAP_RISK_ONLY">Project-maintainer update; planned capabilities not verified in the UMT deployment.</CandidateSource>
+    <CandidateSource organisation="Element" url="https://element.io/blog/how-encryption-works-in-matrix/" title="How encryption works in Matrix" date="2026-12-17" status="REJECT_VENDOR_AS_EFFECT_EVIDENCE">Technical implementation description, not independent outcome evidence.</CandidateSource>
+    <CandidateSource organisation="Element" url="https://engineering.element.io/posts/metadata-mls-and-p2p-in-matrix" title="Metadata, MLS and P2P in Matrix" date="2026-12-24" status="REJECT_VENDOR_PROTOTYPES">Prototypes and future protocol directions not shipped UMT features.</CandidateSource>
+    <Deduplication>10 distinct candidate sources above; not 80 EvidenceUnits or 30 EUGs. Do not count results, duplicates, source hypotheses, or individual marks as admitted evidence. No EU/EUG inventory inflated.</Deduplication>
+    <Continuation>Run iterative query families against arXiv and official data platforms: channel fragmentation; workplace interruptions; handoff errors; small-team digital communication; messaging interoperability; permissions and bridge reliability; pilot coordination; costs. Extract atomic observations, deduplicate by canonical source and measurement identity, materialize immutable sources, classify and gate. Stop when 80 actual EU and 30 actual EUG candidates are obtained, or report finite corpus exhaustion with actual counts. Select by exact buyer question and capability, never quota.</Continuation>
+  </ResearchLoop>
+  <PendingGraphs count="4" admitted_count="0">
+    <GraphCandidate slot="G01" section="buyer-fit" status="PLANNED_NOT_RENDERED" xpath="//*[@data-graph-slot='G01']">
+      <BuyerQuestion>How many eligible teams have recurring multi-channel handoffs?</BuyerQuestion>
+      <Metric>Teams with recurring cross-channel handoffs / eligible teams; percentage by segment</Metric>
+      <ObservationSource>10-team discovery survey (not collected); external digital enterprise data only contextual</ObservationSource>
+      <Encoding>bar</Encoding>
+      <Minimum>At least 5 meaningful observed categories or individual teams, denominator and period; no generalization beyond recruited teams</Minimum>
+    </GraphCandidate>
+    <GraphCandidate slot="G02" section="workflow" status="PLANNED_NOT_RENDERED" xpath="//*[@data-graph-slot='G02']">
+      <BuyerQuestion>Does the bounded bridge change time spent switching communication tools?</BuyerQuestion>
+      <Metric>Minutes per person-workday, same workload; baseline and pilot</Metric>
+      <ObservationSource>Paired prospective time diaries (not collected)</ObservationSource>
+      <Encoding>paired dot</Encoding>
+      <Minimum>At least 5 paired observations; control work mix, disclose selection and uncertainty</Minimum>
+    </GraphCandidate>
+    <GraphCandidate slot="G03" section="applications" status="PLANNED_NOT_RENDERED" xpath="//*[@data-graph-slot='G03']">
+      <BuyerQuestion>Where do eligible handoffs fail or repeat?</BuyerQuestion>
+      <Metric>Handoffs recorded / missed / duplicate counts per workflow with eligible denominator</Metric>
+      <ObservationSource>Prospective handoff audit (not collected)</ObservationSource>
+      <Encoding>grouped bar</Encoding>
+      <Minimum>At least 5 observed comparable workflow categories/teams; rates and counts separately</Minimum>
+    </GraphCandidate>
+    <GraphCandidate slot="G04" section="evaluation" status="PLANNED_NOT_RENDERED" xpath="//*[@data-graph-slot='G04']">
+      <BuyerQuestion>Is relay continuity acceptable over the test period?</BuyerQuestion>
+      <Metric>Bridge error rate = failed authorized relay attempts / all authorized attempts, by day</Metric>
+      <ObservationSource>Prospective relay log (not collected)</ObservationSource>
+      <Encoding>line</Encoding>
+      <Minimum>At least 8 observed time points, denominators, chronological order, no implied production SLA</Minimum>
+    </GraphCandidate>
+  </PendingGraphs>
+  <ApprovalProtocol>Only after user satisfaction: generate before/after PRD diff in XML against this exact review snapshot and any confirmed source product requirements. Do not equate satisfaction with release approval.</ApprovalProtocol>
+</LandingPageReview>
