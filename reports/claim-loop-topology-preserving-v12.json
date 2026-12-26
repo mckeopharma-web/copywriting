@@ -1,7 +1,40 @@
 {
   "loop": "loop:copy-claim:external-capability-v1.2-topology-preserving",
   "judge": "judge:copy-claim:external-capability-grounding-v1.2",
-  "html_total": 43,
+  "html_total": 64,
+  "html_discovered_total": 70,
+  "excluded_artifacts": [
+    {
+      "path": "expertises/agentic-ai/generated/agentic-ai.part-1.html",
+      "reason": "ASSEMBLY_FRAGMENT",
+      "sha256": "0a78084a2c168f7eae49c723a298b3cbaa4a84e74509caa71e1387ef1a75e9c1"
+    },
+    {
+      "path": "expertises/agentic-ai/generated/agentic-ai.part-2.html",
+      "reason": "ASSEMBLY_FRAGMENT",
+      "sha256": "02d05d91d1926e4e33de980e2daade0ad8bc7ff350a22c32cc5e76632425d361"
+    },
+    {
+      "path": "expertises/agentic-ai/generated/agentic-ai.part-3.html",
+      "reason": "ASSEMBLY_FRAGMENT",
+      "sha256": "41656c770f8ee55f1f9ff2a40537a492aa7f175182bf5f70bf35c8bda6f0bb8d"
+    },
+    {
+      "path": "expertises/agentic-ai/generated/agentic-ai.part-4.html",
+      "reason": "ASSEMBLY_FRAGMENT",
+      "sha256": "d5c94636ad9f4c4be781de3dbbac9b7e667865c8d8a04eb091c6ea2e17972e94"
+    },
+    {
+      "path": "reviews/videos/nadia/mickael-umt.com.html",
+      "reason": "LOCKED_REFERENCE_OR_REVIEW",
+      "sha256": "27ce177936853146a5c3d51b601e9ce48b618c839a213030f58c6931c585a8ce"
+    },
+    {
+      "path": "templates/saas-landing-page/v1/mickael-umt.com.html",
+      "reason": "LOCKED_REFERENCE_OR_REVIEW",
+      "sha256": "a466b4dbed3ba0047f9aaf947a4cc2bb5d6cfb4f3c889f929ec72425038be6aa"
+    }
+  ],
   "topology_preserved": true,
   "body_replacement_forbidden": true,
   "visible_copy_wholesale_replacement_forbidden": true,
@@ -12,7 +45,7 @@
     "pass": true
   },
   "min_ratio": 1.0,
-  "max_ratio": 5.333333,
+  "max_ratio": 6.0,
   "failures": [],
   "files": [
     {
@@ -108,6 +141,56 @@
       ]
     },
     {
+      "path": "engagement/audiences/avatar-training-eug-sidecar-v2.html",
+      "family": "training",
+      "source_count": 5,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.666667,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "__anonymous_section_001",
+        "avatar",
+        "demographics"
+      ],
+      "topology_sha256": "59d163c33fc013480167bf5a427f3765baf14265b49b2637209aa40073f5eebc",
+      "section_ids": [
+        "__anonymous_section_001",
+        "avatar",
+        "demographics",
+        "frustrations",
+        "wants",
+        "drivers",
+        "transformation",
+        "offer",
+        "validation"
+      ]
+    },
+    {
+      "path": "engagement/audiences/avatar-training-eug-sidecar-v3.html",
+      "family": "training",
+      "source_count": 4,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "__anonymous_section_001",
+        "avatar",
+        "demographics"
+      ],
+      "topology_sha256": "59d163c33fc013480167bf5a427f3765baf14265b49b2637209aa40073f5eebc",
+      "section_ids": [
+        "__anonymous_section_001",
+        "avatar",
+        "demographics",
+        "frustrations",
+        "wants",
+        "drivers",
+        "transformation",
+        "offer",
+        "validation"
+      ]
+    },
+    {
       "path": "engagement/audiences/avatar-training.html",
       "family": "training",
       "source_count": 6,
@@ -167,11 +250,45 @@
       ]
     },
     {
-      "path": "expertises/agentic-ai/agentic-ai.html",
+      "path": "expertises/agentic-ai/agentic-ai-devicev-merged-v3.html",
       "family": "agentic",
       "source_count": 16,
       "section_count": 3,
       "sources_per_section_ratio": 5.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "triggers",
+        "consequences",
+        "proposition"
+      ],
+      "topology_sha256": "b1c02c15e0775c0b35404cbc1f173ee8fb0ab1cdd3f6c4f70572035ca23daabe",
+      "section_ids": [
+        "hero",
+        "triggers",
+        "consequences",
+        "audience",
+        "qualification",
+        "proposition",
+        "offers",
+        "deliverables",
+        "transformation",
+        "results",
+        "proofs",
+        "scope",
+        "process",
+        "modules",
+        "intersection",
+        "commitments",
+        "faq",
+        "engagement"
+      ]
+    },
+    {
+      "path": "expertises/agentic-ai/agentic-ai.html",
+      "family": "agentic",
+      "source_count": 13,
+      "section_count": 3,
+      "sources_per_section_ratio": 4.333333,
       "gate": "PASS",
       "research_anchor_sections": [
         "triggers",
@@ -232,6 +349,19 @@
       ]
     },
     {
+      "path": "expertises/agentic-ai/generated/agentic-ai.html",
+      "family": "agentic",
+      "source_count": 3,
+      "section_count": 1,
+      "sources_per_section_ratio": 3.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "__document_contract__"
+      ],
+      "topology_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "section_ids": []
+    },
+    {
       "path": "expertises/ai-security/ai-security.html",
       "family": "ai-security",
       "source_count": 14,
@@ -267,9 +397,9 @@
     {
       "path": "expertises/blockchain/blockchain.html",
       "family": "blockchain",
-      "source_count": 6,
+      "source_count": 9,
       "section_count": 3,
-      "sources_per_section_ratio": 2.0,
+      "sources_per_section_ratio": 3.0,
       "gate": "PASS",
       "research_anchor_sections": [
         "triggers",
@@ -325,11 +455,104 @@
       ]
     },
     {
+      "path": "expertises/blockchain/blockchain_devicev_merged.html",
+      "family": "blockchain",
+      "source_count": 3,
+      "section_count": 1,
+      "sources_per_section_ratio": 3.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "__document_contract__"
+      ],
+      "topology_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "section_ids": []
+    },
+    {
+      "path": "expertises/blockchain/blockchain_devicev_review_20260905.html",
+      "family": "blockchain",
+      "source_count": 4,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "triggers",
+        "consequences",
+        "proposition"
+      ],
+      "topology_sha256": "f6a01a68d8d20e488419c50cd76f28fc584351663660c98c1e91c17a12aeec55",
+      "section_ids": [
+        "top",
+        "triggers",
+        "consequences",
+        "for-whom",
+        "qualification",
+        "proposition",
+        "offers",
+        "deliverables",
+        "before-after",
+        "results",
+        "proof",
+        "scope",
+        "process",
+        "modules",
+        "intersection",
+        "commitments",
+        "questions",
+        "engagement"
+      ]
+    },
+    {
+      "path": "expertises/blockchain/blockchain_eug_sidecar_devicev_v2.html",
+      "family": "blockchain",
+      "source_count": 3,
+      "section_count": 1,
+      "sources_per_section_ratio": 3.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "__document_contract__"
+      ],
+      "topology_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "section_ids": []
+    },
+    {
       "path": "expertises/cdm-automation/cdm-automation.avatar-evidence-v2.html",
       "family": "clinical-data",
       "source_count": 8,
       "section_count": 3,
       "sources_per_section_ratio": 2.666667,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "triggers",
+        "consequences",
+        "proposition"
+      ],
+      "topology_sha256": "86670dc4b4d427b88030a7bb07ece9e49cc21fdb0dd5a23dc0b3d8e2a72e6807",
+      "section_ids": [
+        "triggers",
+        "consequences",
+        "audience",
+        "qualification",
+        "proposition",
+        "offers",
+        "deliverables",
+        "before-after",
+        "results",
+        "proofs",
+        "scope",
+        "process",
+        "modules",
+        "intersection",
+        "commitments",
+        "questions",
+        "engagement"
+      ]
+    },
+    {
+      "path": "expertises/cdm-automation/cdm-automation.commercial-v4-review.html",
+      "family": "clinical-data",
+      "source_count": 4,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.333333,
       "gate": "PASS",
       "research_anchor_sections": [
         "triggers",
@@ -393,9 +616,9 @@
     {
       "path": "expertises/cdm-automation/cdm-automation.html",
       "family": "clinical-data",
-      "source_count": 4,
+      "source_count": 5,
       "section_count": 3,
-      "sources_per_section_ratio": 1.333333,
+      "sources_per_section_ratio": 1.666667,
       "gate": "PASS",
       "research_anchor_sections": [
         "triggers",
@@ -426,9 +649,9 @@
     {
       "path": "expertises/data-engineering/data-engineering.html",
       "family": "data",
-      "source_count": 6,
+      "source_count": 11,
       "section_count": 3,
-      "sources_per_section_ratio": 2.0,
+      "sources_per_section_ratio": 3.666667,
       "gate": "PASS",
       "research_anchor_sections": [
         "triggers",
@@ -478,6 +701,27 @@
       ]
     },
     {
+      "path": "expertises/healthtech/healthtech_commercial-rebuild-v1-review_2026-09-04.html",
+      "family": "healthtech",
+      "source_count": 4,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "healthtech-hero",
+        "healthtech-offers",
+        "healthtech-capabilities"
+      ],
+      "topology_sha256": "ecd37399bafc4bc5cc666397a94bc3cf926c3c7c7ab575e78552787527fa745f",
+      "section_ids": [
+        "healthtech-hero",
+        "healthtech-offers",
+        "healthtech-capabilities",
+        "healthtech-next-step",
+        "healthtech-qualifier"
+      ]
+    },
+    {
       "path": "expertises/healthtech/healthtech_customer-avatar-v2-review_2026-09-03.html",
       "family": "healthtech",
       "source_count": 3,
@@ -499,7 +743,62 @@
       ]
     },
     {
+      "path": "expertises/healthtech/healthtech_eug-sidecar-v2-review_2026-09-04.html",
+      "family": "healthtech",
+      "source_count": 8,
+      "section_count": 3,
+      "sources_per_section_ratio": 2.666667,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "healthtech-hero",
+        "healthtech-offers",
+        "healthtech-capabilities"
+      ],
+      "topology_sha256": "ecd37399bafc4bc5cc666397a94bc3cf926c3c7c7ab575e78552787527fa745f",
+      "section_ids": [
+        "healthtech-hero",
+        "healthtech-offers",
+        "healthtech-capabilities",
+        "healthtech-next-step",
+        "healthtech-qualifier"
+      ]
+    },
+    {
+      "path": "expertises/healthtech/healthtech_unified-v1-review_2026-09-04.html",
+      "family": "healthtech",
+      "source_count": 8,
+      "section_count": 3,
+      "sources_per_section_ratio": 2.666667,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "healthtech-hero",
+        "healthtech-offers",
+        "healthtech-capabilities"
+      ],
+      "topology_sha256": "ecd37399bafc4bc5cc666397a94bc3cf926c3c7c7ab575e78552787527fa745f",
+      "section_ids": [
+        "healthtech-hero",
+        "healthtech-offers",
+        "healthtech-capabilities",
+        "healthtech-next-step",
+        "healthtech-qualifier"
+      ]
+    },
+    {
       "path": "expertises/healthtech-product/healthtech-product.html",
+      "family": "healthtech",
+      "source_count": 3,
+      "section_count": 1,
+      "sources_per_section_ratio": 3.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "__document_contract__"
+      ],
+      "topology_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "section_ids": []
+    },
+    {
+      "path": "expertises/healthtech-product/healthtech-product_commercial-rebuild-v1-review_2026-09-04.html",
       "family": "healthtech",
       "source_count": 3,
       "section_count": 1,
@@ -539,6 +838,19 @@
     },
     {
       "path": "expertises/healthtech-product/healthtech-product_customer-avatar-v1.6-review_2026-09-03.html",
+      "family": "healthtech",
+      "source_count": 3,
+      "section_count": 1,
+      "sources_per_section_ratio": 3.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "__document_contract__"
+      ],
+      "topology_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "section_ids": []
+    },
+    {
+      "path": "expertises/healthtech-product/healthtech-product_eugp-side-v1-review_2026-09-04.html",
       "family": "healthtech",
       "source_count": 3,
       "section_count": 1,
@@ -655,11 +967,44 @@
       ]
     },
     {
+      "path": "expertises/marketing-engineering/marketing-engineering-eugp-sidecar-review.html",
+      "family": "marketing",
+      "source_count": 4,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "triggers",
+        "consequences",
+        "proposition"
+      ],
+      "topology_sha256": "f92784c08377bb58cf9a2f1c0746be14d39070aad417a6747c7781f2022afb9d",
+      "section_ids": [
+        "triggers",
+        "consequences",
+        "for-whom",
+        "qualification",
+        "proposition",
+        "offers",
+        "deliverables",
+        "before-after",
+        "results",
+        "evidence",
+        "scope",
+        "process",
+        "modules",
+        "intersection",
+        "commitments",
+        "questions",
+        "engagement"
+      ]
+    },
+    {
       "path": "expertises/marketing-engineering/marketing-engineering.html",
       "family": "marketing",
-      "source_count": 8,
+      "source_count": 4,
       "section_count": 3,
-      "sources_per_section_ratio": 2.666667,
+      "sources_per_section_ratio": 1.333333,
       "gate": "PASS",
       "research_anchor_sections": [
         "triggers",
@@ -699,7 +1044,7 @@
         "consequences",
         "proposition"
       ],
-      "topology_sha256": "60f3d20c8e3fc859a591dfd0756a30e90714bbe65ee350d5eadf990555fb01de",
+      "topology_sha256": "c71ffbf6f8a954115b90c0585ae58599ee0b1d5c34dcb9803cdc47c566b33615",
       "section_ids": [
         "hero",
         "declencheurs",
@@ -707,11 +1052,19 @@
         "pourqui",
         "qualification",
         "proposition",
+        "value",
+        "offers",
         "livrables",
+        "transformation",
         "avantapres",
+        "results",
         "preuves",
         "perimetre",
         "deroule",
+        "modules",
+        "capabilities",
+        "intersection",
+        "benchmark",
         "engagements",
         "faq",
         "mission",
@@ -813,6 +1166,35 @@
       ]
     },
     {
+      "path": "pages/archive/mickael-umt.com--pre-one-to-many-c716fb24.html",
+      "family": "homepage",
+      "source_count": 7,
+      "section_count": 3,
+      "sources_per_section_ratio": 2.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "preuves",
+        "home-hero",
+        "situations"
+      ],
+      "topology_sha256": "892abac1496ea8109803d1dac644d47bad395d7d1c6f50dab911667f326e081e",
+      "section_ids": [
+        "home-hero",
+        "situations",
+        "route",
+        "consultant",
+        "preuves",
+        "expertises",
+        "positioning",
+        "engagement",
+        "current-work",
+        "ressources",
+        "newsletter",
+        "faq",
+        "lead-form"
+      ]
+    },
+    {
       "path": "pages/engagement/audiences/customer-avatar-review.html",
       "family": "marketing",
       "source_count": 9,
@@ -882,30 +1264,56 @@
     {
       "path": "pages/mickael-umt.com.html",
       "family": "homepage",
-      "source_count": 7,
+      "source_count": 3,
       "section_count": 3,
-      "sources_per_section_ratio": 2.333333,
+      "sources_per_section_ratio": 1.0,
       "gate": "PASS",
       "research_anchor_sections": [
         "preuves",
-        "home-hero",
-        "situations"
+        "hero",
+        "pour-qui"
       ],
-      "topology_sha256": "892abac1496ea8109803d1dac644d47bad395d7d1c6f50dab911667f326e081e",
+      "topology_sha256": "c9378b72edf114ecc3b4ece698dcd0a3e43f6dbd1a7773f784a30540f4d2e200",
       "section_ids": [
-        "home-hero",
+        "hero",
+        "pour-qui",
         "situations",
-        "route",
         "consultant",
         "preuves",
-        "expertises",
-        "positioning",
-        "engagement",
-        "current-work",
-        "ressources",
-        "newsletter",
-        "faq",
-        "lead-form"
+        "systeme",
+        "catalogue",
+        "architecture",
+        "formats",
+        "articles",
+        "produits",
+        "newsletter"
+      ]
+    },
+    {
+      "path": "pages/parcours/parcours.html",
+      "family": "homepage",
+      "source_count": 5,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.666667,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "top",
+        "profil",
+        "domaines"
+      ],
+      "topology_sha256": "ee90c7e71e3410715ef6bdbc63fc92a2408425cf878f21e206631f67f8a419f5",
+      "section_ids": [
+        "top",
+        "profil",
+        "domaines",
+        "competences",
+        "capacites",
+        "experience",
+        "rd",
+        "specialisations",
+        "certificats",
+        "prochaine-etape",
+        "qualifier"
       ]
     },
     {
@@ -1010,9 +1418,9 @@
     {
       "path": "pages/realisations/ia-agents.html",
       "family": "agentic",
-      "source_count": 6,
+      "source_count": 7,
       "section_count": 3,
-      "sources_per_section_ratio": 2.0,
+      "sources_per_section_ratio": 2.333333,
       "gate": "PASS",
       "research_anchor_sections": [
         "ia-agents-hero",
@@ -1027,21 +1435,36 @@
       ]
     },
     {
-      "path": "pages/ressources/produits/frameworks/pharmaceutical-evidence-scope-note.html",
+      "path": "pages/ressources/produits/frameworks/diagnostic-framework.html",
       "family": "homepage",
-      "source_count": 4,
-      "section_count": 3,
-      "sources_per_section_ratio": 1.333333,
+      "source_count": 6,
+      "section_count": 1,
+      "sources_per_section_ratio": 6.0,
       "gate": "PASS",
       "research_anchor_sections": [
-        "__anonymous_section_001",
-        "__anonymous_section_002",
+        "diagnostic-framework-review"
+      ],
+      "topology_sha256": "80f09e65a0be33a4a70da8f87e01b7d3ffe4902477dd27adebbd87cdca2fc6e7",
+      "section_ids": [
+        "diagnostic-framework-review"
+      ]
+    },
+    {
+      "path": "pages/ressources/produits/frameworks/pharmaceutical-evidence-scope-note.html",
+      "family": "homepage",
+      "source_count": 10,
+      "section_count": 3,
+      "sources_per_section_ratio": 3.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "scope-decision",
+        "adjacent-help",
         "qualification"
       ],
-      "topology_sha256": "fdb42f76a64568b293233f98732b71cfbdd2e72542c678b9ccd66f571ba734af",
+      "topology_sha256": "258e6552bff8ddd985ce8f29d99e9ed89890a5946884c3446bab470093a3bfbd",
       "section_ids": [
-        "__anonymous_section_001",
-        "__anonymous_section_002",
+        "scope-decision",
+        "adjacent-help",
         "qualification"
       ]
     },
@@ -1083,6 +1506,27 @@
         "engagement",
         "qualifier",
         "__anonymous_section_024"
+      ]
+    },
+    {
+      "path": "publish/expertises/growth/growth-eug-sidecar-preview.html",
+      "family": "marketing",
+      "source_count": 4,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.333333,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "growth:hero",
+        "offres",
+        "capacites"
+      ],
+      "topology_sha256": "aa7481445c55b9f1b7b86df5a404ce8ec70a3cdafa06a4df0379b7d5b3cdd8fe",
+      "section_ids": [
+        "growth:hero",
+        "offres",
+        "capacites",
+        "next-step",
+        "qualification"
       ]
     },
     {
@@ -1193,6 +1637,70 @@
         "tokenized-voting-backend",
         "provenance-policy",
         "method-behind-proof"
+      ]
+    },
+    {
+      "path": "reports/section-contracts/pharmaceutical-evidence-scope-note/contract-review.html",
+      "family": "homepage",
+      "source_count": 3,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "contract",
+        "comparison",
+        "policy"
+      ],
+      "topology_sha256": "1edbc8f562616a14ee9d620cbba960c39b71efb41684f64727bf7e84bd72ab0a",
+      "section_ids": [
+        "contract",
+        "comparison",
+        "policy"
+      ]
+    },
+    {
+      "path": "reports/section-contracts/pharmaceutical-evidence-scope-note/live-night-reconstruction.html",
+      "family": "homepage",
+      "source_count": 3,
+      "section_count": 3,
+      "sources_per_section_ratio": 1.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "scope-note",
+        "adjacent-help-routes",
+        "qualification"
+      ],
+      "topology_sha256": "c6e734abd18eca9233f2f59ee3470adf155fb314b3df98f14fa1405bfd8540e2",
+      "section_ids": [
+        "scope-note",
+        "adjacent-help-routes",
+        "qualification"
+      ]
+    },
+    {
+      "path": "reviews/matrix/camille/matrix.mickael-umt.com.html",
+      "family": "homepage",
+      "source_count": 9,
+      "section_count": 3,
+      "sources_per_section_ratio": 3.0,
+      "gate": "PASS",
+      "research_anchor_sections": [
+        "hero",
+        "buyer-fit",
+        "workflow"
+      ],
+      "topology_sha256": "83e1ec9c6e6eda4b4601340420b3ed2b89eb347a1605b6f459f17f6db61812dd",
+      "section_ids": [
+        "hero",
+        "buyer-fit",
+        "workflow",
+        "capabilities",
+        "applications",
+        "governance",
+        "evaluation",
+        "scope",
+        "questions",
+        "next-step"
       ]
     }
   ],

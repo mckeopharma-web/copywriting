@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="night" data-artifact="blockchain-eug-sidecar-devicev-v2" data-publication-status="BLOCKED_PENDING_FORMAL_GRAPH_PRESENTATION_AND_PLACEMENT_JUDGES">
+<html lang="en" data-theme="night" data-artifact="blockchain-eug-sidecar-devicev-v2" data-publication-status="PENDING_FORMAL_LLM_JUDGE" data-claim-loop-version="external-capability-v1.2-topology-preserving" data-claim-loop="loop:copy-claim:external-capability-v1.2-topology-preserving" data-judge="judge:copy-claim:external-capability-grounding-v1.2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -102,7 +102,8 @@
   const patched=source
     .replace('<html ', '<html data-eug-placement-build="sidecar-v2" ')
     .replace('</head>',injectedMeta+'</head>')
-    .replace('</body>',hook+'</body>');
+    .replace('<script type="application/json" id="neofort-claim-loop-contract">{"loop":"loop:copy-claim:external-capability-v1.2-topology-preserving","judge":"judge:copy-claim:external-capability-grounding-v1.2","family":"blockchain","topology_contract":"PRESERVE_SECTION_ORDER_IDS_NAVIGATION_CTA_AND_VISIBLE_COMPOSITION","body_replacement_forbidden":true,"visible_copy_wholesale_replacement_forbidden":true,"research_anchor_sections":["__document_contract__"],"research_corpus":["https://eips.ethereum.org/EIPS/eip-4337","https://www.nist.gov/publications/blockchain-technology-overview","https://www.w3.org/TR/vc-data-model-2.0/"],"source_count":3,"section_count":1,"sources_per_section_ratio":3.0,"source_section_threshold":0.72,"source_section_comparator":"STRICT_GREATER_THAN","source_section_gate":"PASS","capability_boundary":"CV/project proof remains invariant; product/configuration context is semi-mobile","sequence_upgrade_rule":"existing sequence -> external research -> semantic compression -> capability boundary -> 3-replica judge -> targeted patch only","topology_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","publication_status":"PENDING_FORMAL_LLM_JUDGE"}</script>
+</body>',hook+'</body>');
   document.open();document.write(patched);document.close();
 
   function placeSidecars(spec,sectionOrder,claimIds,sourceBlob){

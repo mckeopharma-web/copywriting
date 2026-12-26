@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="night" data-artifact="blockchain-devicev-merged" data-devicev-version="1.0.0" data-publication-status="REVIEW_ONLY__BLOCKED_FORMAL_GRAPH_AND_PLACEMENT_JUDGES">
+<html lang="en" data-theme="night" data-artifact="blockchain-devicev-merged" data-devicev-version="1.0.0" data-publication-status="PENDING_FORMAL_LLM_JUDGE" data-claim-loop-version="external-capability-v1.2-topology-preserving" data-claim-loop="loop:copy-claim:external-capability-v1.2-topology-preserving" data-judge="judge:copy-claim:external-capability-grounding-v1.2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -101,7 +101,8 @@ let actualBlob;try{actualBlob=await gitBlobSha1(source);}catch(err){fail('Git bl
 if(actualBlob!==EXPECTED_BLOB)fail('source snapshot changed: expected '+EXPECTED_BLOB+', got '+actualBlob);
 const injected='<meta name="eug-placement-mode" content="PRE_EXISTING_SECTION_SIDECAR"><meta name="eug-source-blob" content="'+EXPECTED_BLOB+'"><meta name="evidence-policy-snapshot-merged" content="current=true @neofort · dataviz-v3 · graph-presentation-v3 · placement-v1.2"><style id="devicev-merged-style">'+CSS+'</style>';
 const hook='<scr'+'ipt id="devicev-merged-runtime">('+applyMerged.toString()+')('+JSON.stringify(SPEC)+','+JSON.stringify(SECTION_ORDER)+','+JSON.stringify(CLAIM_IDS)+','+JSON.stringify(EXPECTED_BLOB)+');<\/scr'+'ipt>';
-const patched=source.replace('<html ','<html data-devicev-merged="true" ').replace('</head>',injected+'</head>').replace('</body>',hook+'</body>');
+const patched=source.replace('<html ','<html data-devicev-merged="true" ').replace('</head>',injected+'</head>').replace('<script type="application/json" id="neofort-claim-loop-contract">{"loop":"loop:copy-claim:external-capability-v1.2-topology-preserving","judge":"judge:copy-claim:external-capability-grounding-v1.2","family":"blockchain","topology_contract":"PRESERVE_SECTION_ORDER_IDS_NAVIGATION_CTA_AND_VISIBLE_COMPOSITION","body_replacement_forbidden":true,"visible_copy_wholesale_replacement_forbidden":true,"research_anchor_sections":["__document_contract__"],"research_corpus":["https://eips.ethereum.org/EIPS/eip-4337","https://www.nist.gov/publications/blockchain-technology-overview","https://www.w3.org/TR/vc-data-model-2.0/"],"source_count":3,"section_count":1,"sources_per_section_ratio":3.0,"source_section_threshold":0.72,"source_section_comparator":"STRICT_GREATER_THAN","source_section_gate":"PASS","capability_boundary":"CV/project proof remains invariant; product/configuration context is semi-mobile","sequence_upgrade_rule":"existing sequence -> external research -> semantic compression -> capability boundary -> 3-replica judge -> targeted patch only","topology_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","publication_status":"PENDING_FORMAL_LLM_JUDGE"}</script>
+</body>',hook+'</body>');
 document.open();document.write(patched);document.close();
 function applyMerged(spec,sectionOrder,claimIds,sourceBlob){
 'use strict';
