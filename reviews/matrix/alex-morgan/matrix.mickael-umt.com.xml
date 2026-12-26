@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DEVICEVReview version="1.0.0" date="2026-12-26" status="BLOCKED_PUBLICATION" publicationAllowed="false" subdomain="matrix.mickael-umt.com">
+  <Subject product="Matrix Seat" offerCode="UMT-MATRIX-SEAT" buyer="Multi-client independent consultant / fractional CTO" avatar="Alex Morgan" avatarStatus="REVIEW_ONLY" language="en" target="https://mickael-umt.com/ressources/produits/applications/matrix-seat/" routeStatus="PROPOSED_NOT_LIVE" avatarRevision="2f8f0dde2c18d43fecb6b75597f025dfa7d9125b" avatarPath="avatars/matrix/v2/matrix-seat.json" />
+  <Architecture id="architecture:saas-landing-page:v1" revision="8209fc3c464a9675bb4c3f0f332a944904087a4c" referenceSha256="a466b4dbed3ba0047f9aaf947a4cc2bb5d6cfb4f3c889f929ec72425038be6aa" sectionCount="10" status="STRUCTURE_PASS_ONLY" />
+  <PolicyResolution source="NeoFort" filter="current=true" status="RESOLVED_NOT_FULLY_EXECUTED" snapshot="matrix.mickael-umt.com.policy-snapshot.json" />
+  <CommercialBinding status="BLOCKED" reason="No current canonical Matrix Seat ConsultingOffer or BuyerRole detected in NeoFort; public catalogue returned not found." />
+  <ProductRequirements status="PROPOSED_REVIEW_ONLY">
+    <JobToBeDone>Find and organize compatible authorized client conversations without repeatedly switching messaging tools.</JobToBeDone>
+    <PilotScope namedUsers="1" authorizedTestBridges="1" confidentialClientRecords="excluded" status="PLANNED" />
+    <DraftPricing currency="EUR" vat="excluded" monthly="15" yearlyPrepaid="180" creditsMonthly="100" rollover="false" status="PLANNED_NOT_LIVE" />
+    <WTPTest minMonthly="9" maxMonthly="19" currency="EUR" targetConsultants="10" status="PLANNED" />
+    <PilotMetric variable="non_billable_time" unit="minutes" baseline="REQUIRED" pilot="REQUIRED" currentValue="MISSING_EVIDENCE" />
+    <PilotMetric variable="setup_time" unit="minutes" baseline="REQUIRED" pilot="REQUIRED" currentValue="MISSING_EVIDENCE" />
+    <PilotMetric variable="correct_retrieval" unit="count / eligible requests" baseline="REQUIRED" pilot="REQUIRED" currentValue="MISSING_EVIDENCE" />
+    <PilotMetric variable="missed_messages" unit="count / eligible test messages" baseline="REQUIRED" pilot="REQUIRED" currentValue="MISSING_EVIDENCE" />
+    <PilotMetric variable="bridge_availability" unit="measured observation window" baseline="REQUIRED" pilot="REQUIRED" currentValue="MISSING_EVIDENCE" />
+    <PilotMetric variable="price_acceptance" unit="explicit acceptance or rejection" baseline="REQUIRED" pilot="REQUIRED" currentValue="MISSING_EVIDENCE" />
+    <Dependency status="TO_VERIFY">client administrator permissions</Dependency>
+    <Dependency status="TO_VERIFY">per-client access separation</Dependency>
+    <Dependency status="TO_VERIFY">room history and encryption verification</Dependency>
+    <Dependency status="TO_VERIFY">retention and deletion controls</Dependency>
+    <Dependency status="TO_VERIFY">origin service bridge terms</Dependency>
+    <Dependency status="TO_VERIFY">credit entitlement definition</Dependency>
+    <Dependency status="TO_VERIFY">cost-to-serve and support readiness</Dependency>
+  </ProductRequirements>
+  <JudgeExecution temperature="0" top_p="1" replicasRequired="3" replicasCompleted="0" status="NOT_EXECUTED" reason="Airflow discovery connection timed out; NeoFort only exposes policy/query access." />
+  <Research currentEUCorpus="188" currentEUGCorpus="52" currentEUScreened="80" currentEUGScreened="30" webDiscoveryLeads="119" arxivDiscoveryLeads="43" graphSourceLeads="30" admittedEU="0" admittedEUG="0" docReferences="14" docReferenceSections="9" />
+  <Gates>
+    <Gate name="deterministic_structure" status="PASS" />
+    <Gate name="evidence_preflight" status="BLOCKED_PRECHECK" />
+    <Gate name="factfulness" status="NOT_RUN" />
+    <Gate name="specialist_judges" status="NOT_RUN" />
+    <Gate name="agent_exploitability" status="NOT_GRANTED" />
+    <Gate name="semantic_entailment" status="NOT_RUN" />
+    <Gate name="placement" status="NOT_RUN" />
+    <Gate name="presentation" status="NOT_RUN" />
+    <Gate name="xpath_documentation_reference" status="PASS_STATIC_ONLY" />
+    <Gate name="xpath_admitted_claim" status="NOT_APPLICABLE_NO_ADMITTED_CLAIMS" />
+    <Gate name="visual_render" status="BLOCKED_RENDERER" />
+    <Gate name="publication" status="BLOCKED" />
+  </Gates>
+  <DocumentationReferences status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU">
+    <Reference id="D1" section="hero" xpath="//*[@id=&quot;claim-D1&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix" sourceSha256="956a72af8b35bcf74237a3571651f42d538d277972c9f8cb808d07ad6ce9c504" boundary="Documentation only; no independently verified uptime, customer deployment or outcome.">The existing private workspace uses self-hosted Element and Synapse.</Reference>
+    <Reference id="D2" section="buyer-fit" xpath="//*[@id=&quot;claim-D2&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/faq" sourceSha256="9fda37d671ba277fcc68a4016f6e4338ee55a3872db9f3aa34a0e874bd02f3dd" boundary="Current documented procedure; no approval turnaround or external subscription availability.">Accounts on the existing Matrix instance are created by its administrator.</Reference>
+    <Reference id="D3" section="workflow" xpath="//*[@id=&quot;claim-D3&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix" sourceSha256="956a72af8b35bcf74237a3571651f42d538d277972c9f8cb808d07ad6ce9c504" boundary="Not a live compatibility certificate. Availability, permission, service terms and setup must be checked.">Matrix documentation describes possible bridges for WhatsApp, Signal, Messenger, Slack and Google Chat; each depends on its originating service.</Reference>
+    <Reference id="D4" section="workflow" xpath="//*[@id=&quot;claim-D4&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/salons" sourceSha256="9ce6d5c9b1d1523e5224f25ac4ed426e403f2ac8de83729eaaa114db923f0852" boundary="Supports room organization only; not tenant isolation.">Matrix spaces group rooms; a room can serve a particular conversation topic.</Reference>
+    <Reference id="D5" section="capabilities" xpath="//*[@id=&quot;claim-D5&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/messages" sourceSha256="6bf404833a1191203e6ac15620ace6bd78ee8e980b4be447e92bcd669d976ff6" boundary="Does not guarantee all histories are present, indexed, decryptable or retrievable.">The documented Element workflow uses Ctrl+K to find rooms, people, spaces and messages.</Reference>
+    <Reference id="D6" section="capabilities" xpath="//*[@id=&quot;claim-D6&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/messages" sourceSha256="6bf404833a1191203e6ac15620ace6bd78ee8e980b4be447e92bcd669d976ff6" boundary="Feature description, not a measured improvement.">Messages support replies in threads, reactions, pins and attachments.</Reference>
+    <Reference id="D7" section="capabilities" xpath="//*[@id=&quot;claim-D7&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/reglages" sourceSha256="2b328acd126f9d20bb586ab123a910a1fccc2869d43cb27bd4f247370f524da0" boundary="Does not establish delivery reliability or reduced interruptions.">Notification settings include sound, enabled or disabled alerts, per conversation type and keywords.</Reference>
+    <Reference id="D8" section="applications" xpath="//*[@id=&quot;claim-D8&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/messages" sourceSha256="6bf404833a1191203e6ac15620ace6bd78ee8e980b4be447e92bcd669d976ff6" boundary="A pin is not a permanent archive or evidence of retrieval success.">pins can keep an important message visible.</Reference>
+    <Reference id="D9" section="governance" xpath="//*[@id=&quot;claim-D9&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/salons" sourceSha256="9ce6d5c9b1d1523e5224f25ac4ed426e403f2ac8de83729eaaa114db923f0852" boundary="No assertion of cross-client isolation; check the actual room setting.">Invited members may be able to read past messages depending on the room history settings.</Reference>
+    <Reference id="D10" section="governance" xpath="//*[@id=&quot;claim-D10&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/faq" sourceSha256="9fda37d671ba277fcc68a4016f6e4338ee55a3872db9f3aa34a0e874bd02f3dd" boundary="No promise of end-to-end encryption across bridges or certification.">Encryption depends on the room. A bridge reads messages to relay them between services.</Reference>
+    <Reference id="D11" section="governance" xpath="//*[@id=&quot;claim-D11&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/securite" sourceSha256="e22fb1c9f5a60dc1e1c9e276c45613fd4b27cb07ae7dc72b86827480c7d06761" boundary="No guarantee that all messages or keys can be recovered.">The documented device-verification and recovery-key process helps restore access to encrypted history; verify it in the test setup.</Reference>
+    <Reference id="D12" section="evaluation" xpath="//*[@id=&quot;claim-D12&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/depannage" sourceSha256="c4ef5c5eb1c23b4a302950706dbd38279bb7462de5d70ded818b9b475e77afea" boundary="No observed reliability rate or setup time.">The troubleshooting guide identifies expired source-service sessions as one potential cause of interrupted relay.</Reference>
+    <Reference id="D13" section="scope" xpath="//*[@id=&quot;claim-D13&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/prise-en-main" sourceSha256="c09e357fbf852cc30613306fa64aed200b45867fdfea66b2d1d89413c139f6f5" boundary="Access is private, not proof of purchase or a service-level commitment.">The existing instance requires an authorized address.</Reference>
+    <Reference id="D14" section="questions" xpath="//*[@id=&quot;claim-D14&quot;]" matchCount="1" source="https://docs.mickael-umt.com/docs/plateforme/matrix/faq" sourceSha256="9fda37d671ba277fcc68a4016f6e4338ee55a3872db9f3aa34a0e874bd02f3dd" boundary="No device-specific compatibility guarantee.">Matrix has mobile clients, but this instance’s mobile access depends on authorized addresses and server configuration.</Reference>
+  </DocumentationReferences>
+  <GraphSlots rendered="0" status="BLOCKED">
+    <Graph id="MS-QGEU-CAND-01" slot="G01" section="buyer-fit" xpath="//*[@data-graph-slot=&quot;G01&quot;]" candidatePoints="27" status="QUARANTINED_REVIEW_ONLY" />
+    <Graph id="MS-QGEU-CAND-02" slot="G02" section="workflow" xpath="//*[@data-graph-slot=&quot;G02&quot;]" candidatePoints="6" status="QUARANTINED_REVIEW_ONLY" />
+    <Graph id="MS-QGEU-CAND-03" slot="G03" section="applications" xpath="//*[@data-graph-slot=&quot;G03&quot;]" candidatePoints="0" status="QUARANTINED_REVIEW_ONLY" />
+    <Graph id="MS-QGEU-CAND-04" slot="G04" section="evaluation" xpath="//*[@data-graph-slot=&quot;G04&quot;]" candidatePoints="0" status="QUARANTINED_REVIEW_ONLY" />
+  </GraphSlots>
+  <PRDDiff status="DEFERRED_USER_SATISFACTION_REQUIRED" />
+  <Decision finalPass="false" publish="false" reviewPersistence="true" requestedEUPlacement="9" requestedEUGPlacement="4" actualAdmittedEUPlacement="0" actualAdmittedEUGPlacement="0">Review assets only. First-party citations are documentation, not EvidenceUnit admission. No quantitative graph or public marketing claim may be published under DEVICEV.</Decision>
+</DEVICEVReview>

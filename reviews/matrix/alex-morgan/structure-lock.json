@@ -1,0 +1,849 @@
+{
+  "mode": "CREATE_FROM_CANONICAL_TEMPLATE_REVIEW_ONLY",
+  "target_url": "https://mickael-umt.com/ressources/produits/applications/matrix-seat/",
+  "target_route_status": "PROPOSED_NOT_LIVE",
+  "reference_identity": "architecture:saas-landing-page:v1",
+  "reference_revision": "8209fc3c464a9675bb4c3f0f332a944904087a4c",
+  "reference_blob_sha": "f94501e6023be043fd47fad83e4c1f39815bad5e",
+  "reference_html_sha256": "a466b4dbed3ba0047f9aaf947a4cc2bb5d6cfb4f3c889f929ec72425038be6aa",
+  "SC0": 10,
+  "structure_sha256": "e1008b5ecfd116fc7ace42c3e8f6f9e443fd8ff8c7855a8d4ba590fc27ceea23",
+  "structure_extractor_version": "1.0.0",
+  "sections": [
+    {
+      "id": "hero",
+      "role": "product_outcome_and_primary_cta",
+      "major_components": [
+        "section-heading",
+        "conversion",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "hero-references",
+      "graph_slot": null,
+      "cta_slots": [
+        "hero-primary",
+        "hero-secondary"
+      ],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "conversion",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "conversion",
+            null
+          ],
+          [
+            "a",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "conversion",
+            null
+          ],
+          [
+            "a",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "buyer-fit",
+      "role": "buyer_context_and_qualification",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "buyer-fit-references",
+      "graph_slot": "G01",
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "workflow",
+      "role": "mechanism_and_deliverables",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "workflow-references",
+      "graph_slot": "G02",
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "capabilities",
+      "role": "product_capabilities_and_controls",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "capabilities-references",
+      "graph_slot": null,
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "applications",
+      "role": "use_cases_and_job_to_be_done",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "applications-references",
+      "graph_slot": "G03",
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "governance",
+      "role": "permission_security_and_dependency_boundaries",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "governance-references",
+      "graph_slot": null,
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "evaluation",
+      "role": "pilot_acceptance_and_evaluation",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "evaluation-references",
+      "graph_slot": "G04",
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "scope",
+      "role": "commercial_scope_and_limits",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "scope-references",
+      "graph_slot": null,
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "questions",
+      "role": "purchase_objections_and_faq",
+      "major_components": [
+        "section-heading",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "questions-references",
+      "graph_slot": null,
+      "cta_slots": [],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "next-step",
+      "role": "next_step_and_cta",
+      "major_components": [
+        "section-heading",
+        "conversion",
+        "three-column-cards",
+        "card-1",
+        "card-2",
+        "card-3"
+      ],
+      "evidence_slot": "next-step-references",
+      "graph_slot": null,
+      "cta_slots": [
+        "next-step-primary",
+        "next-step-secondary"
+      ],
+      "hierarchy": [
+        [
+          [
+            "div",
+            "section-heading",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "conversion",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "conversion",
+            null
+          ],
+          [
+            "a",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "conversion",
+            null
+          ],
+          [
+            "a",
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-1",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-2",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            "three-column-cards",
+            null
+          ],
+          [
+            "article",
+            "card-3",
+            null
+          ]
+        ],
+        [
+          [
+            "div",
+            null,
+            null
+          ]
+        ]
+      ]
+    }
+  ],
+  "navigation": [
+    "#workflow",
+    "#capabilities",
+    "#governance",
+    "#questions"
+  ],
+  "header_cta": "header-docs"
+}

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<devicev_preflight date="2026-12-26" result="REVIEW_ONLY_PUBLICATION_BLOCKED" publication_allowed="false">
+  <structure status="PASS" checks="8/8" section_count="10" candidate_sha256="b12a63fb6c6991b30f76099bb7f93f9b16a6ea256fbb678dd036838df0ed7bc0" validator="scripts/validate_saas_landing_structure.py" contract="contracts/saas-landing-page-v1.json" />
+  <documentation_references count="14" sections="9" xpath_unique="14/14" status="DOCUMENTATION_ONLY_NOT_ADMITTED_EU" />
+  <research current_eu_screened="80" current_eug_screened="30" web_discovery_leads="119" arxiv_leads="43" graph_source_leads="30" candidate_graphs="4" graph_candidates_with_reported_values="2" admitted_eu="0" admitted_eug="0" />
+  <formal_judging status="NOT_EXECUTED" replicas_required="3" replicas_completed="0" temperature="0" top_p="1" />
+  <commercial_binding status="BLOCKED" reason="No current canonical offer or buyer binding found" />
+  <visual_qa status="BLOCKED_RENDERER" reason="Chromium binary is missing, browser launch failed; no visual certification." />
+  <placements eu_minimum="9" eug_minimum="4" admitted_eu="0" admitted_eug="0" status="BLOCKED" />
+  <Artifacts>
+    <File path="matrix.mickael-umt.com.evidence-candidates.json" sha256="8782df88dceaac5caf75b8e406267bbb690da2d9fc22d6bab7cb910c87d5c51c" />
+    <File path="matrix.mickael-umt.com.graph-candidates.json" sha256="e3a1a5f87c74fda42c2fedc3fc5e092c2eb1b64a066d96d28f4007a3088b6533" />
+    <File path="matrix.mickael-umt.com.html" sha256="b12a63fb6c6991b30f76099bb7f93f9b16a6ea256fbb678dd036838df0ed7bc0" />
+    <File path="matrix.mickael-umt.com.neofort-screen.json" sha256="27642426974644deb263e2156a6c962c9f47120fdffdcc28240274b95e6e4919" />
+    <File path="matrix.mickael-umt.com.policy-snapshot.json" sha256="1de86e82befb327671c5b12c4d51be14a95887dd60e9fae69b5b90562a609579" />
+    <File path="matrix.mickael-umt.com.references.json" sha256="93666c1a6325a26727ffd1966e544917b734f3441118640e76dce941e8148066" />
+    <File path="matrix.mickael-umt.com.research.json" sha256="d8f8852e98ddbcb2998950cfc50d5ede96e126f76b8e8f2d83c4650f8f005dcc" />
+    <File path="matrix.mickael-umt.com.sources.json" sha256="29df6f868804024395b6b35ce63ba96aeeb61295293b40673827e1247152f963" />
+    <File path="matrix.mickael-umt.com.xml" sha256="1d56e0bd62a7ddf693d8c44fe8e460af91c02498f7c79dd9fb92f00033212639" />
+    <File path="structure-lock.json" sha256="3e08993b7bd45afbedeeecc9a092adafd49e1a2fb79dd4dcc3de75df82ae8f98" />
+    <File path="structure-validation.json" sha256="ac2f3d23ceaadac2be4dc1a7bb144bf19a49319cf71a903e4d13183282e9e230" />
+    <File path="visual-qa.json" sha256="d01916aa716a2b5b8d050665d9a6be0725a62fcd23ca6e24b5a7f4e0c886d460" />
+  </Artifacts>
+  <final_decision final_pass="false" review_only="true" publication="BLOCKED" agent_exploitability="NOT_GRANTED" />
+</devicev_preflight>

@@ -1,0 +1,5 @@
+{
+  "status": "BLOCKED_RENDERER",
+  "reason": "Playwright executable wrapper exists but /usr/lib/chromium/chromium absent; failed browser launch. No visual or interaction PASS asserted. Static DOM anchor/structure validation passed.",
+  "rendered": false
+}
