@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DEVICEVReviewCorrection version="2" date="2026-12-26" status="REVIEW_ONLY_BLOCKED">
+  <PreviousReview revision="af81e011e3d4757a230d5eccad11858bebda1c12" />
+  <WorkflowCorrection revision="2dcee1c92b3d6085437530a44fc0d6bae777f0b4" run="51984541598" status="SUCCESS" />
+  <SourceMaterialization mode="EXTRACTED" ready="6" partial="1" hashScope="STRUCTURED_EXTRACT_NOT_ORIGINAL_DOCUMENT" />
+  <EvidenceCandidates total="12" sourceExtractReady="10" abstractOnly="2" admitted="0" />
+  <GraphCandidates total="4" dataChecks="PASS" canonicalQualityGate="NOT_RUN" admitted="0" render="BLOCKED" />
+  <Judges temperature="0" top_p="1" requiredReplicas="3" completeReplicas="0" status="BLOCKED" reason="Airflow error and timeout; exact model and machine-resolvable schema not resolved; applicability stale pointers require canonical resolution." />
+  <Decision publication="BLOCKED" finalPass="false" htmlChanged="false" prdDiff="DEFERRED_USER_SATISFACTION" />
+  <File name="eu-candidates.json" sha256="17bda93b726968302967fe4723686c00150df0934b340c846602673528402644" />
+  <File name="graph-candidates.json" sha256="ccc563217895f26b0f4d24832de605c12b6a859ca1b806134949591486904256" />
+  <File name="judge-execution-manifest.json" sha256="d5e177e486cab617044974c691ee4f5f191928c2cd985577ee8055202908b6ab" />
+  <File name="neofort-current-policies.json" sha256="472a0ade767a75bd26f60a8169c2d40a7d1fbdc6eeaab98ebe15c167486bc39e" />
+  <File name="preflight-correction.json" sha256="64c39eeec0036afb41e396babd1f748287981f4c91f01b22f5346ae7cf863abe" />
+  <File name="source-snapshots.json" sha256="b497bc872a4bbcf1fb46e43493cc5768e1fb4a0ba4be42f3a6452246b3e012cd" />
+</DEVICEVReviewCorrection>

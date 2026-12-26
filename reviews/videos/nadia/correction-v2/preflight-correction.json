@@ -1,0 +1,146 @@
+{
+  "status": "PARTIAL_PREFLIGHT_NOT_DEVICEV_PASS",
+  "source_artifacts": 7,
+  "ready_source_extracts": 6,
+  "partial_source_extracts": 1,
+  "eu_checks": [
+    {
+      "id": "C01",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C02",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C03",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C04",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C05",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C06",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C07",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C08",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C09",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "BLOCKED_ABSTRACT_ONLY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C10",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "BLOCKED_ABSTRACT_ONLY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C11",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    },
+    {
+      "id": "C12",
+      "fields_complete": true,
+      "exact_value_match": true,
+      "hash_matches": true,
+      "source_readiness": "SOURCE_EXTRACT_READY",
+      "canonical_preflight": "NOT_EXECUTED"
+    }
+  ],
+  "graph_checks": [
+    {
+      "id": "G01",
+      "points": 8,
+      "all_points_bound_to_extract": true,
+      "exactly_one_hidden_slot": true,
+      "explicit_ordering_and_statistics_metadata": true,
+      "canonical_graph_quality_gate": "NOT_RUN",
+      "official_placement": "BLOCKED"
+    },
+    {
+      "id": "G02",
+      "points": 6,
+      "all_points_bound_to_extract": true,
+      "exactly_one_hidden_slot": true,
+      "explicit_ordering_and_statistics_metadata": true,
+      "canonical_graph_quality_gate": "NOT_RUN",
+      "official_placement": "BLOCKED"
+    },
+    {
+      "id": "G03",
+      "points": 7,
+      "all_points_bound_to_extract": true,
+      "exactly_one_hidden_slot": true,
+      "explicit_ordering_and_statistics_metadata": true,
+      "canonical_graph_quality_gate": "NOT_RUN",
+      "official_placement": "BLOCKED"
+    },
+    {
+      "id": "G04",
+      "points": 5,
+      "all_points_bound_to_extract": true,
+      "exactly_one_hidden_slot": true,
+      "explicit_ordering_and_statistics_metadata": true,
+      "canonical_graph_quality_gate": "NOT_RUN",
+      "official_placement": "BLOCKED"
+    }
+  ],
+  "admitted_eu": 0,
+  "admitted_eug": 0,
+  "publication": "BLOCKED",
+  "scope": "Local deterministic validations of extracted numeric values, field completeness, hash identity, explicit graph encoding and hidden slot existence only. Not a canonical NeoFort deterministic preflight, GraphQualityGate, judge verdict or publication approval."
+}

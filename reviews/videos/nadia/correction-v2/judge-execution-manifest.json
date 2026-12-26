@@ -1,0 +1,106 @@
+{
+  "status": "BLOCKED_FORMAL_RUNNER_UNAVAILABLE",
+  "runner_check": {
+    "airflow_health": "INTERNAL_ERROR",
+    "airflow_discovery": "CONNECTION_TIMED_OUT"
+  },
+  "replicas_required": 3,
+  "temperature": 0,
+  "top_p": 1,
+  "aggregation": {
+    "boolean": "AND",
+    "scores": "MIN",
+    "classification": "UNANIMOUS_ELSE_BLOCK"
+  },
+  "source_input_sha256": "1ef5e224469c5c1b50bcb513fa9ee6de42e56eaf5a07059e2b17195380e27bd6",
+  "candidate_input_sha256": "dcac75102d3ad9b7162f690b5ca0c93475ff9d695c7d63e9fd361e13eb5d63aa",
+  "graph_input_sha256": "712ee56a9c62a7166d92ce06f0d828413da1d34d14b4770392f2bd94b155e7c5",
+  "policy_snapshot_sha256": "4ef3d98cdc0b7b9f4cd30d3ec2f195a6d82d1645fcb6c81f4708eca0054fed81",
+  "judge_inputs": [
+    {
+      "judge_id": "judge:evidence-unit:programmability-performance-v1",
+      "judge_policy_sha256": "9611a32b6b5e794d5c7b74c051e56ae851f9d463eea8863134f4fdb9ff310284",
+      "prompt_id": "prompt:evidence-unit:programmability-performance-v1",
+      "prompt_sha256": "b72580c445a01271c4f208e7e36f7080018cf6a6201c2d4c5adbdbc10b602d5a",
+      "output_contract_sha256": null,
+      "formal_json_schema_artifact": null,
+      "strict_schema_status": "NOT_RESOLVED",
+      "model_snapshot": null,
+      "replicas_completed": 0
+    },
+    {
+      "judge_id": "judge:evidence-unit:champion-v2",
+      "judge_policy_sha256": "e3ed0f23f506ab19bffd569661f9aff309e29bbb6781fcf2fab15031e1bd91fb",
+      "prompt_id": "prompt:evidence-unit:dominant-research-v2",
+      "prompt_sha256": "6e61c81c64eb601dd0688693dce31749f73a673ec42497eb6a5b744691269aed",
+      "output_contract_sha256": "300be20f9bfc55531c28673472b704276254666a8d6df1b7a1b567315cdc313d",
+      "formal_json_schema_artifact": null,
+      "strict_schema_status": "NOT_RESOLVED",
+      "model_snapshot": null,
+      "replicas_completed": 0
+    },
+    {
+      "judge_id": "judge:evidence-unit:macro-market-v1",
+      "judge_policy_sha256": "647820ea4b384e15c663b0f4f5940c1382d9d779354fc110cd766112c0597fe7",
+      "prompt_id": "prompt:evidence-unit:macro-market-v1",
+      "prompt_sha256": "5449a8475d554d8e678daf383b44b697cfc5947be7e43984736aad333dfdc552",
+      "output_contract_sha256": "d3f0ee6cce6281460ed3cff47bd119e6f60ddf48f5efb8d416a82cae867c0ae8",
+      "formal_json_schema_artifact": null,
+      "strict_schema_status": "NOT_RESOLVED",
+      "model_snapshot": null,
+      "replicas_completed": 0
+    },
+    {
+      "judge_id": "judge:evidence-unit:programmability-decision-value-v1",
+      "judge_policy_sha256": "19c8982cf1f7bc048546b972b1fa024d3db3a7c0d2f6fa33d184271959f4a2e0",
+      "prompt_id": "prompt:evidence-unit:programmability-decision-value-v1",
+      "prompt_sha256": "184b5400df1b4aa6306f4308b6b78863403029e60df53d660b3ac3ec2f387699",
+      "output_contract_sha256": null,
+      "formal_json_schema_artifact": null,
+      "strict_schema_status": "NOT_RESOLVED",
+      "model_snapshot": null,
+      "replicas_completed": 0
+    },
+    {
+      "judge_id": "judge:evidence:factfulness-epistemology-methodology-v2",
+      "judge_policy_sha256": "7b39b659eab4b315bf56158f5b49778e2761c60ea09f0b7fe98cb5bdbd111f46",
+      "prompt_id": "prompt:evidence:factfulness-semantic-v2",
+      "prompt_sha256": "036975131996c97259503c60fccf88cbe0f7ce8c6431704b73417decdf958f50",
+      "output_contract_sha256": "2d917330ce9c271af8a7bf4eacd73388372492dcd30a1af93bf5c70215e68945",
+      "formal_json_schema_artifact": null,
+      "strict_schema_status": "NOT_RESOLVED",
+      "model_snapshot": null,
+      "replicas_completed": 0
+    },
+    {
+      "judge_id": "judge:evidence-placement:presentation-v1.2",
+      "judge_policy_sha256": "0ee4ac67c555bfd5958d87e5d5c7cbfc8375fd5772447d6e5c2878352d6269be",
+      "prompt_id": "prompt:evidence-placement:presentation-v1.2",
+      "prompt_sha256": "6ad4a3814942d2e64fa8e0006029e9f182bfb0ec0eeb9985f93ca69306cb4045",
+      "output_contract_sha256": "4be505ad20a93cd103185ab4fe07c08e708a170b48800b8a97dde291f2397cab",
+      "formal_json_schema_artifact": null,
+      "strict_schema_status": "NOT_RESOLVED",
+      "model_snapshot": null,
+      "replicas_completed": 0
+    },
+    {
+      "judge_id": "judge:evidence-graphic:presentation-v3",
+      "judge_policy_sha256": "d50e9ecb63d752ea2ff101a75c03d9a0aa2d72012e1de25b97ffefcf7649310a",
+      "prompt_id": null,
+      "prompt_sha256": "571fc99bff5e842b96042b83ae1dc568b2a0486e4931edc42606d8ebd54caa2e",
+      "output_contract_sha256": null,
+      "formal_json_schema_artifact": null,
+      "strict_schema_status": "NOT_RESOLVED",
+      "model_snapshot": null,
+      "replicas_completed": 0
+    }
+  ],
+  "missing": [
+    "Exact model snapshot / provider identity",
+    "Machine-resolvable strict JSON schema for each applicable judge",
+    "Formal pinned runner availability",
+    "Canonical applicability resolution: v2 applicability rules name obsolete graph/placement judge versions; current judges are graphic v3 and placement v1.2",
+    "Canonical preflight and graph quality gates"
+  ],
+  "note": "No judge was called; zero replica results. Prompt hashes pinned from current NeoFort objects, not a substitute for exact model/schema or a complete formal run."
+}

@@ -1,0 +1,630 @@
+{
+  "status": "NOT_ADMITTED",
+  "count": 4,
+  "previous_G02_replaced": "Approximate chart endpoint readings rejected; direct published ICT-training figures used, with distinct panels.",
+  "graphs": [
+    {
+      "id": "G01",
+      "question": "How does reported enterprise AI adoption differ across selected countries?",
+      "metric_contract": {
+        "metric_id": "G01:metric:v2",
+        "variable": "adoption_percent",
+        "unit": "percent",
+        "population": "Enterprises with 10+ employed persons in covered NACE Rev.2.1 sectors",
+        "period": "2026",
+        "epistemic_status": "ESTIMATED",
+        "boundary": "Official highest and lowest examples only; not a representative ranking of all countries. Not a product result."
+      },
+      "graph_spec": {
+        "chart_type": "bar",
+        "orientation": "horizontal",
+        "layout": "SINGLE",
+        "metric_contract": {
+          "metric_id": "G01:metric:v2",
+          "variable": "adoption_percent",
+          "unit": "percent",
+          "population": "Enterprises with 10+ employed persons in covered NACE Rev.2.1 sectors",
+          "period": "2026",
+          "epistemic_status": "ESTIMATED",
+          "boundary": "Official highest and lowest examples only; not a representative ranking of all countries. Not a product result."
+        },
+        "statistics_metadata": {
+          "title": "How does reported enterprise AI adoption differ across selected countries?",
+          "category_channel": "y",
+          "value_channel": "x",
+          "value_unit": "percent",
+          "x_scale": "linear",
+          "x_domain": [
+            0,
+            100
+          ],
+          "baseline": 0,
+          "format": "PERCENTAGE",
+          "precision": "as reported",
+          "legend_required": false,
+          "legend_title": "Single series, direct labelled",
+          "panel_order": [
+            "country"
+          ],
+          "missing_data": "REJECT_NOT_IMPUTED",
+          "sample_size_semantics": "Not reported in these extracted published summaries; no invented n",
+          "confidence_interval_semantics": "NOT_AVAILABLE_IN_SOURCE_EXTRACT",
+          "bounds_semantics": "0–100 percent, not confidence interval",
+          "currency_basis": "NOT_APPLICABLE",
+          "source_footnote": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+          "alt_text": "How does reported enterprise AI adoption differ across selected countries?; bar lengths measure reported percentages; selected categories are not representative of a full universe."
+        },
+        "ordering_contract": {
+          "basis": "NUMERIC_DESC_WITHIN_DECLARED_PANEL",
+          "panel_order": [
+            "country"
+          ],
+          "sort_keys": [
+            "panel_index",
+            "value DESC",
+            "category ASC"
+          ],
+          "tie_breaker": "category ASC",
+          "null_order": "REJECT",
+          "stable_sort": true,
+          "derivation_disclosed": true,
+          "legend_order": [
+            "country"
+          ]
+        },
+        "data": [
+          {
+            "panel": "country",
+            "category": "Denmark",
+            "value": 58.8,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country",
+            "category": "Netherlands",
+            "value": 58.8,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country",
+            "category": "Finland",
+            "value": 55.1,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country",
+            "category": "Belgium",
+            "value": 50.3,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country",
+            "category": "Hungary",
+            "value": 17.5,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country",
+            "category": "Poland",
+            "value": 17.5,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country",
+            "category": "Bulgaria",
+            "value": 17.2,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country",
+            "category": "Romania",
+            "value": 12.0,
+            "source_artifact_id": "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_sha256": "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c",
+            "source_locator": "15 Dec 2026, country results and methodological notes; dataset isoc_e_aits",
+            "variable": "adoption_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          }
+        ],
+        "proposed_target_xpath": "//*[@data-graph-slot='G01']",
+        "status": "CANDIDATE_NOT_RENDERED"
+      },
+      "source_closure": {
+        "artifact_ids": [
+          "artifact:origin:97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c"
+        ],
+        "sha256": [
+          "97c287be7839ddc09f5324425db0b4d48b50de8784e8c2a28046bcee3720da1c"
+        ],
+        "metric_sha256": "3f36fe995e12b1a2910eee0a5f09e9a31bf205b669857e12dd16002db755d0c9",
+        "graph_spec_sha256": "746405b39b7fb18b007ee788fff70adb68b76cfc2b9b1f54f482c381510b4aea",
+        "ordering_sha256": "d225fef3d8d71c90a85c6e514a5ed5b541dd4624c6dbef0c30a2600e35f5b82f",
+        "scope": "PROPOSED_SOURCE_CLOSURE_NOT_CANONICAL_GRAPH_MANIFEST"
+      },
+      "status": "NOT_ADMITTED",
+      "placement": "BLOCKED"
+    },
+    {
+      "id": "G02",
+      "question": "How common is ICT-skills training across selected markets and enterprise size groups?",
+      "metric_contract": {
+        "metric_id": "G02:metric:v2",
+        "variable": "ict_training_percent",
+        "unit": "percent",
+        "population": "2024 enterprise ICT survey, 10+ employed persons, large and SME subgroups separately labelled",
+        "period": "2024",
+        "epistemic_status": "ESTIMATED",
+        "boundary": "Country examples selected by source, not a complete ranking. Size panel differs from country panel. Training provision is not learning outcomes. Replaces approximate 2025 chart endpoint readings."
+      },
+      "graph_spec": {
+        "chart_type": "bar",
+        "orientation": "horizontal",
+        "layout": "FACET",
+        "metric_contract": {
+          "metric_id": "G02:metric:v2",
+          "variable": "ict_training_percent",
+          "unit": "percent",
+          "population": "2024 enterprise ICT survey, 10+ employed persons, large and SME subgroups separately labelled",
+          "period": "2024",
+          "epistemic_status": "ESTIMATED",
+          "boundary": "Country examples selected by source, not a complete ranking. Size panel differs from country panel. Training provision is not learning outcomes. Replaces approximate 2025 chart endpoint readings."
+        },
+        "statistics_metadata": {
+          "title": "How common is ICT-skills training across selected markets and enterprise size groups?",
+          "category_channel": "y",
+          "value_channel": "x",
+          "value_unit": "percent",
+          "x_scale": "linear",
+          "x_domain": [
+            0,
+            100
+          ],
+          "baseline": 0,
+          "format": "PERCENTAGE",
+          "precision": "as reported",
+          "legend_required": true,
+          "legend_title": "Panel population",
+          "panel_order": [
+            "Country / EU aggregate",
+            "EU size class"
+          ],
+          "missing_data": "REJECT_NOT_IMPUTED",
+          "sample_size_semantics": "Not reported in these extracted published summaries; no invented n",
+          "confidence_interval_semantics": "NOT_AVAILABLE_IN_SOURCE_EXTRACT",
+          "bounds_semantics": "0–100 percent, not confidence interval",
+          "currency_basis": "NOT_APPLICABLE",
+          "source_footnote": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2025; https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_itts__custom_5456717/default/table",
+          "alt_text": "How common is ICT-skills training across selected markets and enterprise size groups?; bar lengths measure reported percentages; selected categories are not representative of a full universe."
+        },
+        "ordering_contract": {
+          "basis": "NUMERIC_DESC_WITHIN_DECLARED_PANEL",
+          "panel_order": [
+            "Country / EU aggregate",
+            "EU size class"
+          ],
+          "sort_keys": [
+            "panel_index",
+            "value DESC",
+            "category ASC"
+          ],
+          "tie_breaker": "category ASC",
+          "null_order": "REJECT",
+          "stable_sort": true,
+          "derivation_disclosed": true,
+          "legend_order": [
+            "Country / EU aggregate",
+            "EU size class"
+          ]
+        },
+        "data": [
+          {
+            "panel": "Country / EU aggregate",
+            "category": "Finland",
+            "value": 38,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "ict_training_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "Country / EU aggregate",
+            "category": "Belgium",
+            "value": 37,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "ict_training_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "Country / EU aggregate",
+            "category": "Denmark",
+            "value": 35,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "ict_training_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "Country / EU aggregate",
+            "category": "EU aggregate",
+            "value": 22,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "ict_training_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "EU size class",
+            "category": "EU large",
+            "value": 73,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "ict_training_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "EU size class",
+            "category": "EU SME",
+            "value": 21,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "ict_training_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          }
+        ],
+        "proposed_target_xpath": "//*[@data-graph-slot='G02']",
+        "status": "CANDIDATE_NOT_RENDERED"
+      },
+      "source_closure": {
+        "artifact_ids": [
+          "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+          "artifact:origin:46ff522375b569c13f6f782a575e43f3378712b8816fd0888d31d0102e3a2080"
+        ],
+        "sha256": [
+          "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+          "46ff522375b569c13f6f782a575e43f3378712b8816fd0888d31d0102e3a2080"
+        ],
+        "metric_sha256": "f06962c1febbf4b5e17556584df45af84f2cb89ffe400d9a2da98a5089ec0102",
+        "graph_spec_sha256": "1525a62b5ba2003efb519507f7c827c152d9b14d9d52e4d4e3a95fd00aee801d",
+        "ordering_sha256": "112e9de5f9205c6994ba0ce08256deb93ca51715ff5662a859d9f57d4f0dcd41",
+        "scope": "PROPOSED_SOURCE_CLOSURE_NOT_CANONICAL_GRAPH_MANIFEST"
+      },
+      "status": "NOT_ADMITTED",
+      "placement": "BLOCKED"
+    },
+    {
+      "id": "G03",
+      "question": "How does basic digital-skills prevalence differ across selected countries?",
+      "metric_contract": {
+        "metric_id": "G03:metric:v2",
+        "variable": "basic_digital_skills_percent",
+        "unit": "percent",
+        "population": "People aged 16–74; composite activity-based indicator",
+        "period": "2023",
+        "epistemic_status": "ESTIMATED",
+        "boundary": "Includes EU aggregate and selected high/low countries. Proxy of individual digital skills, not training performance."
+      },
+      "graph_spec": {
+        "chart_type": "bar",
+        "orientation": "horizontal",
+        "layout": "SINGLE",
+        "metric_contract": {
+          "metric_id": "G03:metric:v2",
+          "variable": "basic_digital_skills_percent",
+          "unit": "percent",
+          "population": "People aged 16–74; composite activity-based indicator",
+          "period": "2023",
+          "epistemic_status": "ESTIMATED",
+          "boundary": "Includes EU aggregate and selected high/low countries. Proxy of individual digital skills, not training performance."
+        },
+        "statistics_metadata": {
+          "title": "How does basic digital-skills prevalence differ across selected countries?",
+          "category_channel": "y",
+          "value_channel": "x",
+          "value_unit": "percent",
+          "x_scale": "linear",
+          "x_domain": [
+            0,
+            100
+          ],
+          "baseline": 0,
+          "format": "PERCENTAGE",
+          "precision": "as reported",
+          "legend_required": false,
+          "legend_title": "Single series, direct labelled",
+          "panel_order": [
+            "country / EU aggregate"
+          ],
+          "missing_data": "REJECT_NOT_IMPUTED",
+          "sample_size_semantics": "Not reported in these extracted published summaries; no invented n",
+          "confidence_interval_semantics": "NOT_AVAILABLE_IN_SOURCE_EXTRACT",
+          "bounds_semantics": "0–100 percent, not confidence interval",
+          "currency_basis": "NOT_APPLICABLE",
+          "source_footnote": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20231215-3; https://ec.europa.eu/eurostat/cache/metadata/en/isoc_sk_dskl_i21_esmsip2.htm",
+          "alt_text": "How does basic digital-skills prevalence differ across selected countries?; bar lengths measure reported percentages; selected categories are not representative of a full universe."
+        },
+        "ordering_contract": {
+          "basis": "NUMERIC_DESC_WITHIN_DECLARED_PANEL",
+          "panel_order": [
+            "country / EU aggregate"
+          ],
+          "sort_keys": [
+            "panel_index",
+            "value DESC",
+            "category ASC"
+          ],
+          "tie_breaker": "category ASC",
+          "null_order": "REJECT",
+          "stable_sort": true,
+          "derivation_disclosed": true,
+          "legend_order": [
+            "country / EU aggregate"
+          ]
+        },
+        "data": [
+          {
+            "panel": "country / EU aggregate",
+            "category": "Netherlands",
+            "value": 83,
+            "source_artifact_id": "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_sha256": "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_locator": "15 Dec 2023, country results and methodological notes; isoc_sk_dskl_i21",
+            "variable": "basic_digital_skills_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Finland",
+            "value": 82,
+            "source_artifact_id": "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_sha256": "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_locator": "15 Dec 2023, country results and methodological notes; isoc_sk_dskl_i21",
+            "variable": "basic_digital_skills_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Denmark",
+            "value": 70,
+            "source_artifact_id": "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_sha256": "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_locator": "15 Dec 2023, country results and methodological notes; isoc_sk_dskl_i21",
+            "variable": "basic_digital_skills_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "EU aggregate",
+            "value": 56,
+            "source_artifact_id": "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_sha256": "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_locator": "15 Dec 2023, country results and methodological notes; isoc_sk_dskl_i21",
+            "variable": "basic_digital_skills_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Poland",
+            "value": 44,
+            "source_artifact_id": "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_sha256": "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_locator": "15 Dec 2023, country results and methodological notes; isoc_sk_dskl_i21",
+            "variable": "basic_digital_skills_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Bulgaria",
+            "value": 36,
+            "source_artifact_id": "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_sha256": "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_locator": "15 Dec 2023, country results and methodological notes; isoc_sk_dskl_i21",
+            "variable": "basic_digital_skills_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Romania",
+            "value": 28,
+            "source_artifact_id": "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_sha256": "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+            "source_locator": "15 Dec 2023, country results and methodological notes; isoc_sk_dskl_i21",
+            "variable": "basic_digital_skills_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          }
+        ],
+        "proposed_target_xpath": "//*[@data-graph-slot='G03']",
+        "status": "CANDIDATE_NOT_RENDERED"
+      },
+      "source_closure": {
+        "artifact_ids": [
+          "artifact:origin:4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+          "artifact:origin:a83fe9c49313ba60b4188000eed321535b749eb89a6c97333c46cf9cc270e5ea"
+        ],
+        "sha256": [
+          "4b83925085d3a2ddba2264773bf8ef60ec912731cdbe9e7daa8894cf55203595",
+          "a83fe9c49313ba60b4188000eed321535b749eb89a6c97333c46cf9cc270e5ea"
+        ],
+        "metric_sha256": "e26404682054c4a9e536ecd7467891522d782be9ad170e95aafe351941c4f03b",
+        "graph_spec_sha256": "dce48f1775a76f29ce5aea885d3d01614a53ee92e3ad93bf1130f3259d31a009",
+        "ordering_sha256": "0619fdbb9713af4b693b630c282ff2887332bb0542d8be27567d0faf545a9aaa",
+        "scope": "PROPOSED_SOURCE_CLOSURE_NOT_CANONICAL_GRAPH_MANIFEST"
+      },
+      "status": "NOT_ADMITTED",
+      "placement": "BLOCKED"
+    },
+    {
+      "id": "G04",
+      "question": "How prevalent is basic digital intensity in selected SME markets?",
+      "metric_contract": {
+        "metric_id": "G04:metric:v2",
+        "variable": "basic_dii_sme_percent",
+        "unit": "percent",
+        "population": "Covered SMEs, 10–249 employed persons",
+        "period": "2024",
+        "epistemic_status": "ESTIMATED",
+        "boundary": "Selected source examples; DII basic means four or more of 12 technologies. Not an indicator of learning gains or Vidéos results."
+      },
+      "graph_spec": {
+        "chart_type": "bar",
+        "orientation": "horizontal",
+        "layout": "SINGLE",
+        "metric_contract": {
+          "metric_id": "G04:metric:v2",
+          "variable": "basic_dii_sme_percent",
+          "unit": "percent",
+          "population": "Covered SMEs, 10–249 employed persons",
+          "period": "2024",
+          "epistemic_status": "ESTIMATED",
+          "boundary": "Selected source examples; DII basic means four or more of 12 technologies. Not an indicator of learning gains or Vidéos results."
+        },
+        "statistics_metadata": {
+          "title": "How prevalent is basic digital intensity in selected SME markets?",
+          "category_channel": "y",
+          "value_channel": "x",
+          "value_unit": "percent",
+          "x_scale": "linear",
+          "x_domain": [
+            0,
+            100
+          ],
+          "baseline": 0,
+          "format": "PERCENTAGE",
+          "precision": "as reported",
+          "legend_required": false,
+          "legend_title": "Single series, direct labelled",
+          "panel_order": [
+            "country / EU aggregate"
+          ],
+          "missing_data": "REJECT_NOT_IMPUTED",
+          "sample_size_semantics": "Not reported in these extracted published summaries; no invented n",
+          "confidence_interval_semantics": "NOT_AVAILABLE_IN_SOURCE_EXTRACT",
+          "bounds_semantics": "0–100 percent, not confidence interval",
+          "currency_basis": "NOT_APPLICABLE",
+          "source_footnote": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2025",
+          "alt_text": "How prevalent is basic digital intensity in selected SME markets?; bar lengths measure reported percentages; selected categories are not representative of a full universe."
+        },
+        "ordering_contract": {
+          "basis": "NUMERIC_DESC_WITHIN_DECLARED_PANEL",
+          "panel_order": [
+            "country / EU aggregate"
+          ],
+          "sort_keys": [
+            "panel_index",
+            "value DESC",
+            "category ASC"
+          ],
+          "tie_breaker": "category ASC",
+          "null_order": "REJECT",
+          "stable_sort": true,
+          "derivation_disclosed": true,
+          "legend_order": [
+            "country / EU aggregate"
+          ]
+        },
+        "data": [
+          {
+            "panel": "country / EU aggregate",
+            "category": "Finland",
+            "value": 93,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "basic_dii_sme_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Denmark",
+            "value": 90,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "basic_dii_sme_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "EU aggregate",
+            "value": 73,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "basic_dii_sme_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Greece",
+            "value": 53,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "basic_dii_sme_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          },
+          {
+            "panel": "country / EU aggregate",
+            "category": "Bulgaria",
+            "value": 50,
+            "source_artifact_id": "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_sha256": "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77",
+            "source_locator": "ICT training, digital skills and technology uptake sections; training and digital intensity, reported 2024 values",
+            "variable": "basic_dii_sme_percent",
+            "observation_status": "SOURCE_REPORTED_ESTIMATE"
+          }
+        ],
+        "proposed_target_xpath": "//*[@data-graph-slot='G04']",
+        "status": "CANDIDATE_NOT_RENDERED"
+      },
+      "source_closure": {
+        "artifact_ids": [
+          "artifact:origin:82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77"
+        ],
+        "sha256": [
+          "82d8ebb2aab8c51767fca09bc2312cd138957fd5ccbe93e5ad4f0dd55b7dac77"
+        ],
+        "metric_sha256": "9d286eb15bfdcf141418b70d22ff4d7c42a10e0dba89e1d0baffb5a44fcd63a2",
+        "graph_spec_sha256": "1c9647fbcea354ebc0b4b881105962434d44a850b881c32fda9bd62d208d42d2",
+        "ordering_sha256": "0619fdbb9713af4b693b630c282ff2887332bb0542d8be27567d0faf545a9aaa",
+        "scope": "PROPOSED_SOURCE_CLOSURE_NOT_CANONICAL_GRAPH_MANIFEST"
+      },
+      "status": "NOT_ADMITTED",
+      "placement": "BLOCKED"
+    }
+  ]
+}
