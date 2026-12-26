@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DEVICEVReview version="1.0.0" status="BLOCKED_PUBLICATION" date="2026-12-26">
+  <Subject product="Videos" buyerRole="AI Transformation and Learning Intelligence Director" avatar="Nadia Benali" status="REVIEW_ONLY" target="https://mickael-umt.com/ressources/produits/applications/videos/" />
+  <Architecture id="architecture:saas-landing-page:v1" revision="8209fc3c464a9675bb4c3f0f332a944904087a4c" status="STRUCTURE_PASS_ONLY" />
+  <PolicyResolution source="NeoFort" filter="current=true" status="RETRIEVED_NOT_FULLY_EXECUTED" />
+  <JudgeExecution temperature="0" top_p="1" replicasRequired="3" replicasCompleted="0" status="BLOCKED" reason="Pinned formal execution not available; Airflow connection timed out. No unpinned substitute." />
+  <Research discoveryLeads="80" shortlistOpenAttempts="30" evidenceCandidates="10" graphCandidates="4" admittedEU="0" admittedEUG="0" documentationReferences="13" />
+  <Gates>
+    <Gate name="canonical_structure" status="PASS" />
+    <Gate name="evidence_preflight" status="NOT_COMPLETED" />
+    <Gate name="immutable_source_snapshot" status="NOT_COMPLETED" />
+    <Gate name="factfulness" status="NOT_RUN" />
+    <Gate name="specialist_judges" status="NOT_RUN" />
+    <Gate name="agent_exploitability" status="NOT_RUN" />
+    <Gate name="semantic_entailment" status="NOT_RUN" />
+    <Gate name="placement" status="NOT_RUN" />
+    <Gate name="presentation" status="NOT_RUN" />
+    <Gate name="xpath_admitted_claim_count" status="NOT_APPLICABLE_NO_ADMITTED_CLAIMS" />
+    <Gate name="publication" status="BLOCKED" />
+  </Gates>
+  <Artifacts>
+    <File path="mickael-umt.com.html" sha256="27ce177936853146a5c3d51b601e9ce48b618c839a213030f58c6931c585a8ce" />
+    <File path="research-candidates.json" sha256="8e9a72e7583eb731e4ddf99cd1851e2e1f2a2e4c10b92cc802f3d6d630ed893f" />
+    <File path="eu-candidates.json" sha256="b49d57381745d64b712ae495d91884dbd2436a073cee659b52b7218429f89ce8" />
+    <File path="graph-candidates.json" sha256="74450f690ded87d9af4d72ae3fee5337cb1f38a5374668d2c83e628bdf1ed893" />
+    <File path="structure-validation.json" sha256="63f872413f7c0b878cd55a32e306d62da73a588d87834840f003d1c9429c7cb1" />
+  </Artifacts>
+  <PRDDiff status="DEFERRED_USER_SATISFACTION_REQUIRED" />
+  <GitHubActions structureRun="51936729519" structureStatus="SUCCESS" genericLoopRun="51936729549" genericLoopStatus="FAILURE" />
+  <Decision finalPass="false" publish="false" reviewPersistence="true">Persist review assets only. Documentation references are not admitted EU placements. Unfilled EUG slots remain hidden. No public page or binding price.</Decision>
+</DEVICEVReview>

@@ -1,0 +1,194 @@
+{
+  "status": "NOT_ADMITTED",
+  "count": 4,
+  "note": "No chart rendered into public landing page until exact source materialization, independent specialist judges, claim-span entailment, placement and presentation pass. Candidate values require independent recheck against immutable source.",
+  "graphs": [
+    {
+      "id": "G01",
+      "status": "PROPOSED_ONLY_CANONICAL_ADMISSION_PENDING",
+      "slot_id": "G01",
+      "buyer_question": "How much does enterprise AI adoption differ by country?",
+      "period": "2026",
+      "metric_contract": {
+        "unit": "percent",
+        "population": "EU enterprises employing at least 10 people, covered NACE Rev.2.1 sectors in Eurostat ICT survey",
+        "observation_status": "SOURCE_REPORTED_CANDIDATE",
+        "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+        "locator": "Country highlights",
+        "boundary": "Selected high and low countries highlighted by reporting source, not a representative EU country sample; market context only."
+      },
+      "data": [
+        {
+          "label": "Denmark",
+          "value": 58.8
+        },
+        {
+          "label": "Netherlands",
+          "value": 58.8
+        },
+        {
+          "label": "Finland",
+          "value": 55.1
+        },
+        {
+          "label": "Belgium",
+          "value": 50.3
+        },
+        {
+          "label": "Romania",
+          "value": 12.0
+        },
+        {
+          "label": "Bulgaria",
+          "value": 17.2
+        },
+        {
+          "label": "Poland",
+          "value": 17.5
+        },
+        {
+          "label": "Hungary",
+          "value": 17.5
+        }
+      ],
+      "chart": "horizontal_bar_zero_baseline",
+      "alt_text": "How much does enterprise AI adoption differ by country?; values in percentage points of population. Source and population explicitly labelled.",
+      "placement": "BLOCKED"
+    },
+    {
+      "id": "G02",
+      "status": "PROPOSED_ONLY_CANONICAL_ADMISSION_PENDING",
+      "slot_id": "G02",
+      "buyer_question": "How does reported AI adoption vary by enterprise size?",
+      "period": "2025",
+      "metric_contract": {
+        "unit": "percent",
+        "population": "Covered enterprises in 2025 ICT survey, SMEs (10–249), large (250+) ",
+        "observation_status": "SOURCE_REPORTED_CANDIDATE",
+        "source_url": "https://ec.europa.eu/eurostat/documents/15216629/23732306/KS-01-26-010-EN-N.pdf",
+        "locator": "p.65, AI by enterprise size",
+        "boundary": "Selected countries and EU aggregate differentiated; no company-level inference. Use paired horizontal bars with zero baseline."
+      },
+      "data": [
+        {
+          "label": "EU aggregate",
+          "large": 55.0,
+          "sme": 18.9
+        },
+        {
+          "label": "Finland",
+          "large": 79.4,
+          "sme": 36.3
+        },
+        {
+          "label": "Denmark",
+          "large": 74.5,
+          "sme": 40.9
+        },
+        {
+          "label": "Netherlands",
+          "large": 67.5,
+          "sme": 31.8
+        },
+        {
+          "label": "France",
+          "large": 58.0,
+          "sme": 17.0
+        },
+        {
+          "label": "Germany",
+          "large": 57.0,
+          "sme": 24.8
+        },
+        {
+          "label": "Romania",
+          "large": 20.8,
+          "sme": 4.7
+        }
+      ],
+      "chart": "horizontal_bar_zero_baseline",
+      "alt_text": "How does reported AI adoption vary by enterprise size?; values in percentage points of population. Source and population explicitly labelled.",
+      "placement": "BLOCKED"
+    },
+    {
+      "id": "G03",
+      "status": "PROPOSED_ONLY_CANONICAL_ADMISSION_PENDING",
+      "slot_id": "G03",
+      "buyer_question": "How prevalent are basic digital skills in selected leading countries?",
+      "period": "2023",
+      "metric_contract": {
+        "unit": "percent",
+        "population": "Individuals aged 16–74, selected country estimates",
+        "observation_status": "SOURCE_REPORTED_CANDIDATE",
+        "source_url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2025",
+        "locator": "Digital skills section",
+        "boundary": "Top-country subset; not representative, not specific to enterprise learners."
+      },
+      "data": [
+        {
+          "label": "Netherlands",
+          "value": 83
+        },
+        {
+          "label": "Finland",
+          "value": 82
+        },
+        {
+          "label": "Ireland",
+          "value": 73
+        },
+        {
+          "label": "Denmark",
+          "value": 70
+        },
+        {
+          "label": "Czechia",
+          "value": 69
+        }
+      ],
+      "chart": "horizontal_bar_zero_baseline",
+      "alt_text": "How prevalent are basic digital skills in selected leading countries?; values in percentage points of population. Source and population explicitly labelled.",
+      "placement": "BLOCKED"
+    },
+    {
+      "id": "G04",
+      "status": "PROPOSED_ONLY_CANONICAL_ADMISSION_PENDING",
+      "slot_id": "G04",
+      "buyer_question": "How different is basic digital intensity across selected SME markets?",
+      "period": "2024",
+      "metric_contract": {
+        "unit": "percent",
+        "population": "SMEs with 10–249 employed persons in covered ICT survey",
+        "observation_status": "SOURCE_REPORTED_CANDIDATE",
+        "source_url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2025",
+        "locator": "Digital intensity, SME section",
+        "boundary": "EU aggregate plus examples from high/low countries, not evidence of training impact. Slot-fit may fail and must be judged."
+      },
+      "data": [
+        {
+          "label": "EU aggregate",
+          "value": 73
+        },
+        {
+          "label": "Finland",
+          "value": 93
+        },
+        {
+          "label": "Denmark",
+          "value": 90
+        },
+        {
+          "label": "Greece",
+          "value": 53
+        },
+        {
+          "label": "Bulgaria",
+          "value": 50
+        }
+      ],
+      "chart": "horizontal_bar_zero_baseline",
+      "alt_text": "How different is basic digital intensity across selected SME markets?; values in percentage points of population. Source and population explicitly labelled.",
+      "placement": "BLOCKED"
+    }
+  ]
+}

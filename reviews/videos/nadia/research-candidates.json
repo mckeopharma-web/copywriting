@@ -1,0 +1,570 @@
+{
+  "status": "REVIEW_ONLY",
+  "discovered": 80,
+  "shortlisted_and_open_attempted": 30,
+  "formal_judge_runs": 0,
+  "admitted": 0,
+  "provenance_note": "Search/open attempts were conducted in prior execution. Metadata for non-shortlisted leads is partially recovered after interruption; missing URLs are null. Opening a URL is not equivalent to materializing a verified immutable source or validating full methodology. No lead is an EvidenceUnit.",
+  "leads": [
+    {
+      "id": "L001",
+      "title": "ICT skills training of personnel by NACE Rev.2 activity",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ISOC_SKE_ITTN2__custom_6672152/default/table",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L002",
+      "title": "Digitalisation in Europe – 2025 edition",
+      "source_url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2025",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L003",
+      "title": "ICT skills training of personnel by enterprise size",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_itts/default/table",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L004",
+      "title": "Information on data - Digital economy and society",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L005",
+      "title": "Adopting Artificial Intelligence: From technological promise to economic gains",
+      "source_url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L006",
+      "title": "AI adoption by small and medium-sized enterprises",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L007",
+      "title": "AI and Skills (JRC)",
+      "source_url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148616",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L008",
+      "title": "The use of artificial intelligence technologies in the European Union – Key results – 2026 edition",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-statistical-reports/w/ks-01-26-009",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L009",
+      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+      "source_url": "https://arxiv.org/abs/2612.21700",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L010",
+      "title": "Key findings from the 2022-23 OECD/BCG/INSEAD Survey of AI-Adopting Enterprises",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L011",
+      "title": "National Artificial Intelligence competency framework for teachers",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L012",
+      "title": "Generative AI and the SME Workforce: New Survey Evidence",
+      "source_url": "https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce_2d08b99d-en.html",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L013",
+      "title": "Hierarchical Video-Moment Retrieval and Step-Captioning",
+      "source_url": "https://arxiv.org/abs/2303.16406",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L014",
+      "title": "RANKVIDEO: Reasoning Reranking for Text-to-Video Retrieval",
+      "source_url": "https://arxiv.org/abs/2602.02444",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L015",
+      "title": "Hierarchical Visual Interface for Lecture Video Retrieval and Summarization",
+      "source_url": "https://arxiv.org/abs/2201.11278",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L016",
+      "title": "Intelligent Semantic Matching (ISM) for Video Tutorial Search using Transformer Models",
+      "source_url": "https://arxiv.org/abs/2609.12921",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L017",
+      "title": "Understanding the Performance Plateau in Text-to-Video Retrieval: A Comprehensive Empirical and Linguistic Analysis",
+      "source_url": "https://arxiv.org/abs/2605.00826",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L018",
+      "title": "Investigating Correlations of Automatically Extracted Multimodal Features and Lecture Video Quality",
+      "source_url": "https://arxiv.org/abs/2005.13876",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L019",
+      "title": "Query-adaptive Video Summarization via Quality-aware Relevance Estimation",
+      "source_url": "https://arxiv.org/abs/1705.00581",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L020",
+      "title": "LLM-based query paraphrasing for video search",
+      "source_url": "https://arxiv.org/abs/2407.12341",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L021",
+      "title": "HowTo100M: Learning a Text-Video Embedding by Watching Hundred Million Narrated Video Clips",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L022",
+      "title": "Query-Dependent Video Representation for Moment Retrieval and Highlight Detection",
+      "source_url": "https://arxiv.org/abs/2303.13874",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L023",
+      "title": "Learning to Locate Visual Answer in Video Corpus Using Question",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L024",
+      "title": "Interactive Video Corpus Moment Retrieval using Reinforcement Learning",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L025",
+      "title": "Deep Learning for Video-Text Retrieval: a Review",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L026",
+      "title": "Partially Relevant Video Retrieval",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L027",
+      "title": "Uncovering Hidden Challenges in Query-Based Video Moment Retrieval",
+      "source_url": "https://arxiv.org/abs/2009.00325",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L028",
+      "title": "Convolutional Hierarchical Attention Network for Query-Focused Video Summarization",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L029",
+      "title": "AI adoption accelerates across the OECD, but major gaps persist among businesses and generations",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L030",
+      "title": "Use of artificial intelligence in enterprises",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L031",
+      "title": "Full Report: AI and skills",
+      "source_url": "https://www.oecd.org/en/publications/ai-and-skills_f843b352-en/full-report.html",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L032",
+      "title": "Executive summary: Skills in the AI age",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L033",
+      "title": "Mapping Skill Shortages in OECD Countries: New Evidence from the Updated Skills for Jobs Database",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L034",
+      "title": "Nearly half of the people in the EU use generative AI",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L037",
+      "title": "The Global Economic Survey on AI: Understanding AI adoption and use",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L038",
+      "title": "AI adoption is widespread but still shallow",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L039",
+      "title": "A Skills-First Labour Market",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L040",
+      "title": "Digitalisation in Europe – 2026 edition",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L041",
+      "title": "Video Question Answering on Screencast Tutorials",
+      "source_url": "https://arxiv.org/abs/2008.00544",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L042",
+      "title": "Equality of Learning Opportunity via Individual Fairness in Personalized Recommendations",
+      "source_url": "https://arxiv.org/abs/2006.04282",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L043",
+      "title": "Hierarchical Indexing with Knowledge Enrichment for Multilingual Video Corpus Retrieval",
+      "source_url": "https://arxiv.org/abs/2510.09553",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L044",
+      "title": "Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L045",
+      "title": "Enhancing the Learning Experience: Using Vision-Language Models to Generate Questions for Educational Videos",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L046",
+      "title": "TL;DW? Summarizing Instructional Videos with Task Relevance & Cross-Modal Saliency",
+      "source_url": "https://arxiv.org/abs/2208.06773",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L047",
+      "title": "Class Prototypes based Contrastive Learning for Classifying Multi-Label and Fine-Grained Educational Videos",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L048",
+      "title": "Context Selection and Rewriting for Video-based Educational Question Generation",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L049",
+      "title": "A taxonomy of video lecture styles",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L050",
+      "title": "Share of adults having at least basic digital skills",
+      "source_url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/63330.pdf",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L051",
+      "title": "Individuals' level of digital skills (from 2021 onwards)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21__custom_18522586/default/table",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L052",
+      "title": "75% of young Europeans have at least basic digital skills",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L053",
+      "title": "Individuals' level of digital skills by country of birth",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L054",
+      "title": "Share of individuals having at least basic digital skills, by sex",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L055",
+      "title": "LEMON: How Well Do MLLMs Perform Temporal Multimodal Understanding on Instructional Videos?",
+      "source_url": "https://arxiv.org/abs/2601.20705",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L056",
+      "title": "FLARE: Full-Modality Long-Video Audiovisual Retrieval Benchmark with User-Simulated Queries",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L057",
+      "title": "CFVBench: A Comprehensive Video Benchmark for Fine-grained Multimodal Retrieval-Augmented Generation",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L058",
+      "title": "Learning the Platform, Not the Learner: Sequencing Shortcuts in the Offline Evaluation of Educational Recommender Systems and LLM Rankers",
+      "source_url": "https://arxiv.org/abs/2611.33240",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L059",
+      "title": "LongVidSearch: An Agentic Benchmark for Multi-hop Evidence Retrieval Planning in Long Videos",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L060",
+      "title": "Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L061",
+      "title": "What Is the Best Way For Developers to Learn New Software Tools? An Empirical Comparison Between a Text and a Video Tutorial",
+      "source_url": "https://arxiv.org/abs/1704.00074",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L062",
+      "title": "MARS: What Retrieval Signals Are Hidden in Multimodal Large Language Models for Text-Video Retrieval?",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L063",
+      "title": "Unsupervised Audio-Visual Lecture Segmentation",
+      "source_url": "https://arxiv.org/abs/2210.16644",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L064",
+      "title": "TrueLearn: A Family of Bayesian Algorithms to Match Lifelong Learners to Open Educational Resources",
+      "source_url": "https://arxiv.org/abs/1911.09471",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L065",
+      "title": "PARK: Personalized academic retrieval with knowledge-graphs",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L066",
+      "title": "A Difficulty Ranking Approach to Personalization in E-learning",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L067",
+      "title": "Attentional Graph Convolutional Networks for Knowledge Concept Recommendation in MOOCs in a Heterogeneous View",
+      "source_url": null,
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L068",
+      "title": "Reinforced MOOCs Concept Recommendation in Heterogeneous Information Networks",
+      "source_url": "https://arxiv.org/abs/2203.11011",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L069",
+      "title": "Generative artificial intelligence for literature reviews",
+      "source_url": "https://arxiv.org/abs/2605.16475",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L070",
+      "title": "Retentive Relevance: Capturing Long-Term User Value in Recommendation Systems",
+      "source_url": "https://arxiv.org/abs/2510.07621",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L071",
+      "title": "SurveyAgent-HKA: A multi-agent framework for scientific survey generation with LLMs and human knowledge augmentation",
+      "source_url": "https://arxiv.org/abs/2609.05938",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L072",
+      "title": "A Re-classification of Information Seeking Tasks and Their Computational Solutions",
+      "source_url": "https://arxiv.org/abs/1909.12425",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L073",
+      "title": "Report on CHIIR 2026 Workshop on Generative AI and Academic Search (GAI AS)",
+      "source_url": "https://arxiv.org/abs/2606.08936",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L074",
+      "title": "Digital Nudging with Recommender Systems: Survey and Future Directions",
+      "source_url": "https://arxiv.org/abs/2011.03413",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L075",
+      "title": "Empowering SMEs in the age of AI: The 2026 OECD D4SME Survey",
+      "source_url": "https://www.oecd.org/en/publications/empowering-smes-in-the-age-of-ai_bf5a9816-en.html",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L076",
+      "title": "Digital Skills & Jobs Platform",
+      "source_url": "https://employment-social-affairs.ec.europa.eu/document/download/89b29ed1-42b2-4767-ac7e-5bfe084993b4_en",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L077",
+      "title": "Conception and Use of Ontologies for Indexing and Searching by Semantic Contents of Video Courses",
+      "source_url": "https://arxiv.org/abs/1201.5102",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L078",
+      "title": "1 in 3 EU businesses used AI in 2026",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+      "shortlisted": true,
+      "status": "OPEN_ATTEMPTED_NOT_ADMITTED"
+    },
+    {
+      "id": "L079",
+      "title": "AI use by individuals surges across the OECD as adoption by firms continues to expand",
+      "source_url": "https://www.oecd.org/en/about/news/announcements/2026/01/ai-use-by-individuals-surges-across-the-oecd-as-adoption-by-firms-continues-to-expand.html",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L080",
+      "title": "20% of EU enterprises use AI technologies",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L081",
+      "title": "Stay Hungry, Stay Foolish: On the Extended Reading Articles Generation with LLMs",
+      "source_url": "https://arxiv.org/abs/2504.15013",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    },
+    {
+      "id": "L082",
+      "title": "Compare countries progress - Digital Decade DESI visualisation tool",
+      "source_url": "https://digital-decade-desi.digital-strategy.ec.europa.eu/datasets/desi/charts/compare-countries-progress",
+      "shortlisted": false,
+      "status": "DISCOVERY_ONLY_NOT_ADMITTED"
+    }
+  ]
+}
