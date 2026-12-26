@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<devicev_preflight version="1.0.0" date="2026-12-26" result="BLOCKED_STRUCTURE" publication_allowed="false" review_only="true">
+  <scope>
+    <product>Videos</product>
+    <avatar status="HYPOTHETICAL_REVIEW_ONLY">Nadia Benali — AI Transformation &amp; Learning Intelligence Director</avatar>
+    <source_brief kind="user_provided_brief" sha256="d8713c9fdcd66a8b9983b1d07d2fc46c806a34cb1a9341abbae616269e2ae33f"/>
+    <target_host>mickael-umt.com</target_host>
+    <target_url status="UNRESOLVED"/>
+    <language copy="en" website_catalogue_query="en" product_documentation_returned="fr"/>
+  </scope>
+  <references>
+    <repository name="mckeopharma-web/copywriting" ref="main" tree_sha="b8b88fa990aac1b0c2dc81eb4d91be1bf5beec34" entries="276" truncated="false"/>
+    <prior_report path="reports/section-contracts/videos-nadia/mickael-umt.com.xml" blob_sha="87a54859e5adcf0e1eb62c1b43f96bc4cbcfa9b3" result="BLOCKED_STRUCTURE"/>
+    <skill path=".skills/landingpage.md" blob_sha="3fdbdea0d151cb3a8c806e218c83b78757f2a398" version="3.1"/>
+    <documentation url="https://docs.mickael-umt.com/docs/plateforme/videos" role="FIRST_PARTY_CAPABILITY_DESCRIPTION"/>
+    <documentation url="https://docs.mickael-umt.com/docs/plateforme/videos/cas-usage" role="FIRST_PARTY_USE_CASE_DESCRIPTION"/>
+    <documentation url="https://docs.mickael-umt.com/docs/plateforme/videos/guide" role="FIRST_PARTY_CAPABILITY_DESCRIPTION"/>
+  </references>
+  <preflight>
+    <check id="NEOFORT_CONNECTION" status="PASS">Schema and current policy inventory retrieved; 54 current judge/policy inventory items returned. Applicable policy objects inspected; exact requested judge alias was not current or found in exact-ID query.</check>
+    <check id="GITHUB_CONNECTION" status="PASS">Repository, complete recursive tree, existing section-contract audit, landing-page skill and QG-EU action retrieved.</check>
+    <check id="TARGET_DISCOVERY" status="UNRESOLVED">
+      <observation source="NeoFort" label="WebPage" matches="0">ID, label, URL, path containing video/vidéo</observation>
+      <observation source="NeoFort" label="ConsultingOffer" matches="0">ID, title and slug containing video/vidéo</observation>
+      <observation source="mysite" collection="products" count="55" videos_matches="0" language="en"/>
+      <observation source="mysite" collection="pages" query="video curation" corresponding_product_marketing_page="NOT_FOUND" language="en"/>
+      <observation source="GitHub" corresponding_product_page="NOT_FOUND">Existing Videos Nadia paths are section-contract audit records, not marketing HTML.</observation>
+      <boundary>Inventory non-detection does not establish HTTP absence at a previously unknown URL. Training consulting and documentation pages are not the target SaaS page.</boundary>
+    </check>
+    <check id="CANONICAL_CREATION_REFERENCE" status="BLOCKED">No applicable current canonical SaaS architecture, immutable reference HTML, or target URL verified. Creation authorization does not supply these missing structural inputs.</check>
+    <check id="STRUCTURE_LOCK" status="NOT_RUN">No reference DOM, SC0, STRUCT0, target selector inventory, or comparable structure hash.</check>
+    <check id="FIRST_PARTY_CAPABILITY_DISCOVERY" status="PASS" scope="PRIVATE_REVIEW_ONLY">Product documentation retrieved through mysite. Access is invitation-only. Search configuration, ranking, saved recipes, history and operator-controlled playlist creation are documented. Member launch entitlement and monthly organizational quotas are not released; learning outcomes and quantified savings are not established.</check>
+    <check id="COPY_DRAFT_FORMAT" status="PASS" scope="PRIVATE_REVIEW_ONLY">
+      <email order="1" words="200" initial_question_count="3"/>
+      <persona_goals count="3" epistemic_status="HYPOTHESIS"/>
+      <persona_complaints count="3" epistemic_status="HYPOTHESIS"/>
+      <email order="2" words="200" initial_question_count="3" subject_uses_complaint="true"/>
+      <sales_bullets count="10" max_words="18" verb_s_ending="true"/>
+      <boundary>Format checks only, no evidence admission or formal semantic judge score.</boundary>
+    </check>
+    <check id="EVIDENCE_RESEARCH" status="NOT_RUN" reason="BLOCKED_STRUCTURE_PRE_GENERATION_GATE"/>
+    <check id="DETERMINISTIC_EU_PREFLIGHT" status="NOT_RUN" reason="NO_ADMISSIBLE_PAGE_BOUND_EU"/>
+    <check id="FACTFULNESS_REPLICAS" status="NOT_RUN"/>
+    <check id="EVIDENCE_UNIT_JUDGE_REPLICAS" status="NOT_RUN"/>
+    <check id="EVIDENCE_GRAPH_JUDGE_REPLICAS" status="NOT_RUN"/>
+    <check id="EVIDENCE_PLACEMENT" status="NOT_RUN"/>
+    <check id="PLACEMENT_PRESENTATION_REPLICAS" status="NOT_RUN"/>
+    <check id="XPATH_PLACEMENT" status="NOT_RUN"/>
+    <check id="GITHUB_ACTION_STRUCTURE_VALIDATION" status="NOT_RUN">Existing workflows are page-specific; QG-EU path filters and validation apply to actual graph artifacts, not this blocked audit. No compatible Videos structure action identified.</check>
+  </preflight>
+  <policy_resolution status="CURRENT_RETRIEVED_NO_ADMISSION">
+    <policy id="policy:evidence-agent-exploitability:deterministic-preflight-v2" version="2.0"/>
+    <policy id="policy:evidence-agent-exploitability:proof-carrying-v3" version="3.0"/>
+    <policy id="policy:evidence-judge-applicability:v2" version="2.0"/>
+    <policy id="policy:evidence-judge-verdict-normalization:v2" version="2.0"/>
+    <policy id="policy:llm-judge:deterministic-execution-v2" version="2.0"/>
+    <policy id="policy:evidence-unit-judge:source-dominance-v2" version="2.0"/>
+    <policy id="evidence-placement-policy:site-v5" version="5.0"/>
+    <policy id="policy:evidence-placement:claim-span-entailment-v2" version="2.2"/>
+    <policy id="policy:copy-claim:sources-per-section-v1" version="1.0.0"/>
+    <policy id="policy:qgeu:data-visualization-analyst-v3" version="3.0"/>
+    <judge id="judge:evidence:factfulness-epistemology-methodology-v2" version="2.0" execution="NOT_RUN"/>
+    <judge id="judge:evidence-unit:champion-v2" version="2.0" execution="NOT_RUN"/>
+    <judge id="judge:copy-claim:external-capability-grounding-v1.1" version="1.1.0" execution="NOT_RUN"/>
+    <judge id="judge:evidence-graphic:presentation-v3" version="3.0" execution="NOT_RUN"/>
+    <judge id="judge:evidence-placement:presentation-v1.2" version="1.2" pass_threshold="85" execution="NOT_RUN"/>
+    <requested_alias id="judge:eu:placementv1" lookup_status="NOT_FOUND_CURRENT" applicable_current_placement_judge="judge:evidence-placement:presentation-v1.2"/>
+  </policy_resolution>
+  <artifacts>
+    <artifact kind="private_copy_review_markdown" sha256="70d84246743f2aaf271560fd152bf5775b258ba2bca2d53755c17fe969d49591" publication_allowed="false"/>
+    <artifact kind="private_night_mode_copy_review_html" sha256="701a6eddefc2e5eb65e95951767736904d4bf350649e59c9c16d096060bc66b4" canonical_landing_page="false" publication_allowed="false"/>
+    <artifact kind="canonical_landing_page" status="BLOCKED"/>
+    <artifact kind="evidence_placements" count="0" status="NOT_RUN"/>
+    <artifact kind="graph_evidence" count="0" status="NOT_RUN"/>
+  </artifacts>
+  <remediation>
+    <step order="1">Resolve a public product URL or establish a canonical SaaS landing-page architecture with exactly one immutable reference HTML revision.</step>
+    <step order="2">Freeze structure-lock manifest and validate candidate DOM against the reference.</step>
+    <step order="3">Bind specific offer and buyer, run source research, deterministic evidence gates, and all applicable independent three-replica judges.</step>
+    <step order="4">Verify exact claim spans and selectors, render English night mode, and execute applicable GitHub Action before page commit.</step>
+  </remediation>
+  <final_decision>BLOCKED_STRUCTURE</final_decision>
+  <final_pass>false</final_pass>
+  <agent_exploitable>false</agent_exploitable>
+  <landing_page_commit status="NOT_ALLOWED"/>
+  <audit_scope>Diagnostic report only; no landing-page update, publication, email send, or evidence graph mutation authorized by this report.</audit_scope>
+</devicev_preflight>
