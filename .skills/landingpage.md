@@ -1,4 +1,4 @@
-<LANDING_PAGE_EVIDENCE_ENGINE version="3.0">
+<LANDING_PAGE_EVIDENCE_ENGINE version="3.1">
 
   <META>
     <DOMAIN>
@@ -10,7 +10,7 @@
     <SITE>https://mickael-umt.com/</SITE>
 
     <OBJECTIVE>
-      Upgrade an existing mickael-umt.com landing page by deriving the strongest commercially useful copy that can actually be verified,
+      Upgrade an existing or create a canonical-template-based mickael-umt.com landing page by deriving the strongest commercially useful copy that can actually be verified,
       while preserving the existing page architecture exactly.
     </OBJECTIVE>
 
@@ -150,10 +150,51 @@
   <!-- PAGE STRUCTURE LOCK                                        -->
   <!-- ========================================================= -->
 
+
+  <CREATION_STRUCTURE_CONTRACT>
+    <MODE_RESOLUTION>
+      Resolve target offer, ICP, page family and English target URL using NeoFort and GitHub.
+      Existing verified page: UPDATE_EXISTING; use its rendered HTML.
+      Confirmed absent page: CREATE_FROM_CANONICAL_TEMPLATE.
+      Retrieval error, ambiguous target or unknown existence: BLOCKED_STRUCTURE.
+      Do not treat retrieval failure as absence.
+      Do not ask for a URL merely because it was omitted; resolve it from authoritative records.
+    </MODE_RESOLUTION>
+    <CANONICAL_SOURCE>
+      For creation, resolve exactly one applicable current=true architecture from NeoFort,
+      matching page family and offer type, with an explicit reference HTML path and immutable GitHub revision.
+      Retrieve that HTML and verify its provenance. Never substitute a generic homepage,
+      an arbitrary similar page, C1-C19, or an invented architecture.
+      Missing, ambiguous or unverifiable reference: BLOCKED_STRUCTURE.
+    </CANONICAL_SOURCE>
+    <PRE_GENERATION_GATE>
+      Before research or copy generation, freeze a machine-readable structure-lock.json
+      containing mode, target, reference identity and revision, reference HTML SHA-256,
+      ordered section IDs or stable selectors, semantic roles, major component hierarchy,
+      navigation and CTA slots, permitted evidence insertion slots, SC0 and structure hash.
+      Derive SC0 and STRUCT0 from the actual reference DOM, not from generated output.
+      Preserve every section even when evidence or copy is unavailable.
+    </PRE_GENERATION_GATE>
+    <DETERMINISTIC_GATE>
+      Use a deterministic DOM parser and compare reference and candidate using the same
+      versioned extraction rules. Require exact ordered section identities, count,
+      nesting, major component hierarchy, navigation and CTA slot identities.
+      Semantic roles must remain identical in the manifest and be independently reviewed
+      against the rendered copy. Permit only copy changes and explicitly authorized
+      evidence children within locked slots; no new content sections.
+      Reject missing or duplicate section identities, reordered, merged or split sections,
+      altered major component hierarchy, missing reference or unavailable validator.
+      Produce a machine-readable report with per-invariant results and reference/candidate hashes.
+      Reuse applicable GitHub Actions; a generic homepage check or LLM assertion is not a substitute.
+      A missing or failed deterministic check is BLOCKED_STRUCTURE; no page publication or
+      landing-page commit is permitted. Evidence scores cannot override this gate.
+    </DETERMINISTIC_GATE>
+  </CREATION_STRUCTURE_CONTRACT>
+
   <STRUCTURE_CONTRACT>
 
     <PRECHECK>
-      Parse PAGE_URL before rewriting.
+      Resolve CREATION_STRUCTURE_CONTRACT before rewriting or creating. Parse the frozen reference HTML.
       Identify every existing:
       section,
       section order,
@@ -191,7 +232,7 @@
       One section may implement multiple C-commands.
       One C-command may be distributed across multiple existing sections.
 
-      SECTION_STRUCTURE always has precedence over TEMPLATE_STRUCTURE.
+      In UPDATE_EXISTING, observed SECTION_STRUCTURE takes precedence. In CREATE_FROM_CANONICAL_TEMPLATE, the resolved canonical reference is SECTION_STRUCTURE.
     </SECTION_ADAPTATION>
 
   </STRUCTURE_CONTRACT>
@@ -775,9 +816,9 @@
   <EXECUTION>
 
     <PHASE id="A" name="INGEST">
-      Fetch PAGE_URL.
+      Resolve mode and canonical reference under CREATION_STRUCTURE_CONTRACT.
       Use the English version.
-      Capture current rendered structure.
+      Capture and freeze reference rendered structure before any research.
       Compute SC0.
       Extract sections and CopySequences.
       Persist/reconcile them with @neofort.
@@ -873,6 +914,7 @@
     </PHASE>
 
     <PHASE id="K" name="FINAL_QA">
+      Execute CREATION_STRUCTURE_CONTRACT deterministic gate and require PASS.
       Assert:
       SC1 == SC0.
 
@@ -965,8 +1007,8 @@
   <STOP_CONDITIONS>
 
     <STOP>
-      If the source page cannot be reliably retrieved,
-      do not reconstruct its structure from memory.
+      If an existing source page cannot be reliably retrieved, or a confirmed absent page lacks a verified canonical template, return BLOCKED_STRUCTURE.
+      Do not reconstruct its structure from memory.
     </STOP>
 
     <STOP>
@@ -993,8 +1035,8 @@
 
 
   <RUN>
-    LOAD [PAGE_URL]
-    -> LOCK [STRUCT0]
+    RESOLVE [MODE + CANONICAL_REFERENCE]
+    -> LOCK [STRUCT0 + STRUCTURE_MANIFEST]
     -> READ [@neofort]
     -> SEARCH [@Recherche sur le Web]
     -> MATERIALIZE [@neofort]
@@ -1005,7 +1047,7 @@
     -> PLACE_CITATIONS
     -> RENDER_EUG
     -> BUILD_BIBLIOGRAPHY
-    -> VALIDATE [SC1 == SC0]
+    -> VALIDATE [DETERMINISTIC_STRUCTURE_GATE + SC1 == SC0]
     -> OUTPUT COMPLETE_HTML
   </RUN>
 
