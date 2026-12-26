@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<devicevExecutionAudit product="Videos" scope="Sarah three-minute pitch" date="2026-12-26" status="FORMAL_GATE_BLOCKED" publicationAllowed="false" artifactType="AUDIT_ONLY" marketingCopyIncluded="false">
+  <livePage proposedRoute="https://mickael-umt.com/en/videos/" status="UNRESOLVED" note="English live page not retrieved; absence in inventories is not proof of HTTP 404."/>
+  <repoDiscovery repo="mckeopharma-web/copywriting" branch="main" treeSha="b8b88fa990aac1b0c2dc81eb4d91be1bf5beec34" entries="276" truncated="false" videosLandingPageHtml="0"/>
+  <siteCatalogue videosProduct="NOT_FOUND" evidenceItems="0" docs="3"/>
+  <sourceSnapshot url="https://docs.mickael-umt.com/docs/plateforme/videos" sha256="e844a6284421d4fcfb35ae9043a948985c8b3227d23645a81677c3a7b64140da" captureDate="2026-12-26" origin="FIRST_PARTY_MY_SITE" scope="HASH_OF_CONNECTOR_TEXT" materializedIn="PRIVATE_REVIEW_XML"/>
+  <sourceSnapshot url="https://docs.mickael-umt.com/docs/plateforme/videos/mcp" sha256="3a9860e1a9a4d7cb71a8a57358c9f32861694fbf10facdee003207b4d6ccb561" captureDate="2026-12-26" origin="FIRST_PARTY_MY_SITE" scope="HASH_OF_CONNECTOR_TEXT" materializedIn="PRIVATE_REVIEW_XML"/>
+  <sourceSnapshot url="https://docs.mickael-umt.com/docs/plateforme/videos/classement" sha256="6675f81293552c98b400b67c2cde3aa1b385da354daf8849539d228c9ae774a9" captureDate="2026-12-26" origin="FIRST_PARTY_MY_SITE" scope="HASH_OF_CONNECTOR_TEXT" materializedIn="PRIVATE_REVIEW_XML"/>
+  <researchScreen doi="10.3389/feduc.2026.2020573" publicationDate="2026-11-27" disposition="CONTEXT_ONLY_NO_PUBLIC_CITATION" reason="Population and product differ; formative not outcome study."/>
+  <localReview htmlSha256="9412881c4e2bb6e961544702e28a5f9787232cd77b98777a0560a195c887382b" xmlSha256="868935fd9b5fb4112ca5251b9d90964c3551901026af225e14d3e3ba8751e0ca" localCopySequences="28" uniqueLocalXpaths="28" sourceMappedCandidates="6" eligibleAdmittedEvidenceUnits="0" eligiblePlacements="0"/>
+  <judge requested="judge:eu:placementv1" resolved="judge:evidence-placement:presentation-v1.2" current="true" replicasRequired="3" replicasExecuted="0" status="NOT_EXECUTED" airflowDiscovery="CONNECTION_TIMEOUT" reason="No available formal orchestrator; missing upstream admission and live page snapshot."/>
+  <workflow path=".github/workflows/evidence-unit-quality-gate.yml" branch="feat/evidence-unit-judge-gates-20260831" fixedTarget="https://mickael-umt.com/" status="NOT_EXECUTED_WRONG_SCOPE"/>
+  <finalDecision landingPageCommit="NOT_ALLOWED" agentExploitable="false" publicEvidence="NOT_ALLOWED" auditOnly="true"/>
+</devicevExecutionAudit>
