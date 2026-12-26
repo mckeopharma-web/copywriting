@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<devicev_preflight version="1.0.0" date="2026-12-26" result="BLOCKED_STRUCTURE" publication_allowed="false" review_only="true">
+  <scope>
+    <product>Videos</product>
+    <buyer_avatar status="REVIEW_ONLY">Sarah — Specialized Learning Content Curator</buyer_avatar>
+    <target_host>mickael-umt.com</target_host>
+    <target_url status="UNRESOLVED"/>
+    <language>English only for landing-page copy</language>
+    <target_mode status="UNRESOLVED"/>
+    <source_brief sha256="217dd2c1a97f58d6a67fdfbf6bf0a8f0ecf1bc89f57b847b6c8e328eaf40e03f"/>
+  </scope>
+  <references>
+    <skill repository="mckeopharma-web/copywriting" path=".skills/landingpage.md" blob_sha="3fdbdea0d151cb3a8c806e218c83b78757f2a398" version="3.1"/>
+    <repository_tree ref="main" tree_sha="b8b88fa990aac1b0c2dc81eb4d91be1bf5beec34" entries="276" truncated="false" matching_landing_page_files="0"/>
+    <existing_report path="reports/section-contracts/videos-nadia/mickael-umt.com.xml" blob_sha="87a54859e5adcf0e1eb62c1b43f96bc4cbcfa9b3" disposition="DISTINCT_AVATAR_NOT_MUTATED"/>
+    <documentation url="https://docs.mickael-umt.com/docs/plateforme/videos" retrieval="mysite:get_catalogue_item" role="PRODUCT_CAPABILITY_REFERENCE_ONLY" requested_language="en" returned_language="fr"/>
+  </references>
+  <preflight>
+    <check id="NEOFORT_CONNECTION" status="PASS">Schema and current policy objects retrieved.</check>
+    <check id="GITHUB_CONNECTION" status="PASS">Skill, full recursive tree and prior distinct report retrieved.</check>
+    <check id="TARGET_DISCOVERY" status="BLOCKED">
+      <observation source="NeoFort" query="WebPage, ConsultingOffer, BuyerRole and WebPageSnapshot with video identifier, URL or title" matches="0"/>
+      <observation source="GitHub" query="recursive main tree path contains video">Only Nadia audit directory and XML match; no Videos product landing-page HTML.</observation>
+      <observation source="mysite" collection="products" count="55" videos_matches="0"/>
+      <observation source="mysite" collection="pages" query="video curation" count="14" corresponding_product_landing_page="NOT_FOUND"/>
+      <observation source="mysite" operation="get_product videos" status="NOT_FOUND"/>
+      <observation source="mysite" operation="get_product_composition videos" status="NOT_FOUND"/>
+      <observation source="web_search" status="NO_TARGET_FOUND"/>
+      <observation source="browser" url="https://mickael-umt.com/" http_status="403">Forbidden. Calls to this URL are not allowed.</observation>
+      <boundary>Index and catalogue non-detection plus a retrieval block do not establish HTTP absence of the commercial page at an undiscovered URL.</boundary>
+    </check>
+    <check id="CANONICAL_REFERENCE" status="BLOCKED">No applicable current=true SaaS landing-page architecture with a pinned reference HTML path and immutable revision was resolved. Existing consulting pages and unrelated avatar reports are not eligible substitutes.</check>
+    <check id="STRUCTURE_LOCK" status="NOT_RUN">Reference DOM unavailable; SC0, STRUCT0 and structure hashes remain unknown.</check>
+    <check id="EVIDENCE_RESEARCH" status="NOT_RUN" reason="Mandatory pre-generation structure contract"/>
+    <check id="FORMAL_LLM_JUDGES" status="NOT_RUN" reason="No admitted immutable candidate snapshot"/>
+    <check id="XPATH_PLACEMENT" status="NOT_RUN"/>
+    <check id="GITHUB_ACTION_STRUCTURE_VALIDATION" status="NOT_RUN"/>
+  </preflight>
+  <policy_inventory status="CURRENT_OBJECTS_RETRIEVED_APPLICABILITY_NOT_FINALIZED" count="20">
+    <object id="evidence-placement-policy:site-v5" version="5.0" current="true"/>
+    <object id="judge:copy-claim:external-capability-grounding-v1.1" version="1.1.0" current="true" pass_threshold="92"/>
+    <object id="judge:evidence-graphic:presentation-v3" version="3.0" current="true" pass_threshold="90"/>
+    <object id="judge:evidence-placement:presentation-v1.2" version="1.2" current="true" pass_threshold="85"/>
+    <object id="judge:evidence-unit:champion-v2" version="2.0" current="true"/>
+    <object id="judge:evidence:factfulness-epistemology-methodology-v2" version="2.0" current="true" pass_threshold="90"/>
+    <object id="policy:copy-claim:external-semantic-compression-v1" version="1.0.0" current="true"/>
+    <object id="policy:evidence-agent-exploitability:deterministic-preflight-v2" version="2.0" current="true"/>
+    <object id="policy:evidence-agent-exploitability:proof-carrying-v3" version="3.0" current="true"/>
+    <object id="policy:evidence-judge-applicability:v2" version="2.0" current="true"/>
+    <object id="policy:evidence-judge-verdict-normalization:v2" version="2.0" current="true"/>
+    <object id="policy:evidence-judge:factfulness-semantic-100-v2" version="2.0" current="true"/>
+    <object id="policy:evidence-placement:claim-span-entailment-v2" version="2.2" current="true"/>
+    <object id="policy:evidence-unit-judge:champion-100-v2" version="2.0" current="true"/>
+    <object id="policy:evidence-unit-judge:source-dominance-v2" version="2.0" current="true"/>
+    <object id="policy:evidence:canonical-epistemic-classification-v2" version="2.0" current="true"/>
+    <object id="policy:llm-judge:deterministic-execution-v2" version="2.0" current="true"/>
+    <object id="policy:llm-judge:evidence-to-presentation-v1" version="2.0" current="true"/>
+    <object id="policy:qgeu:data-visualization-analyst-v3" version="3.0" current="true"/>
+    <object id="policy:qgeu:origin-document-materialization-v2" version="2.0" current="true"/>
+  </policy_inventory>
+  <capability_boundary basis="First-party documentation only; not independent effect evidence" admission_status="NOT_EVALUATED">
+    <documented>Invited access; editable and reusable YAML search configuration; human review and confirmed launch; ranking and results; operator-only playlist creation on a shared channel.</documented>
+    <not_published>Member autonomous curator:search and monthly quotas.</not_published>
+    <not_established>LMS integration, quality certification, customer outcomes, measured time savings or current price and entitlements.</not_established>
+  </capability_boundary>
+  <requested_outputs>
+    <html status="BLOCKED" reason="Canonical reference unavailable"/>
+    <evidence_placements status="NOT_RUN" requested_minimum="9" admitted="0"/>
+    <graph_placements status="NOT_RUN" requested_minimum="4" admitted="0"/>
+    <research_pool status="NOT_RUN" requested="80" screened="0"/>
+    <research_loop status="NOT_RUN" requested="30" screened="0"/>
+    <prd_diff status="DEFERRED_PENDING_USER_SATISFACTION"/>
+  </requested_outputs>
+  <remediation>
+    <step order="1">Resolve the canonical public Videos URL or confirm absence using an authoritative route inventory.</step>
+    <step order="2">If absent, resolve exactly one current approved SaaS landing-page architecture and immutable reference HTML revision in NeoFort and GitHub.</step>
+    <step order="3">Freeze the reference DOM and structure-lock manifest; validate SC0 and structure identity before research.</step>
+    <step order="4">Screen the evidence pools, evaluate applicable deterministic and formal LLM judge gates, and place only admitted exact-claim evidence with unique XPath.</step>
+    <step order="5">Render and validate the English night-mode landing page before committing it.</step>
+  </remediation>
+  <final_decision>BLOCKED_STRUCTURE</final_decision>
+  <audit_only>Only this non-publication audit is eligible for repository persistence. No marketing claims, EvidenceUnits, graphs, or landing-page commits were created.</audit_only>
+</devicev_preflight>
